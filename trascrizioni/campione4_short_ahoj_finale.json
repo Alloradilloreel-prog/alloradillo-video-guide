@@ -1,0 +1,753 @@
+[
+ {
+  "inizio": 0.0,
+  "fine": 0.78,
+  "testo": "Ahoy!",
+  "parole": [
+   [
+    0.0,
+    0.78,
+    " Ahoy!"
+   ]
+  ]
+ },
+ {
+  "inizio": 2.68,
+  "fine": 5.4,
+  "testo": "In Repubblica cieca ci si saluta come i marinai.",
+  "parole": [
+   [
+    2.68,
+    3.12,
+    " In"
+   ],
+   [
+    3.12,
+    3.56,
+    " Repubblica"
+   ],
+   [
+    3.56,
+    3.82,
+    " cieca"
+   ],
+   [
+    3.82,
+    4.0,
+    " ci"
+   ],
+   [
+    4.0,
+    4.2,
+    " si"
+   ],
+   [
+    4.2,
+    4.48,
+    " saluta"
+   ],
+   [
+    4.48,
+    4.7,
+    " come"
+   ],
+   [
+    4.7,
+    4.92,
+    " i"
+   ],
+   [
+    4.92,
+    5.4,
+    " marinai."
+   ]
+  ]
+ },
+ {
+  "inizio": 5.72,
+  "fine": 7.74,
+  "testo": "Ahoy viene dall'inglese Ahoy,",
+  "parole": [
+   [
+    5.72,
+    6.16,
+    " Ahoy"
+   ],
+   [
+    6.16,
+    6.44,
+    " viene"
+   ],
+   [
+    6.44,
+    6.6,
+    " dall"
+   ],
+   [
+    6.6,
+    7.22,
+    "'inglese"
+   ],
+   [
+    7.22,
+    7.74,
+    " Ahoy,"
+   ]
+  ]
+ },
+ {
+  "inizio": 7.94,
+  "fine": 9.68,
+  "testo": "il richiamo che si lanciavano le nabi.",
+  "parole": [
+   [
+    7.94,
+    8.08,
+    " il"
+   ],
+   [
+    8.08,
+    8.38,
+    " richiamo"
+   ],
+   [
+    8.38,
+    8.54,
+    " che"
+   ],
+   [
+    8.54,
+    8.72,
+    " si"
+   ],
+   [
+    8.72,
+    9.18,
+    " lanciavano"
+   ],
+   [
+    9.18,
+    9.38,
+    " le"
+   ],
+   [
+    9.38,
+    9.68,
+    " nabi."
+   ]
+  ]
+ },
+ {
+  "inizio": 9.92,
+  "fine": 11.72,
+  "testo": "Strano, per un paese senza mare.",
+  "parole": [
+   [
+    9.92,
+    10.36,
+    " Strano,"
+   ],
+   [
+    10.44,
+    10.56,
+    " per"
+   ],
+   [
+    10.56,
+    10.7,
+    " un"
+   ],
+   [
+    10.7,
+    11.04,
+    " paese"
+   ],
+   [
+    11.04,
+    11.4,
+    " senza"
+   ],
+   [
+    11.4,
+    11.72,
+    " mare."
+   ]
+  ]
+ },
+ {
+  "inizio": 12.12,
+  "fine": 14.0,
+  "testo": "Negli anni trenta lo adottarono i ragazzi",
+  "parole": [
+   [
+    12.12,
+    12.26,
+    " Negli"
+   ],
+   [
+    12.26,
+    12.44,
+    " anni"
+   ],
+   [
+    12.44,
+    12.86,
+    " trenta"
+   ],
+   [
+    12.86,
+    13.02,
+    " lo"
+   ],
+   [
+    13.02,
+    13.46,
+    " adottarono"
+   ],
+   [
+    13.46,
+    13.66,
+    " i"
+   ],
+   [
+    13.66,
+    14.0,
+    " ragazzi"
+   ]
+  ]
+ },
+ {
+  "inizio": 14.0,
+  "fine": 15.68,
+  "testo": "che scendevano i fiumi in canoa",
+  "parole": [
+   [
+    14.0,
+    14.14,
+    " che"
+   ],
+   [
+    14.14,
+    14.66,
+    " scendevano"
+   ],
+   [
+    14.66,
+    14.82,
+    " i"
+   ],
+   [
+    14.82,
+    15.0,
+    " fiumi"
+   ],
+   [
+    15.0,
+    15.16,
+    " in"
+   ],
+   [
+    15.16,
+    15.68,
+    " canoa"
+   ]
+  ]
+ },
+ {
+  "inizio": 15.68,
+  "fine": 16.92,
+  "testo": "e da lì passò a tutti.",
+  "parole": [
+   [
+    15.68,
+    15.94,
+    " e"
+   ],
+   [
+    15.94,
+    16.04,
+    " da"
+   ],
+   [
+    16.04,
+    16.16,
+    " lì"
+   ],
+   [
+    16.16,
+    16.44,
+    " passò"
+   ],
+   [
+    16.44,
+    16.6,
+    " a"
+   ],
+   [
+    16.6,
+    16.92,
+    " tutti."
+   ]
+  ]
+ },
+ {
+  "inizio": 18.04,
+  "fine": 19.88,
+  "testo": "Poi, alla fine degli anni cinquanta,",
+  "parole": [
+   [
+    18.04,
+    18.48,
+    " Poi,"
+   ],
+   [
+    18.62,
+    18.66,
+    " alla"
+   ],
+   [
+    18.66,
+    18.88,
+    " fine"
+   ],
+   [
+    18.88,
+    19.06,
+    " degli"
+   ],
+   [
+    19.06,
+    19.3,
+    " anni"
+   ],
+   [
+    19.3,
+    19.88,
+    " cinquanta,"
+   ]
+  ]
+ },
+ {
+  "inizio": 20.02,
+  "fine": 21.74,
+  "testo": "nei cinema arriva un film italiano,",
+  "parole": [
+   [
+    20.02,
+    20.04,
+    " nei"
+   ],
+   [
+    20.04,
+    20.48,
+    " cinema"
+   ],
+   [
+    20.48,
+    20.86,
+    " arriva"
+   ],
+   [
+    20.86,
+    21.02,
+    " un"
+   ],
+   [
+    21.02,
+    21.2,
+    " film"
+   ],
+   [
+    21.2,
+    21.74,
+    " italiano,"
+   ]
+  ]
+ },
+ {
+  "inizio": 22.12,
+  "fine": 23.62,
+  "testo": "La Grande Stradazzurra.",
+  "parole": [
+   [
+    22.12,
+    22.3,
+    " La"
+   ],
+   [
+    22.3,
+    22.62,
+    " Grande"
+   ],
+   [
+    22.62,
+    23.62,
+    " Stradazzurra."
+   ]
+  ]
+ },
+ {
+  "inizio": 23.8,
+  "fine": 25.32,
+  "testo": "E con lui un'altra parola, ciao.",
+  "parole": [
+   [
+    23.8,
+    23.94,
+    " E"
+   ],
+   [
+    23.94,
+    24.06,
+    " con"
+   ],
+   [
+    24.06,
+    24.22,
+    " lui"
+   ],
+   [
+    24.22,
+    24.38,
+    " un"
+   ],
+   [
+    24.38,
+    24.64,
+    "'altra"
+   ],
+   [
+    24.64,
+    25.02,
+    " parola,"
+   ],
+   [
+    25.18,
+    25.32,
+    " ciao."
+   ]
+  ]
+ },
+ {
+  "inizio": 25.46,
+  "fine": 28.14,
+  "testo": "Qui si scrive con una C col cappellino, ciao.",
+  "parole": [
+   [
+    25.46,
+    25.58,
+    " Qui"
+   ],
+   [
+    25.58,
+    25.9,
+    " si"
+   ],
+   [
+    25.9,
+    26.14,
+    " scrive"
+   ],
+   [
+    26.14,
+    26.32,
+    " con"
+   ],
+   [
+    26.32,
+    26.66,
+    " una"
+   ],
+   [
+    26.66,
+    26.84,
+    " C"
+   ],
+   [
+    26.84,
+    27.06,
+    " col"
+   ],
+   [
+    27.06,
+    27.66,
+    " cappellino,"
+   ],
+   [
+    27.74,
+    28.14,
+    " ciao."
+   ]
+  ]
+ },
+ {
+  "inizio": 28.14,
+  "fine": 30.34,
+  "testo": "E ciao viene dal veneziano Xiao.",
+  "parole": [
+   [
+    28.14,
+    28.66,
+    " E"
+   ],
+   [
+    28.66,
+    28.94,
+    " ciao"
+   ],
+   [
+    28.94,
+    29.22,
+    " viene"
+   ],
+   [
+    29.22,
+    29.4,
+    " dal"
+   ],
+   [
+    29.4,
+    29.96,
+    " veneziano"
+   ],
+   [
+    29.96,
+    30.34,
+    " Xiao."
+   ]
+  ]
+ },
+ {
+  "inizio": 30.48,
+  "fine": 31.34,
+  "testo": "Schiavo vostro.",
+  "parole": [
+   [
+    30.48,
+    30.74,
+    " Schiavo"
+   ],
+   [
+    30.74,
+    31.34,
+    " vostro."
+   ]
+  ]
+ },
+ {
+  "inizio": 33.36,
+  "fine": 35.86,
+  "testo": "Praticamente, quando Repubblica cieca,",
+  "parole": [
+   [
+    33.36,
+    34.14,
+    " Praticamente,"
+   ],
+   [
+    34.54,
+    34.6,
+    " quando"
+   ],
+   [
+    34.6,
+    35.38,
+    " Repubblica"
+   ],
+   [
+    35.38,
+    35.86,
+    " cieca,"
+   ]
+  ]
+ },
+ {
+  "inizio": 36.02,
+  "fine": 37.98,
+  "testo": "due persone si stanno salutando",
+  "parole": [
+   [
+    36.02,
+    36.1,
+    " due"
+   ],
+   [
+    36.1,
+    36.66,
+    " persone"
+   ],
+   [
+    36.66,
+    36.92,
+    " si"
+   ],
+   [
+    36.92,
+    37.26,
+    " stanno"
+   ],
+   [
+    37.26,
+    37.98,
+    " salutando"
+   ]
+  ]
+ },
+ {
+  "inizio": 37.98,
+  "fine": 40.12,
+  "testo": "e sentite ahoy, ciao.",
+  "parole": [
+   [
+    37.98,
+    38.16,
+    " e"
+   ],
+   [
+    38.16,
+    38.92,
+    " sentite"
+   ],
+   [
+    38.92,
+    39.6,
+    " ahoy,"
+   ],
+   [
+    39.84,
+    40.12,
+    " ciao."
+   ]
+  ]
+ },
+ {
+  "inizio": 40.44,
+  "fine": 42.44,
+  "testo": "Queste due persone sono diretti",
+  "parole": [
+   [
+    40.44,
+    40.7,
+    " Queste"
+   ],
+   [
+    40.7,
+    40.82,
+    " due"
+   ],
+   [
+    40.82,
+    41.44,
+    " persone"
+   ],
+   [
+    41.44,
+    41.96,
+    " sono"
+   ],
+   [
+    41.96,
+    42.44,
+    " diretti"
+   ]
+  ]
+ },
+ {
+  "inizio": 42.44,
+  "fine": 44.48,
+  "testo": "discendenti del linguaggio",
+  "parole": [
+   [
+    42.44,
+    43.22,
+    " discendenti"
+   ],
+   [
+    43.22,
+    43.44,
+    " del"
+   ],
+   [
+    43.44,
+    44.48,
+    " linguaggio"
+   ]
+  ]
+ },
+ {
+  "inizio": 44.48,
+  "fine": 46.4,
+  "testo": "di un marinai inglese",
+  "parole": [
+   [
+    44.48,
+    44.66,
+    " di"
+   ],
+   [
+    44.66,
+    44.88,
+    " un"
+   ],
+   [
+    44.88,
+    45.54,
+    " marinai"
+   ],
+   [
+    45.54,
+    46.4,
+    " inglese"
+   ]
+  ]
+ },
+ {
+  "inizio": 46.4,
+  "fine": 48.1,
+  "testo": "e di un marinai veneziano.",
+  "parole": [
+   [
+    46.4,
+    46.58,
+    " e"
+   ],
+   [
+    46.58,
+    46.66,
+    " di"
+   ],
+   [
+    46.66,
+    46.84,
+    " un"
+   ],
+   [
+    46.84,
+    47.3,
+    " marinai"
+   ],
+   [
+    47.3,
+    48.1,
+    " veneziano."
+   ]
+  ]
+ },
+ {
+  "inizio": 49.04,
+  "fine": 49.76,
+  "testo": "Ciao ciao!",
+  "parole": [
+   [
+    49.04,
+    49.24,
+    " Ciao"
+   ],
+   [
+    49.24,
+    49.76,
+    " ciao!"
+   ]
+  ]
+ }
+]
