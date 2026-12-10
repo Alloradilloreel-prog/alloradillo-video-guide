@@ -97,6 +97,13 @@ def main(copione, cartella):
     sr = model.sr
     righe = [r.strip() for r in open(copione, encoding="utf-8")]
     righe = [r for r in righe if r and not r.startswith("#")]
+    # dizionario di pronuncia (voce/pronuncia.json): parole intere -> grafia per la voce
+    try:
+        diz = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(__file__), "..", "voce", "pronuncia.json"), encoding="utf-8")).items() if not k.startswith("_")}
+        for k, v in sorted(diz.items(), key=lambda kv: -len(kv[0])):
+            righe = [re.sub(r"(?<![\wàèéìòù])" + re.escape(k) + r"(?![\wàèéìòù])", v, r) for r in righe]
+    except FileNotFoundError:
+        pass
     testo = {i: r for i, r in enumerate(righe)}
     pezzi, tempi, pos, punteggi = [], [], 0.0, []
     fade = int(0.012 * sr)
