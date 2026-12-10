@@ -1,0 +1,13 @@
+{
+ "secondi_caricamento": 12,
+ "secondi_generazione": 230,
+ "secondi_audio": 23.6,
+ "rapporto_calcolo_audio": 9.09,
+ "riferimento": "voce/rif2_R4.wav",
+ "esagerazione": 0.55,
+ "cfg": 0.3,
+ "temperatura": 0.8,
+ "velocita": 1.07,
+ "blocco": 260,
+ "seme": 42
+}
