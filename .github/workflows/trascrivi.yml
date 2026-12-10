@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 20 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install --quiet faster-whisper
@@ -19,7 +20,9 @@ jobs:
         env: { VOICE_KEY: '${{ secrets.VOICE_KEY }}' }
         run: |
           mkdir -p out
-          for f in voce/campione*.enc; do
+          B="${{ github.event.before }}"
+          if [ -n "$B" ] && git cat-file -e "$B" 2>/dev/null; then L=$(git diff --name-only "$B" HEAD -- 'voce/campione*.enc'); else L=$(ls voce/campione*.enc); fi
+          for f in $L; do
             w="${f%.enc}"; openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "$w" -pass env:VOICE_KEY
             python scripts/trascrivi.py "$w" "out/$(basename "$w" .wav).json" medium
           done

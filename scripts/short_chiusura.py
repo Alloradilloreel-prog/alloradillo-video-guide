@@ -51,6 +51,12 @@ for sc in spec["scene"]:
         succ = [t["inizio"] for k, t in tempi.items() if k > r[-1] and k <= taglio]
         b = succ[0] if succ else fine_voce
         add(sc, " ".join(sub.get(i, tempi[i]["testo"]) for i in r), b - a)
+if os.environ.get("SOLO_PIANO"):
+    import shutil
+    shutil.copy(voce, out + ".voce.wav"); shutil.copy(audio, out + ".audio.wav")
+    t = 0; piano = []
+    for sc_i, d in enumerate(durate): piano.append({"inizio": round(t, 3), "fine": round(t + d, 3)}); t += d
+    json.dump(piano, open(out + ".piano.json", "w"), indent=1); print("piano", out); sys.exit()
 lista = os.path.join(tmp, "lista.txt")
 with open(lista, "w") as f:
     for p, d in zip(files, durate): f.write(f"file '{p}'\nduration {d:.3f}\n")
