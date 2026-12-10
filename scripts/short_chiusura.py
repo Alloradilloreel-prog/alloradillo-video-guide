@@ -26,7 +26,7 @@ totale = df + P1 + fine_voce + P2 + dfr + P3 + da + CODA
 audio = voce
 if musica:  # musica bassa sotto la voce, che si abbassa ancora quando si parla, con chiusura dolce
     audio = os.path.join(tmp, "mix.wav")
-    fc = (f"[1]aresample=48000,aformat=channel_layouts=mono,atrim=0:{totale},volume={spec.get('musica_db', -20)}dB,"
+    fc = (f"[1]aresample=48000,aformat=channel_layouts=mono,atrim=0:{totale},loudnorm=I={spec.get('musica_lufs', -33)}:TP=-6,"
           f"afade=t=in:d=0.6,afade=t=out:st={totale-2.2}:d=2.2[m];"
           "[0]asplit[v][k];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];"
           "[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]")

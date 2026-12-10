@@ -1,0 +1,195 @@
+"""Short v2 (10/12/2026, revisione squadra: social, art director, regista, controllo qualità, lettore tipo).
+- Sottotitoli a 2-4 parole, grandi, bianchi con bordo scuro, parola detta in ocra, sincronizzati parola per parola
+  (tempi da Whisper sull'audio finale, testo con le grafie giuste del copione).
+- Scheda in alto (icona + titolo), sottotitoli nella zona sicura centrale-bassa, linee più spesse.
+- Leggero zoom continuo su ogni scheda.
+Uso: python scripts/short2.py spec.json piano.json parole.json audio.wav out.mp4
+"""
+import difflib, json, os, re, subprocess, sys, tempfile
+from PIL import Image, ImageDraw, ImageFont
+
+W, H = 1080, 1920
+INK = (28, 30, 38); PAPER = (240, 232, 216); OCHRE = (196, 140, 62); HL = (236, 178, 84); GREY = (150, 145, 140)
+FD = "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/"
+SERIF, ITAL = FD + "CrimsonText-SemiBold.ttf", FD + "CrimsonText-Italic.ttf"
+SANS_B = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+SANS = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
+F = lambda p, s: ImageFont.truetype(p, s)
+CAP_Y, CAP_SIZE, CAP_MAXW = 1210, 78, 880
+
+
+def wrap(d, testo, f, maxw):
+    out, cur = [], ""
+    for p in testo.split():
+        t = (cur + " " + p).strip()
+        if d.textlength(t, font=f) <= maxw: cur = t
+        else: out.append(cur); cur = p
+    if cur: out.append(cur)
+    return out
+
+
+def icona(d, nome, cx, cy):
+    L = 18
+    if nome == "ancora":
+        d.ellipse([cx-34, cy-220, cx+34, cy-152], outline=OCHRE, width=L)
+        d.line([cx, cy-152, cx, cy+100], fill=OCHRE, width=L+6)
+        d.line([cx-110, cy-90, cx+110, cy-90], fill=OCHRE, width=L)
+        d.arc([cx-170, cy-70, cx+170, cy+160], 20, 160, fill=OCHRE, width=L+4)
+    elif nome == "canoa":
+        d.polygon([(cx-290, cy), (cx+290, cy), (cx+200, cy+70), (cx-200, cy+70)], fill=OCHRE)
+        d.line([cx+50, cy-190, cx-70, cy+130], fill=PAPER, width=16)
+        d.ellipse([cx-110, cy+110, cx-40, cy+180], fill=PAPER)
+        for i in range(3):
+            y = cy + 120 + i * 40
+            d.arc([cx-340, y, cx+340, y+60], 200, 340, fill=GREY, width=9)
+    elif nome == "pellicola":
+        d.rectangle([cx-290, cy-150, cx+290, cy+150], outline=OCHRE, width=14)
+        for i in range(7):
+            x = cx - 250 + i * 83
+            d.rectangle([x, cy-132, x+40, cy-102], fill=OCHRE); d.rectangle([x, cy+102, x+40, cy+132], fill=OCHRE)
+        d.text((cx, cy), "1957", font=F(SERIF, 140), fill=PAPER, anchor="mm")
+    elif nome == "onde":
+        for i in range(4):
+            y = cy - 70 + i * 52
+            for k in range(6):
+                x = cx - 330 + k * 110
+                d.arc([x, y, x + 110, y + 56], 200, 340, fill=GREY, width=10)
+
+
+def scheda(sc, path):
+    im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
+    d.text((W // 2, 170), "ALLORADILLO · ARTE E VIAGGI", font=F(SANS, 30), fill=GREY, anchor="mm")
+    y = 800 if sc.get("icona") else 640
+    if sc.get("icona"): icona(d, sc["icona"], W // 2, 420)
+    fg = F(SERIF, sc.get("taglia", 170))
+    righe = wrap(d, sc.get("grande", ""), fg, W - 140)
+    for r in righe:
+        d.text((W // 2, y), r, font=fg, fill=PAPER, anchor="mm"); y += int(fg.size * 1.02)
+    if sc.get("piccolo"):
+        y += 10; d.rectangle([W//2-50, y-30, W//2+50, y-25], fill=OCHRE)
+        fp = F(ITAL, 62)
+        for r in wrap(d, sc["piccolo"], fp, W - 180):
+            d.text((W // 2, y + 20), r, font=fp, fill=OCHRE, anchor="mm"); y += 72
+    im.save(path)
+
+
+def norm(t):
+    t = t.lower().replace("ò", "o").replace("č", "c").replace("à", "a")
+    t = re.sub(r"[^\w]", "", t)
+    return {"ahoi": "ahoj", "oi": "ahoj", "aoi": "ahoj", "ahoy": "ahoj", "ciau": "cau", "sciao": "sciao"}.get(t, t)
+
+
+def allinea(rif, parole):
+    """rif: lista token del copione; parole: [[inizio, fine, parola]] da Whisper -> [(token, inizio, fine)]"""
+    a = [norm(t) for t in rif]; b = [norm(p[2]) for p in parole]
+    tempi = [None] * len(rif)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            tempi[blk.a + k] = (parole[blk.b + k][0], parole[blk.b + k][1])
+    # riempi i buchi interpolando
+    noti = [i for i, t in enumerate(tempi) if t]
+    for i in range(len(tempi)):
+        if tempi[i]: continue
+        prima = max([j for j in noti if j < i], default=None); dopo = min([j for j in noti if j > i], default=None)
+        s = tempi[prima][1] if prima is not None else 0.0
+        e = tempi[dopo][0] if dopo is not None else s + 0.4 * (i - (prima or 0))
+        n = (dopo if dopo is not None else i + 1) - (prima if prima is not None else -1)
+        k = i - (prima if prima is not None else -1)
+        tempi[i] = (s + (e - s) * (k - 1) / max(n - 1, 1), s + (e - s) * k / max(n - 1, 1))
+    return [(t, s, e) for t, (s, e) in zip(rif, tempi)]
+
+
+DEBOLI = {"e", "di", "a", "da", "in", "con", "su", "per", "tra", "fra", "un", "una", "uno", "il", "lo", "la", "i",
+          "gli", "le", "che", "del", "della", "dei", "dal", "dall'", "nel", "al", "si", "ci", "non", "come", "sono"}
+
+
+def blocchi(tok):
+    """2-4 parole su una riga; mai chiudere un blocco con una parola debole (di, un, che...)."""
+    out, cur = [], []
+    for i, t in enumerate(tok):
+        cur.append(t)
+        testo = " ".join(x[0] for x in cur)
+        prossima = tok[i + 1][0] if i + 1 < len(tok) else ""
+        fine_frase = re.search(r"[.,!?:;»]$", t[0])
+        debole = t[0].lower().strip("«»") in DEBOLI
+        if fine_frase or (not debole and (len(cur) >= 3 or len(testo) + 1 + len(prossima) > 19)) or len(cur) >= 5:
+            out.append(cur); cur = []
+    if cur: out.append(cur)
+    return out
+
+
+def sottotitolo(blocco, attiva, path):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = F(SANS_B, CAP_SIZE)
+    parole = [t[0] for t in blocco]
+    # righe (max 2)
+    righe, cur = [], []
+    for i, p in enumerate(parole):
+        if cur and d.textlength(" ".join(parole[j] for j in cur + [i]), font=f) > CAP_MAXW:
+            righe.append(cur); cur = []
+        cur.append(i)
+    righe.append(cur)
+    y = CAP_Y - (len(righe) - 1) * 50
+    for r in righe:
+        testo = " ".join(parole[i] for i in r); x = W / 2 - d.textlength(testo, font=f) / 2
+        for i in r:
+            col = HL if i == attiva else (255, 255, 255)
+            d.text((x, y), parole[i], font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=(10, 10, 14))
+            x += d.textlength(parole[i] + " ", font=f)
+        y += 100
+    im.save(path)
+
+
+def main(spec_p, piano_p, parole_p, audio, out):
+    spec = json.load(open(spec_p, encoding="utf-8")); piano = json.load(open(piano_p))
+    tmp = tempfile.mkdtemp()
+    # scene espanse come in short_chiusura (la chiusura vera occupa più voci del piano)
+    sch = []
+    for sc in spec["scene"]:
+        n = len(spec["chiusura"]["sottotitoli"]) if sc["righe"] == "chiusura_vera" else 1
+        sch += [sc] * n
+    assert len(sch) == len(piano), (len(sch), len(piano))
+    totale = piano[-1]["fine"]
+    # sfondo: una clip con zoom lento per scena
+    clips = []
+    for i, (sc, p) in enumerate(zip(sch, piano)):
+        png = os.path.join(tmp, f"c{i:02d}.png"); scheda(sc, png)
+        d = p["fine"] - p["inizio"]; nf = max(int(round(d * 30)), 1)
+        clip = os.path.join(tmp, f"c{i:02d}.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", png, "-frames:v", str(nf),
+                        "-vf", f"scale=2160:3840,zoompan=z='1+0.05*on/{nf}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", clip], check=True)
+        clips.append(clip)
+    lst = os.path.join(tmp, "clip.txt")
+    open(lst, "w").write("".join(f"file '{c}'\n" for c in clips))
+    sfondo = os.path.join(tmp, "sfondo.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", sfondo], check=True)
+    # sottotitoli parola per parola
+    rif = " ".join(spec["testo_detto"]).split()
+    parole = [w for s in json.load(open(parole_p, encoding="utf-8")) for w in s["parole"]]
+    tok = allinea(rif, parole)
+    stati = []  # (png, inizio, fine)
+    bl = blocchi(tok)
+    for bi, b in enumerate(bl):
+        fine_blocco = bl[bi + 1][0][1] if bi + 1 < len(bl) else min(b[-1][2] + 0.8, totale)
+        if fine_blocco - b[-1][2] > 0.9: fine_blocco = b[-1][2] + 0.5
+        for wi, (t, s, e) in enumerate(b):
+            fine = b[wi + 1][1] if wi + 1 < len(b) else fine_blocco
+            png = os.path.join(tmp, f"s{len(stati):04d}.png"); sottotitolo(b, wi, png)
+            stati.append((png, s, fine))
+    vuoto = os.path.join(tmp, "vuoto.png"); Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(vuoto)
+    lst2 = os.path.join(tmp, "sub.txt"); t = 0.0
+    with open(lst2, "w") as f:
+        for png, s, e in stati:
+            if s > t + 0.01: f.write(f"file '{vuoto}'\nduration {s - t:.3f}\n")
+            f.write(f"file '{png}'\nduration {max(e - s, 0.04):.3f}\n"); t = max(e, s + 0.04)
+        f.write(f"file '{vuoto}'\nduration {max(totale - t, 0.1):.3f}\nfile '{vuoto}'\n")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", sfondo, "-f", "concat", "-safe", "0", "-i", lst2, "-i", audio,
+                    "-filter_complex", "[1]fps=30,format=rgba[s];[0][s]overlay=0:0:format=auto,format=yuv420p[v]",
+                    "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                    "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
+    print(out, round(totale, 1), "s")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:6])
