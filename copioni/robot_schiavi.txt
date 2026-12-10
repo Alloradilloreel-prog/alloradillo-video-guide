@@ -1,16 +1,25 @@
-# Short «Perché si chiamano robot» – v2 10/12/2026 17:10 (Andrea: aprire con i robot domestici = servi del futuro; niente rimandi ad altri Short). Sostituisce short_robot.txt.
-# Apertura e chiusura «Ahoj, ciao!» = voce vera di Andrea (aggiunta al montaggio).
+# Short «Perché si chiamano robot» – v3 10/12/2026 18:10 (Andrea 17:59: fine frase più conclusiva prima dei salti; frase di Josef poco chiara).
+# Ogni scena = un blocco a sé (pausa dopo ogni riga), così la voce chiude la frase prima del salto.
+# Apertura «Ahoj!» e chiusura «Čau, čau!» = voce vera di Andrea (aggiunte al montaggio).
 # Fonti: robot domestici (1X NEO, consegne dal 2026: Notebookcheck, The Robot Report); Karel Čapek su Josef (Blackbird VCU);
 # mzv.gov.cz; Wikipedia R.U.R.; Etymonline, Wiktionary/Rejzek (robota < *orbota; rab «schiavo»).
-# Grafie fonetiche per la voce: Ciàpek = Čapek, Iòsef = Josef, ròbota/ròboti, làbori, erre u erre = R.U.R.
+# Grafie fonetiche per la voce: Ciàpek = Čapek, Iòsef = Josef, ròbota/ròboti, làbori.
 I robot stanno arrivando nelle nostre case: piegano il bucato, caricano la lavastoviglie, e non chiedono mai lo stipendio.
+[pausa 0.25]
 Servi perfetti. E il loro nome lo diceva già.
+[pausa 0.25]
 Robot è una parola ceca: viene da ròbota, il lavoro forzato che i servi dovevano al padrone.
+[pausa 0.25]
 E dentro ròbota c'è una radice slava antichissima: rab, cioè schiavo.
 [pausa 0.3]
-La parola nasce a Praga nel millenovecentoventi, in un'opera teatrale di Karel Ciàpek: erre u erre.
+La parola nasce a Praga nel millenovecentoventi, in un'opera teatrale di Karel Ciàpek.
+[pausa 0.25]
 Ciàpek voleva chiamare i suoi operai artificiali làbori, dal latino. Ma gli sembrava troppo da libro.
-Fu il fratello Iòsef, pittore, a dirgli, col pennello in bocca: chiamali ròboti.
+[pausa 0.25]
+Allora chiese al fratello Iòsef, che era pittore.
+[pausa 0.2]
+E Iòsef, mentre dipingeva, col pennello tra i denti, rispose: chiamali ròboti.
 [pausa 0.3]
 E come finisce l'opera? I robot si ribellano ai loro padroni.
+[pausa 0.25]
 Speriamo che quelli di casa non l'abbiano letta.

@@ -31,7 +31,9 @@ VELOCITA = float(os.environ.get("VELOCITA", "1.03"))
 BLOCCO = int(os.environ.get("BLOCCO", "260"))
 SEME = int(os.environ.get("SEME", "42"))
 CANDIDATI = int(os.environ.get("CANDIDATI", "3"))   # versioni generate per ogni blocco; si tiene la migliore
-RIFINITURA = os.environ.get("RIFINITURA", "1") == "1"  # leggera pulizia del suono finale
+RIFINITURA = os.environ.get("RIFINITURA", "1") == "1"
+CODA = float(os.environ.get("CODA", "0.15"))           # coda della voce tenuta dopo il taglio del silenzio
+CADENZA = float(os.environ.get("CADENZA", "0.4"))      # premio ai candidati che chiudono con tono discendente  # leggera pulizia del suono finale
 # pausa dopo la fine di un blocco, secondo l'ultimo segno
 PAUSE = {".": 0.36, "?": 0.42, "!": 0.40, ":": 0.28, ";": 0.28, ",": 0.20}
 
@@ -69,7 +71,21 @@ def valuta(y, sr, testo):
     detto = " ".join(s.text for s in segs)
     norm = lambda t: re.sub(r"[^\wàèéìòù ]", " ", t.lower())
     wer = jiwer.wer(norm(testo), norm(detto)) if norm(testo).strip() else 0.0
-    return {"mos": round(mos, 3), "errori": round(wer, 3), "punteggio": round(mos - 2.0 * wer, 3)}
+    # cadenza finale: pendenza del tono nell'ultimo mezzo secondo di voce (negativa = chiude)
+    cad = 0.0
+    try:
+        yt, _ = librosa.effects.trim(w16, top_db=35)
+        coda = yt[-int(0.6 * 16000):]
+        f0, ok, _ = librosa.pyin(coda, fmin=70, fmax=400, sr=16000, frame_length=1024)
+        v = f0[ok] if ok is not None else []
+        if len(v) >= 6:
+            cad = float(np.polyfit(np.arange(len(v)), np.log(v), 1)[0] * len(v))  # variazione log del tono
+    except Exception:
+        pass
+    chiude = testo.rstrip()[-1:] in ".!"
+    premio = CADENZA * (1 if cad < -0.05 else (-1 if cad > 0.05 else 0)) if chiude else 0.0
+    return {"mos": round(mos, 3), "errori": round(wer, 3), "cadenza": round(cad, 3),
+            "punteggio": round(mos - 2.0 * wer + premio, 3)}
 
 
 def main(copione, cartella):
@@ -101,9 +117,14 @@ def main(copione, cartella):
             y = cand[scelta]
         else:
             y = cand[0]
-        y, _ = librosa.effects.trim(y, top_db=40, frame_length=1024, hop_length=128)
-        if len(y) > 2 * fade:
-            y[:fade] *= np.linspace(0, 1, fade); y[-fade:] *= np.linspace(1, 0, fade)
+        # v4 (10/12/2026, Andrea: fine frase poco conclusiva prima dei salti): si taglia il silenzio
+        # ma si tiene la coda naturale della voce (CODA s) con una dissolvenza più lunga.
+        _, (a_i, b_i) = librosa.effects.trim(y, top_db=40, frame_length=1024, hop_length=128)
+        b_i = min(len(y), b_i + int(CODA * sr))
+        y = y[a_i:b_i].copy()
+        fo = int(0.07 * sr)
+        if len(y) > fade + fo:
+            y[:fade] *= np.linspace(0, 1, fade); y[-fo:] *= np.linspace(1, 0, fo)
         dur = len(y) / sr
         # tempi delle righe nel blocco: in proporzione ai caratteri (stima)
         lun = [len(testo[i]) + 8 for i in idx]; tot = sum(lun); a = pos
