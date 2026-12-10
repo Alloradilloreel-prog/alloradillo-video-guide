@@ -21,8 +21,9 @@
  "scene": [
   {
    "righe": "firma_inizio",
-   "grande": "Ahoj, ciao!",
-   "taglia": 190
+   "grande": "Perché si chiamano robot?",
+   "icona": "robot",
+   "taglia": 150
   },
   {
    "righe": [
@@ -30,7 +31,6 @@
    ],
    "grande": "Robot in casa",
    "piccolo": "bucato, piatti… e niente stipendio",
-   "icona": "robot",
    "taglia": 170
   },
   {
@@ -106,5 +106,6 @@
    "piccolo": "@alloradilloarte",
    "taglia": 190
   }
- ]
+ ],
+ "copertina": "la prima scena è la copertina: domanda + icona (regola anteprime 10/12/2026)"
 }
