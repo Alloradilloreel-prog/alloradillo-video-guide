@@ -46,7 +46,7 @@ jobs:
           for c in ${{ steps.quali.outputs.lista }}; do
             n=$(basename "$c" .txt)
             python scripts/tts.py "$c" "uscite/$n"
-            flac -s --best -f "uscite/$n/voce.wav" -o "uscite/$n/voce.flac"
+            ffmpeg -v error -y -i "uscite/$n/voce.wav" -sample_fmt s16 -c:a flac "uscite/$n/voce.flac"
           done
       - name: Salva sul ramo uscite
         if: steps.quali.outputs.lista != ''
