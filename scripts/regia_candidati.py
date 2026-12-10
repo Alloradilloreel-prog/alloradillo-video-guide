@@ -5,6 +5,7 @@ Non sceglie e non pubblica: prepara per la regia del sabato pomeriggio (Claude +
 regia/candidati.json sul ramo uscite con:
   - articoli usciti negli ultimi 8 giorni su alloradillo.com (titolo, link, categorie, immagine in evidenza);
   - articoli «sempreverdi» sui temi dei gruppi (Praga, Repubblica Ceca, Brno, parole...), con immagine;
+  - articoli usciti negli ANNI PASSATI nella settimana che sta per cominciare (ricorrenze che tornano ogni anno);
   - video pronti sul ramo uscite (pubblicati/ e bozze/) con l'indirizzo pubblico per la pubblicazione.
 Uso: python scripts/regia_candidati.py CARTELLA_RAMO_USCITE FILE_USCITA
 """
@@ -65,6 +66,21 @@ def main():
         except Exception as e:
             dati["errori"].append(f"tema {t}: {e}")
     dati["sempreverdi"] = sempre
+    # RICORRENZE (Andrea 10/12/2026): articoli usciti NEGLI ANNI PASSATI nella stessa settimana che sta per
+    # cominciare (es. il giorno più lungo dell'anno, anniversari, feste): ogni anno tornano da soli in regia.
+    anni, inizio = [], oggi + datetime.timedelta(days=1)
+    for k in range(1, 8):
+        try:
+            a0 = inizio.replace(year=inizio.year - k) - datetime.timedelta(days=1)
+        except ValueError:
+            continue
+        a1 = a0 + datetime.timedelta(days=9)
+        try:
+            for a in articoli({"after": a0.isoformat() + "T00:00:00", "before": a1.isoformat() + "T23:59:59", "per_page": 50}):
+                a["anni_fa"] = k; anni.append(a)
+        except Exception as e:
+            dati["errori"].append(f"anni passati {k}: {e}")
+    dati["stessa_settimana_anni_passati"] = anni
     video = []
     for p in sorted(list(ramo.glob("pubblicati/*.mp4")) + list(ramo.glob("bozze/*/*.mp4"))):
         rel = p.relative_to(ramo).as_posix()
@@ -73,7 +89,7 @@ def main():
     dati["video"] = video
     uscita.parent.mkdir(parents=True, exist_ok=True)
     json.dump(dati, open(uscita, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"nuovi {len(dati['nuovi'])}, sempreverdi {len(sempre)}, video {len(video)}, errori {len(dati['errori'])}")
+    print(f"anni passati {len(anni)}, nuovi {len(dati['nuovi'])}, sempreverdi {len(sempre)}, video {len(video)}, errori {len(dati['errori'])}")
 
 
 if __name__ == "__main__":
