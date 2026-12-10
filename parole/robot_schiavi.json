@@ -1,0 +1,738 @@
+[
+ {
+  "inizio": 0.0,
+  "fine": 5.3,
+  "testo": "I robot stanno arrivando nelle nostre case, piegano il bucato, caricano la lavastoviglie",
+  "parole": [
+   [
+    0.0,
+    0.16,
+    " I"
+   ],
+   [
+    0.16,
+    0.48,
+    " robot"
+   ],
+   [
+    0.48,
+    0.86,
+    " stanno"
+   ],
+   [
+    0.86,
+    1.28,
+    " arrivando"
+   ],
+   [
+    1.28,
+    1.46,
+    " nelle"
+   ],
+   [
+    1.46,
+    1.86,
+    " nostre"
+   ],
+   [
+    1.86,
+    2.36,
+    " case,"
+   ],
+   [
+    2.82,
+    3.12,
+    " piegano"
+   ],
+   [
+    3.12,
+    3.32,
+    " il"
+   ],
+   [
+    3.32,
+    3.86,
+    " bucato,"
+   ],
+   [
+    4.12,
+    4.38,
+    " caricano"
+   ],
+   [
+    4.38,
+    4.58,
+    " la"
+   ],
+   [
+    4.58,
+    5.3,
+    " lavastoviglie"
+   ]
+  ]
+ },
+ {
+  "inizio": 5.3,
+  "fine": 6.88,
+  "testo": "e non chiedono mai lo stipendio.",
+  "parole": [
+   [
+    5.3,
+    5.48,
+    " e"
+   ],
+   [
+    5.48,
+    5.66,
+    " non"
+   ],
+   [
+    5.66,
+    5.96,
+    " chiedono"
+   ],
+   [
+    5.96,
+    6.16,
+    " mai"
+   ],
+   [
+    6.16,
+    6.32,
+    " lo"
+   ],
+   [
+    6.32,
+    6.88,
+    " stipendio."
+   ]
+  ]
+ },
+ {
+  "inizio": 8.06,
+  "fine": 10.92,
+  "testo": "Serbi perfetti, e il loro nome lo diceva già.",
+  "parole": [
+   [
+    8.06,
+    8.44,
+    " Serbi"
+   ],
+   [
+    8.44,
+    9.08,
+    " perfetti,"
+   ],
+   [
+    9.42,
+    9.62,
+    " e"
+   ],
+   [
+    9.62,
+    9.66,
+    " il"
+   ],
+   [
+    9.66,
+    9.86,
+    " loro"
+   ],
+   [
+    9.86,
+    10.08,
+    " nome"
+   ],
+   [
+    10.08,
+    10.32,
+    " lo"
+   ],
+   [
+    10.32,
+    10.68,
+    " diceva"
+   ],
+   [
+    10.68,
+    10.92,
+    " già."
+   ]
+  ]
+ },
+ {
+  "inizio": 11.58,
+  "fine": 17.22,
+  "testo": "Robot è una parola cieca, viene da robota, il lavoro forzato che i serbi dovevano al",
+  "parole": [
+   [
+    11.58,
+    11.98,
+    " Robot"
+   ],
+   [
+    11.98,
+    12.3,
+    " è"
+   ],
+   [
+    12.3,
+    12.54,
+    " una"
+   ],
+   [
+    12.54,
+    12.8,
+    " parola"
+   ],
+   [
+    12.8,
+    13.48,
+    " cieca,"
+   ],
+   [
+    13.74,
+    13.9,
+    " viene"
+   ],
+   [
+    13.9,
+    14.14,
+    " da"
+   ],
+   [
+    14.14,
+    14.6,
+    " robota,"
+   ],
+   [
+    14.96,
+    15.2,
+    " il"
+   ],
+   [
+    15.2,
+    15.4,
+    " lavoro"
+   ],
+   [
+    15.4,
+    16.0,
+    " forzato"
+   ],
+   [
+    16.0,
+    16.16,
+    " che"
+   ],
+   [
+    16.16,
+    16.34,
+    " i"
+   ],
+   [
+    16.34,
+    16.58,
+    " serbi"
+   ],
+   [
+    16.58,
+    17.02,
+    " dovevano"
+   ],
+   [
+    17.02,
+    17.22,
+    " al"
+   ]
+  ]
+ },
+ {
+  "inizio": 17.22,
+  "fine": 17.66,
+  "testo": "padrone.",
+  "parole": [
+   [
+    17.22,
+    17.66,
+    " padrone."
+   ]
+  ]
+ },
+ {
+  "inizio": 18.7,
+  "fine": 23.42,
+  "testo": "E dentro robota c'è una radice slava antichissima, rab, cioè schiavo.",
+  "parole": [
+   [
+    18.7,
+    18.96,
+    " E"
+   ],
+   [
+    18.96,
+    19.3,
+    " dentro"
+   ],
+   [
+    19.3,
+    19.94,
+    " robota"
+   ],
+   [
+    19.94,
+    20.18,
+    " c"
+   ],
+   [
+    20.18,
+    20.32,
+    "'è"
+   ],
+   [
+    20.32,
+    20.54,
+    " una"
+   ],
+   [
+    20.54,
+    20.96,
+    " radice"
+   ],
+   [
+    20.96,
+    21.3,
+    " slava"
+   ],
+   [
+    21.3,
+    22.02,
+    " antichissima,"
+   ],
+   [
+    22.28,
+    22.44,
+    " rab,"
+   ],
+   [
+    22.66,
+    22.82,
+    " cioè"
+   ],
+   [
+    22.82,
+    23.42,
+    " schiavo."
+   ]
+  ]
+ },
+ {
+  "inizio": 24.6,
+  "fine": 30.94,
+  "testo": "La parola nasce a Praga nel 1920 in un'opera teatrale di Carer-Chapec.",
+  "parole": [
+   [
+    24.6,
+    25.2,
+    " La"
+   ],
+   [
+    25.2,
+    25.56,
+    " parola"
+   ],
+   [
+    25.56,
+    25.94,
+    " nasce"
+   ],
+   [
+    25.94,
+    26.2,
+    " a"
+   ],
+   [
+    26.2,
+    26.6,
+    " Praga"
+   ],
+   [
+    26.6,
+    26.92,
+    " nel"
+   ],
+   [
+    26.92,
+    28.22,
+    " 1920"
+   ],
+   [
+    28.22,
+    28.86,
+    " in"
+   ],
+   [
+    28.86,
+    29.04,
+    " un"
+   ],
+   [
+    29.04,
+    29.34,
+    "'opera"
+   ],
+   [
+    29.34,
+    29.9,
+    " teatrale"
+   ],
+   [
+    29.9,
+    30.18,
+    " di"
+   ],
+   [
+    30.18,
+    30.5,
+    " Carer"
+   ],
+   [
+    30.5,
+    30.94,
+    "-Chapec."
+   ]
+  ]
+ },
+ {
+  "inizio": 31.84,
+  "fine": 37.24,
+  "testo": "Chapec voleva chiamare i suoi operai artificiali labori, dal latino, ma gli sembrava troppo",
+  "parole": [
+   [
+    31.84,
+    32.28,
+    " Chapec"
+   ],
+   [
+    32.28,
+    32.66,
+    " voleva"
+   ],
+   [
+    32.66,
+    33.14,
+    " chiamare"
+   ],
+   [
+    33.14,
+    33.18,
+    " i"
+   ],
+   [
+    33.18,
+    33.38,
+    " suoi"
+   ],
+   [
+    33.38,
+    33.7,
+    " operai"
+   ],
+   [
+    33.7,
+    34.34,
+    " artificiali"
+   ],
+   [
+    34.34,
+    35.02,
+    " labori,"
+   ],
+   [
+    35.22,
+    35.46,
+    " dal"
+   ],
+   [
+    35.46,
+    35.94,
+    " latino,"
+   ],
+   [
+    36.16,
+    36.36,
+    " ma"
+   ],
+   [
+    36.36,
+    36.54,
+    " gli"
+   ],
+   [
+    36.54,
+    36.94,
+    " sembrava"
+   ],
+   [
+    36.94,
+    37.24,
+    " troppo"
+   ]
+  ]
+ },
+ {
+  "inizio": 37.24,
+  "fine": 37.78,
+  "testo": "da libro.",
+  "parole": [
+   [
+    37.24,
+    37.42,
+    " da"
+   ],
+   [
+    37.42,
+    37.78,
+    " libro."
+   ]
+  ]
+ },
+ {
+  "inizio": 39.12,
+  "fine": 42.16,
+  "testo": "Allora chiese al fratello Josef, che era pittore.",
+  "parole": [
+   [
+    39.12,
+    39.52,
+    " Allora"
+   ],
+   [
+    39.52,
+    39.78,
+    " chiese"
+   ],
+   [
+    39.78,
+    39.94,
+    " al"
+   ],
+   [
+    39.94,
+    40.3,
+    " fratello"
+   ],
+   [
+    40.3,
+    40.94,
+    " Josef,"
+   ],
+   [
+    41.14,
+    41.22,
+    " che"
+   ],
+   [
+    41.22,
+    41.38,
+    " era"
+   ],
+   [
+    41.38,
+    42.16,
+    " pittore."
+   ]
+  ]
+ },
+ {
+  "inizio": 43.18,
+  "fine": 48.38,
+  "testo": "E Josef, mentre dipingeva, col pennello tra i denti, rispose, chiamale i roboti.",
+  "parole": [
+   [
+    43.18,
+    43.36,
+    " E"
+   ],
+   [
+    43.36,
+    44.14,
+    " Josef,"
+   ],
+   [
+    44.3,
+    44.46,
+    " mentre"
+   ],
+   [
+    44.46,
+    45.18,
+    " dipingeva,"
+   ],
+   [
+    45.22,
+    45.4,
+    " col"
+   ],
+   [
+    45.4,
+    45.84,
+    " pennello"
+   ],
+   [
+    45.84,
+    45.98,
+    " tra"
+   ],
+   [
+    45.98,
+    46.16,
+    " i"
+   ],
+   [
+    46.16,
+    46.54,
+    " denti,"
+   ],
+   [
+    46.74,
+    47.1,
+    " rispose,"
+   ],
+   [
+    47.26,
+    47.52,
+    " chiamale"
+   ],
+   [
+    47.52,
+    47.74,
+    " i"
+   ],
+   [
+    47.74,
+    48.38,
+    " roboti."
+   ]
+  ]
+ },
+ {
+  "inizio": 48.8,
+  "fine": 52.74,
+  "testo": "E come finisce l'opera, i robot si ribellano ai loro padroni.",
+  "parole": [
+   [
+    48.8,
+    49.02,
+    " E"
+   ],
+   [
+    49.02,
+    49.18,
+    " come"
+   ],
+   [
+    49.18,
+    49.56,
+    " finisce"
+   ],
+   [
+    49.56,
+    49.72,
+    " l"
+   ],
+   [
+    49.72,
+    50.22,
+    "'opera,"
+   ],
+   [
+    50.5,
+    50.66,
+    " i"
+   ],
+   [
+    50.66,
+    50.92,
+    " robot"
+   ],
+   [
+    50.92,
+    51.14,
+    " si"
+   ],
+   [
+    51.14,
+    51.56,
+    " ribellano"
+   ],
+   [
+    51.56,
+    51.64,
+    " ai"
+   ],
+   [
+    51.64,
+    51.88,
+    " loro"
+   ],
+   [
+    51.88,
+    52.74,
+    " padroni."
+   ]
+  ]
+ },
+ {
+  "inizio": 54.48,
+  "fine": 57.18,
+  "testo": "Speriamo che quelli di casa non l'abbiano letta.",
+  "parole": [
+   [
+    54.48,
+    55.0,
+    " Speriamo"
+   ],
+   [
+    55.0,
+    55.18,
+    " che"
+   ],
+   [
+    55.18,
+    55.46,
+    " quelli"
+   ],
+   [
+    55.46,
+    55.62,
+    " di"
+   ],
+   [
+    55.62,
+    56.0,
+    " casa"
+   ],
+   [
+    56.0,
+    56.32,
+    " non"
+   ],
+   [
+    56.32,
+    56.48,
+    " l"
+   ],
+   [
+    56.48,
+    56.72,
+    "'abbiano"
+   ],
+   [
+    56.72,
+    57.18,
+    " letta."
+   ]
+  ]
+ }
+]
