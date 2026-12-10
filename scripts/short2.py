@@ -7,6 +7,8 @@ Uso: python scripts/short2.py spec.json piano.json parole.json audio.wav out.mp4
 """
 import difflib, json, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bandiere  # regola 11/12/2026: bandierine del paese nell'angolo
 
 W, H = 1080, 1920
 INK = (28, 30, 38); PAPER = (240, 232, 216); OCHRE = (196, 140, 62); HL = (236, 178, 84); GREY = (150, 145, 140)
@@ -86,6 +88,7 @@ def icona(d, nome, cx, cy):
 
 
 TESTATA = "ALLORADILLO · ARTE E VIAGGI"
+BANDIERE = []  # es. ["cz"] o ["cz", "it"]: obbligatorie per ogni argomento ceco (regola 11/12/2026)
 
 
 def scheda(sc, path):
@@ -106,8 +109,9 @@ def scheda(sc, path):
     if sc.get("piccolo"):
         y += 10; d.rectangle([W//2-50, y-30, W//2+50, y-25], fill=OCHRE)
         fp = F(ITAL, 62)
-        for r in wrap(d, sc["piccolo"], fp, W - 180):
+        for r in (sc["piccolo"].split("\n") if "\n" in sc["piccolo"] else wrap(d, sc["piccolo"], fp, W - 180)):
             d.text((W // 2, y + 20), r, font=fp, fill=OCHRE, anchor="mm"); y += 72
+    if BANDIERE: bandiere.disegna(im, BANDIERE)
     im.save(path)
 
 
@@ -186,9 +190,14 @@ def sottotitolo(blocco, attiva, path):
 
 
 def main(spec_p, piano_p, parole_p, audio, out):
-    global TESTATA
+    global TESTATA, BANDIERE
     spec = json.load(open(spec_p, encoding="utf-8")); piano = json.load(open(piano_p))
     TESTATA = spec.get("testata", TESTATA)
+    BANDIERE = spec.get("bandiere", [])
+    tutto = " ".join([spec.get("titolo", "")] + spec.get("testo_detto", []))
+    if re.search(r"\b(cec[oaih]e?|ceche|cechia|praga|brno|moravia|boemia|čapek)\b|[čřěůš]", tutto, re.I) and not BANDIERE:
+        sys.exit("ERRORE (regola 11/12/2026): argomento ceco senza bandiere. Aggiungi nel progetto "
+                 "\"bandiere\": [\"cz\"] (solo Cechia) o [\"cz\", \"it\"] (legame Italia-Cechia).")
     tmp = tempfile.mkdtemp()
     # scene espanse come in short_chiusura (la chiusura vera occupa più voci del piano)
     sch = []
