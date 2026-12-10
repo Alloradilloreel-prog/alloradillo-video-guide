@@ -1,0 +1,1381 @@
+{
+ "creato": "2026-12-10T16:59+00:00",
+ "errori": [],
+ "categorie": {
+  "26": "'Les Fleurs du Mal'",
+  "3": "Allora GUARDA !!!",
+  "4": "Allora LEGGI !!!",
+  "5": "Allora MUOVITI !!!",
+  "6": "Allora VIAGGIA !!!",
+  "35689": "Allora, di' la tua!",
+  "35688": "Allora, dillo. – I vostri testi",
+  "2682": "AMERICHE",
+  "35172": "Arte&Dintorni",
+  "13": "ARTISTI",
+  "25": "Biografie",
+  "7": "CANZONI - Testi",
+  "11495": "Canzoni Anarchiche",
+  "33556": "CECHIA (Repubblica Ceca)",
+  "8": "CINEMA",
+  "11135": "Cinema & Libri",
+  "11238": "Cinema Anarchico",
+  "28": "COCINA MEXICANA",
+  "2389": "COMER EN TULUM",
+  "3124": "CON LE PAROLE DI",
+  "18": "COOList",
+  "2390": "DORMIR EN TULUM",
+  "35844": "Ecco perché",
+  "3174": "FIABE FAVOLE TRADIZIONI POPOLARI",
+  "34766": "FIST",
+  "12": "FOTO DEL GIORNO",
+  "2683": "GUATEMALA",
+  "35905": "Guide",
+  "9": "ITINERARI D’ARTE",
+  "35687": "La parola del giorno",
+  "14": "Leggi un pensiero",
+  "19": "LETTO DA QUALCHE PARTE",
+  "15": "LIBRI - Recensioni",
+  "35630": "Lo sapevi?",
+  "23029": "Lyon - Lione",
+  "16": "MESSICO",
+  "29582": "MOVIMENTI",
+  "2391": "NOCHE EN TULUM",
+  "2680": "OCCIDENTE",
+  "16409": "OCCITANIA",
+  "1571": "ORIENTE",
+  "9579": "PANAMA",
+  "35818": "Parole",
+  "35819": "Parole e genere",
+  "35908": "Parole in viaggio",
+  "27": "POESIA",
+  "6467": "POESIA",
+  "33760": "RACCONTI",
+  "20": "SCRIVERE",
+  "29583": "Senza categoria",
+  "21": "STREET - ART",
+  "2852": "SULLA SOCIETA'",
+  "2392": "TATTOO EN TULUM",
+  "2388": "TULUM",
+  "1": "Uncategorized"
+ },
+ "nuovi": [
+  {
+   "id": 29536,
+   "titolo": "Addio a Frank Miller, il fumettista che ha reinventato Daredevil e Batman",
+   "link": "https://www.alloradillo.com/frank-miller-opere-fondamentali-da-dove-iniziare/",
+   "data": "2026-12-10",
+   "categorie": [
+    35844
+   ],
+   "estratto": "Frank Miller è morto il 6 dicembre a New York, a 69 anni: ha reinventato Daredevil e Batman, creato Sin City e 300. Da dove cominciare a leggerlo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frank-miller-addio-card.jpg"
+  },
+  {
+   "id": 26577,
+   "titolo": "Grazia Deledda, «Canne al vento»",
+   "link": "https://www.alloradillo.com/grazia-deledda-canne-al-vento/",
+   "data": "2026-12-10",
+   "categorie": [
+    15
+   ],
+   "estratto": "«Canne al vento» di Grazia Deledda, unica italiana premio Nobel per la letteratura: Efix, le dame Pintor, Galte e la colpa che piega gli uomini come canne.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/grazia-deledda-nomellini.jpg"
+  },
+  {
+   "id": 29349,
+   "titolo": "La tua collezione merita una casa: come creare il sito della tua collezione d’arte",
+   "link": "https://www.alloradillo.com/sito-collezione-arte/",
+   "data": "2026-12-10",
+   "categorie": [
+    35905
+   ],
+   "estratto": "Una collezione d’arte privata può avere il suo sito: come catalogare le opere, che cosa pubblicare e che cosa no, e come farsi conoscere da artisti e archivi.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/sito-collezione-arte.jpg"
+  },
+  {
+   "id": 23757,
+   "titolo": "GUGGING: vent’anni di Art brut alle porte di Vienna",
+   "link": "https://www.alloradillo.com/museum-gugging-20-anni-art-brut-vienna/",
+   "data": "2026-12-09",
+   "categorie": [
+    9
+   ],
+   "estratto": "Dall’ospedale psichiatrico alla casa degli artisti: il Museum Gugging festeggia vent’anni di Art brut con Walla e Hauser, a mezz’ora da Vienna, fino al 17/1.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/haus-der-kuenstler-gugging.jpg"
+  },
+  {
+   "id": 26575,
+   "titolo": "Perché Emily Dickinson pubblicò in vita solo una decina di poesie?",
+   "link": "https://www.alloradillo.com/emily-dickinson-perche-non-pubblico-poesie/",
+   "data": "2026-12-09",
+   "categorie": [
+    35630,
+    27
+   ],
+   "estratto": "Emily Dickinson scrisse quasi 1.800 poesie ma ne pubblicò in vita solo una decina: la scelta di non pubblicare, Higginson e la scoperta dei fascicoli.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/emily-dickinson-homestead-amherst.jpg"
+  },
+  {
+   "id": 26573,
+   "titolo": "FILM BIANCO – Krzysztof Kieślowski: l’uguaglianza, l’amore e la Polonia che cambia",
+   "link": "https://www.alloradillo.com/film-bianco-kieslowski-tre-colori/",
+   "data": "2026-12-08",
+   "categorie": [
+    8
+   ],
+   "estratto": "«Film bianco» di Krzysztof Kieślowski, secondo capitolo di «Tre colori»: Karol, Dominique, la Polonia dopo il 1989 e l’uguaglianza come vendetta d’amore.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/film-bianco-locandina.jpg"
+  },
+  {
+   "id": 29344,
+   "titolo": "Scrivi? Fatti leggere: come aprire il tuo blog letterario in un pomeriggio",
+   "link": "https://www.alloradillo.com/come-aprire-blog-letterario/",
+   "data": "2026-12-08",
+   "categorie": [
+    35905,
+    20
+   ],
+   "estratto": "Poesie e racconti chiusi nel cassetto? Come aprire un blog letterario tutto tuo in un pomeriggio, senza saper programmare, e trovare i primi lettori.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/blog-letterario-fatti-leggere.jpg"
+  },
+  {
+   "id": 29334,
+   "titolo": "Un museo per Mario Sironi: riscoperta o celebrazione?",
+   "link": "https://www.alloradillo.com/museo-sironi-roma-pro-contro/",
+   "data": "2026-12-08",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Roma avrà nel 2027 un museo dedicato a Mario Sironi, grande pittore e fascista convinto. Riscoperta doverosa o rischio di celebrazione? Le ragioni dei due lati.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/museo-sironi-di-la-tua-social.jpg"
+  },
+  {
+   "id": 29337,
+   "titolo": "Allora, di’ la tua! Qui non si tifa: si ragiona",
+   "link": "https://www.alloradillo.com/allora-di-la-tua-qui-non-si-tifa/",
+   "data": "2026-12-08",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Oggi ogni notizia diventa una partita da stadio. La nuova rubrica di Alloradillo fa il contrario: i due lati di un fatto, il terreno comune, poi la tua idea.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/allora-di-la-tua-qui-non-si-tifa.jpg"
+  },
+  {
+   "id": 26686,
+   "titolo": "5 poesie di Dino Campana: La Chimera, L’invetriata, Giardino autunnale, La sera di fiera, Viaggio a Montevideo",
+   "link": "https://www.alloradillo.com/5-poesie-dino-campana-canti-orfici/",
+   "data": "2026-12-08",
+   "categorie": [
+    27
+   ],
+   "estratto": "Cinque poesie di Dino Campana dai Canti orfici, con la storia del poeta di Marradi e del manoscritto perduto e riscritto a memoria.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/dino-campana-poeta.jpg"
+  },
+  {
+   "id": 22616,
+   "titolo": "5 poesie di Guido Gozzano: La differenza, Il filo, Speranza",
+   "link": "https://www.alloradillo.com/poesie-guido-gozzano-la-differenza-il-filo-speranza/",
+   "data": "2026-12-07",
+   "categorie": [
+    27
+   ],
+   "estratto": "Cinque sonetti di Guido Gozzano da «La via del rifugio»: La differenza, Il filo, Ora di grazia, Speranza, L’inganno.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/villa-il-meleto-aglie-gozzano.jpg"
+  },
+  {
+   "id": 26569,
+   "titolo": "Santa Lucia è davvero il giorno più corto dell’anno? Il proverbio spiegato",
+   "link": "https://www.alloradillo.com/santa-lucia-giorno-piu-corto-proverbio/",
+   "data": "2026-12-07",
+   "categorie": [
+    3174,
+    35630
+   ],
+   "estratto": "Santa Lucia è il giorno più corto? No, ma il proverbio ha una ragione: il vecchio calendario giuliano, la riforma del 1582 e il tramonto più precoce.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/santa-lucia-francesco-del-cossa.jpg"
+  },
+  {
+   "id": 23855,
+   "titolo": "Simone Migliazza | Un posto per tutti",
+   "link": "https://www.alloradillo.com/simone-migliazza-un-posto-per-tutti/",
+   "data": "2026-12-06",
+   "categorie": [
+    27
+   ],
+   "estratto": "Una cena, una lezione, i discorsi intorno alla nostra natura spaventosa: le poesie di SIMONE MIGLIAZZA da «Un posto per tutti», a cura di Luigi Riccio.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/un-posto-per-tutti-migliazza-inverso.jpg"
+  },
+  {
+   "id": 23756,
+   "titolo": "DEMEURE DU CHAOS: l’apocalisse scolpita alle porte di Lione",
+   "link": "https://www.alloradillo.com/demeure-du-chaos-lione/",
+   "data": "2026-12-05",
+   "categorie": [
+    9
+   ],
+   "estratto": "Teschi d’acciaio, facciate nere, un parco che di sera si accende di rosa: la Demeure du Chaos di Thierry Ehrmann, vicino a Lione, apre il 10 dicembre.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/demeure-du-chaos-saint-romain-au-mont-dor.jpg"
+  },
+  {
+   "id": 26394,
+   "titolo": "JE T’ADORE À L’ÉGAL DE LA VOÛTE NOCTURNE (Ti adoro come la volta notturna) – Charles Baudelaire, I fiori del male: testo e traduzione",
+   "link": "https://www.alloradillo.com/je-t-adore-a-l-egal-de-la-voute-nocturne-baudelaire-testo-traduzione/",
+   "data": "2026-12-05",
+   "categorie": [
+    26
+   ],
+   "estratto": "«Je t’adore à l’égal de la voûte nocturne» di Charles Baudelaire: testo originale in francese e traduzione in italiano della poesia dei Fiori del male.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/charles-baudelaire-carjat.jpg"
+  },
+  {
+   "id": 23847,
+   "titolo": "Antonia Pozzi, «Parole»",
+   "link": "https://www.alloradillo.com/antonia-pozzi-parole/",
+   "data": "2026-12-05",
+   "categorie": [
+    15
+   ],
+   "estratto": "Nessuna poesia pubblicata in vita, un padre che corresse i suoi versi, due studiose che li restituirono: «Parole» di ANTONIA POZZI, un diario in versi.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/antonia-pozzi-parole.jpg"
+  },
+  {
+   "id": 23897,
+   "titolo": "MONET: cento anni fa moriva il pittore delle Ninfee, e Parigi lo celebra con «Dipingere il tempo»",
+   "link": "https://www.alloradillo.com/monet-centenario-ninfee-orangerie-dipingere-il-tempo/",
+   "data": "2026-12-05",
+   "categorie": [
+    35630
+   ],
+   "estratto": "Cento anni fa moriva Claude Monet: la mostra «Dipingere il tempo» all’Orangerie, le Ninfee, la cataratta che cambiò i suoi colori e la promessa a Clemenceau.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/monet-ninfee-centenario.jpg"
+  },
+  {
+   "id": 23845,
+   "titolo": "FILM BLU – Krzysztof Kieślowski: la libertà di chi non ha più niente da perdere",
+   "link": "https://www.alloradillo.com/film-blu-kieslowski/",
+   "data": "2026-12-04",
+   "categorie": [
+    8
+   ],
+   "estratto": "Una zolletta di zucchero che si scioglie, una piscina di notte, una musica che torna: «Film blu» di KRZYSZTOF KIEŚLOWSKI, Leone d’oro con Juliette Binoche.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/film-blu-locandina.jpg"
+  },
+  {
+   "id": 23843,
+   "titolo": "5 poesie di ISABELLA ANDREINI: sonetti e madrigali dalle «Rime» dell’attrice del Cinquecento",
+   "link": "https://www.alloradillo.com/isabella-andreini-poesie/",
+   "data": "2026-12-04",
+   "categorie": [
+    27
+   ],
+   "estratto": "La più celebre attrice del Cinquecento era anche poetessa: cinque testi dalle «Rime» di ISABELLA ANDREINI, tra i finti ardori della scena e gli amori veri.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/isabella-andreini.jpg"
+  },
+  {
+   "id": 25534,
+   "titolo": "I FIORI DEL MALE di Baudelaire: guida completa alle poesie, ai temi e alle traduzioni",
+   "link": "https://www.alloradillo.com/i-fiori-del-male-baudelaire-guida-poesie/",
+   "data": "2026-12-04",
+   "categorie": [
+    26,
+    35630
+   ],
+   "estratto": "Guida ai Fiori del male di Charles Baudelaire: cos’è, il processo del 1857, le sezioni, i temi e tutte le poesie con traduzione in italiano su Alloradillo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/charles-baudelaire-carjat.jpg"
+  },
+  {
+   "id": 23849,
+   "titolo": "Lidija Dimkovska | Condizione di confine",
+   "link": "https://www.alloradillo.com/lidija-dimkovska-condizione-di-confine/",
+   "data": "2026-12-03",
+   "categorie": [
+    27
+   ],
+   "estratto": "Il cuore di Chopin murato in una colonna, un dado senza facce, il lutto che non finisce: le poesie di LIDIJA DIMKOVSKA da «Condizione di confine», in italiano.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/condizione-di-confine-dimkovska-inverso.jpg"
+  },
+  {
+   "id": 23841,
+   "titolo": "Nicola Lagioia, «Santa Barbara»",
+   "link": "https://www.alloradillo.com/lagioia-santa-barbara/",
+   "data": "2026-12-03",
+   "categorie": [
+    15
+   ],
+   "estratto": "Una santa che legge il cuore delle donne, due famiglie, la Puglia dalla miseria al boom: «Santa Barbara», il nuovo romanzo di NICOLA LAGIOIA per Einaudi.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/lagioia-santa-barbara.jpg"
+  },
+  {
+   "id": 23696,
+   "titolo": "CATTELAN: NIGHT, la notte di Berlino nella sala di vetro di Mies van der Rohe",
+   "link": "https://www.alloradillo.com/cattelan-night-berlino-mostra/",
+   "data": "2026-12-02",
+   "categorie": [
+    9
+   ],
+   "estratto": "Berlino, Neue Nationalgalerie: Maurizio Cattelan con NIGHT fino al 7 marzo 2027, le opere in mostra, orari, biglietti e consigli per la visita",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/cattelan-night-neue-nationalgalerie.jpg"
+  }
+ ],
+ "sempreverdi": [
+  {
+   "id": 23013,
+   "titolo": "Libri di poesia da regalare: otto proposte per chi ama i versi",
+   "link": "https://www.alloradillo.com/libri-di-poesia-da-regalare/",
+   "data": "2026-11-12",
+   "categorie": [
+    27
+   ],
+   "estratto": "Otto libri di poesia da regalare, dai classici alle voci contemporanee, con testo a fronte e poetesse: una guida ragionata per scegliere il dono giusto.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/libri-di-poesia-da-regalare.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 22482,
+   "titolo": "KAREL TRINKEWITZ: The Hacking Man from Bohemia",
+   "link": "https://www.alloradillo.com/karel-trinkewitz-the-hacking-man-from-bohemia/",
+   "data": "2026-10-20",
+   "categorie": [
+    35172,
+    13,
+    25,
+    33556
+   ],
+   "estratto": "Karel Trinkewitz lo ripeteva senza stancarsi: tutta la sua opera, diceva, è collage. E aveva ragione, perché collage era anche la sua vita. Un ragazzo boemo di famiglia mista, un poeta e un grafico, un dissidente che spedisce cartoline ritagliate a un drammaturgo in prigione, un esule che ad Amburgo",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/10/artworks-1LVJcTpnSytx6tgS-SmKYog-t500x500.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 22209,
+   "titolo": "JAROSLAV SERPAN – Alchimista dei segni tra Scienza, Storia e Avanguardia",
+   "link": "https://www.alloradillo.com/serpan-lalchimista-segnico-tra-scienza-storia-e-avanguardia/",
+   "data": "2026-06-13",
+   "categorie": [
+    35172,
+    13,
+    25,
+    33556
+   ],
+   "estratto": "Il percorso biografico e intellettuale di Iaroslav Serpan, nato a Praga nel 1922 da genitori russi con il nome di Jaroslav Serpan, si sviluppa lungo una complessa linea di fratture e innesti geopolitici che segneranno per sempre la sua produzione artistica. Nel 1924, a soli due anni, l’artista si tr",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/06/JAROSLAV-SERPAN-.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 22171,
+   "titolo": "Jiří Kolář: Il Funambolo del Verbo e l’Alchimista del Frammento",
+   "link": "https://www.alloradillo.com/jiri-kolar-il-funambolo-del-verbo-e-lalchimista-del-frammento/",
+   "data": "2026-05-08",
+   "categorie": [
+    35172,
+    25,
+    33556
+   ],
+   "estratto": "Jiří Kolář ha tolto alla parola il suo compito più ovvio, essere letta, e ne ha fatto un materiale da tagliare, strappare e rimontare. Era un poeta prima di essere un artista, e il passaggio dalla pagina al collage non fu una rinuncia: lui stesso chiamava «poesia» tutto quello che faceva, compresi i",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/05/jiri-kolar-22Trpka-Pisen22-.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 21815,
+   "titolo": "È qui che finisce davvero l’Europa… (da L’officina del diavolo – Jáchym Topol)",
+   "link": "https://www.alloradillo.com/e-qui-che-finisce-davvero-leuropa-da-lofficina-del-diavolo-jachym-topol/",
+   "data": "2025-11-26",
+   "categorie": [
+    33556,
+    2852
+   ],
+   "estratto": "Mio nonno è di Košice, continua Sara, bene, in Slovacchia ferrovie e cellulari funzionano, comincerò da lì, mi son detta e mi sono messa in viaggio per Košice, e laggiù, dopo essermi guardata un po’ intorno, i caffè, le piccole botteghe e i negozietti sul corso principale e anche le sale d’aspetto d",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/11/LOfficina-del-diavolo-Jachym-Topol.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 21733,
+   "titolo": "Jana Černá. Biografia",
+   "link": "https://www.alloradillo.com/jana-cerna-biografia/",
+   "data": "2025-04-28",
+   "categorie": [
+    13,
+    25,
+    33556,
+    27
+   ],
+   "estratto": "Jana Černá (Krejcarová), poetessa e scrittrice ceca, figlia di Milena Jesenská e compagna di Egon Bondy: vita, opere e underground praghese.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/stolperstein-milena-jesenska.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 21722,
+   "titolo": "GOTTLAND di Mariusz Szczygieł (Recensione libro)",
+   "link": "https://www.alloradillo.com/gottland-di-mariusz-szczygiel-recensione-libro/",
+   "data": "2025-04-03",
+   "categorie": [
+    33556,
+    15
+   ],
+   "estratto": "Il grande successo letterario di Mariusz Szczygieł si deve a questo libro-reportage scritto nel 2006 su una tematica che verrà sviluppata anche nelle opere successive: la cultura ceca. L’autore non esita a definirsi da sempre innamorato della cultura ceca, definendola una cultura molto affascinante,",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/04/GOTTLAND-di-Mariusz-Szczygiel.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 21683,
+   "titolo": "IVAN BLATNY – Ił passante dimenticato della poesia ceca",
+   "link": "https://www.alloradillo.com/ivan-blatny-la-poesia-di-uno-dei-piu-grandi-poeti-sconosciuti-della-repubblica-ceca/",
+   "data": "2025-03-22",
+   "categorie": [
+    33556,
+    27
+   ],
+   "estratto": "Quando il Passante si svegliò al mattino, il suo incubo mattutino si alzò con lui e accese il suo piccolo motore, il suo piccolo ventilatore, per spingere i resti della notte trascorsa verso la piena luce del giorno… * Per molto tempo, Ivan Blatny è esistito solo grazie alle voci. Si vocifera che le",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/03/foto_medailon.png",
+   "tema": "Praga"
+  },
+  {
+   "id": 19453,
+   "titolo": "LA LOTTA PER IL VEGGENTE – Vitezslav Nezval",
+   "link": "https://www.alloradillo.com/la-lotta-per-il-veggente-vitezslav-nezval/",
+   "data": "2022-09-30",
+   "categorie": [
+    27
+   ],
+   "estratto": "Cosa sente di essere l’uomo perso tra preoccupazioni infinite E cosa potrebbe invece essere Se la turpe speculazione non gli togliesse il pane di bocca? Lavora mangia e invecchia Come la sua dentatura Chino in fabbrica sulla propria macchina Pensa alla famiglia Terrorizzato chiude gli occhi dinanzi ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2022/09/Viteslav-Nezval.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 19447,
+   "titolo": "Perché sono surrealista – definizione irrazionale. VITESLAV NEZVAL",
+   "link": "https://www.alloradillo.com/perche-sono-surrealista-definizione-irrazionale-viteslav-nezval/",
+   "data": "2022-09-29",
+   "categorie": [
+    27
+   ],
+   "estratto": "Sono surrealista Per il grido dal sogno Per il grido dal sogno perché si spalanchino le porte della sala di tortura del mistero dell’uomo Per il grido dal sogno per la chiave che accede all’infanzia Per il buco della serratura che dà sulla notte Per l’odio nei confronti dello specchio Per la testa i",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2022/09/Viteslav-Nezval.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 19060,
+   "titolo": "DIREI QUASI LA STESSA COSA. Esperienze di Traduzione di Umberto Eco",
+   "link": "https://www.alloradillo.com/direi-quasi-la-stessa-cosa-riflessioni-sulla-traduzione-di-umberto-eco/",
+   "data": "2021-11-10",
+   "categorie": [
+    15
+   ],
+   "estratto": "Il libro nasce da una serie di conferenze e seminari sulla traduzione tenuti da Umberto Eco a Toronto, a Oxford e all’Università di Bologna negli ultimi anni e dell’intervento orale cerca di mantenere il tono di conversazione. I testi si propongono di agitare problemi teorici partendo da esperienze ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/11/umberto-eco-traduzione.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 18710,
+   "titolo": "Anche la prostituzione è precaria, come tutto. WALTER SITI (da Resistere non serve a niente)",
+   "link": "https://www.alloradillo.com/anche-la-prostituzione-e-precaria-come-tutto-walter-siti-da-resistere-non-serve-a-niente/",
+   "data": "2021-06-04",
+   "categorie": [
+    2852
+   ],
+   "estratto": "Il gioco di specchi delle proiezioni si allea con la tecnologia nel dilatare lo spazio tra prostituzione reale e prostituzione percepita; se l’immagine è più importante del corpo, la ragazzina che si fotografa seminuda e vende i propri scatti col telefonino ai compagni di scuola, lo capisce o no che",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/05/walter-siti-andrea-giramundo-300x300-1.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 18353,
+   "titolo": "SULLA PAZIENZA, Rainer Maria Rilke #POESIA",
+   "link": "https://www.alloradillo.com/sulla-pazienza-rainer-maria-rilke-poesia/",
+   "data": "2020-11-27",
+   "categorie": [
+    27
+   ],
+   "estratto": "SULLA PAZIENZA, Rainer Maria Rilke #POESIA Bisogna, alle cose, lasciare la propria quieta, indisturbata evoluzione che viene dal loro interno e che da niente può essere forzata o accelerata. Tutto è: portare a compimento la gestazione – e poi dare alla luce … Maturare come un albero che non forza i ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/11/donna-sola-pazienza-aspettare-amore.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 18198,
+   "titolo": "Nejkrásnejsí vek (La più bella età) – Jaroslav Papousek, Milos Forman (1969) #FILM",
+   "link": "https://www.alloradillo.com/nejkrasnejsi-vek-la-piu-bella-eta-jaroslav-papousek-milos-forman-1969-film/",
+   "data": "2020-09-11",
+   "categorie": [
+    8
+   ],
+   "estratto": "L’intreccio delle vicende e delle vite, di tre modelli e degli studenti in scultura all’Accademia d’arte Un gruppo di pensionati attende nel corridoio dell’Accademia di Belle Arti il signor Professore, desiderosi di essere scelti come modelli per gli studenti. La scelta del professore cade su un vec",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/09/Nejkrásnejsí-vek-La-più-bella-età.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 14118,
+   "titolo": "NIKOLA TESLA – Biografia",
+   "link": "https://www.alloradillo.com/nikola-tesla-biografia/",
+   "data": "2018-07-12",
+   "categorie": [
+    25
+   ],
+   "estratto": "Nikola Tesla (in serbo Никола Тесла?; Smiljan, 10 luglio 1856 – New York, 7 gennaio 1943) è stato un inventore, fisico e ingegnere elettrico, nato da famiglia serba, con cittadinanza austro-ungarica e naturalizzato statunitense. Nato da famiglia serba nell’attuale territorio della Croazia durante il",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2018/07/800px-Tesla_Sarony.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 21741,
+   "titolo": "IMAGENA. Frantisek Halas in Italia #PoesiaCeca",
+   "link": "https://www.alloradillo.com/imagena-frantisek-halas-in-italia-poesiaceca/",
+   "data": "2025-05-27",
+   "categorie": [
+    33556,
+    27
+   ],
+   "estratto": "Halas è arrivato in Italia, come molti altri poeti slavi nel secolo scorso, grazie a Angelo Maria Ripellino. In Italia è uscita, per Einaudi, la raccolta IMAGENA; dove oltre alla ricchissima introduzione sull’autore di Ripellino (come sempre alla sua maniera, è un vero e proprio saggio), vengono pre",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/05/Frantisek_Halas_by_Jaromir_Funke_2.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 21660,
+   "titolo": "10 Poesie di JAROSLAV SEIFERT da LA COLONNA DELLA PESTE",
+   "link": "https://www.alloradillo.com/10-poesie-di-jaroslav-seifert-da-la-colonna-della-peste/",
+   "data": "2025-01-05",
+   "categorie": [
+    33556,
+    27
+   ],
+   "estratto": "Nella sala d’aspetto del dentista sulle pagine di una rivista consunta trovai l’immagine di una rosa tanagra. Ne avevo vista una simile anni fa in una vetrina del Louvre. L’hanno trovata nel sepolcro di marmo di una giovanissima fanciulla morta da tanto, prima di Cristo. La tanagra conosce bene la m",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/jaroslav-seifert-1931.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 19281,
+   "titolo": "Elfriede Jelinek. PREMIO NOBEL Lettaratura 2004",
+   "link": "https://www.alloradillo.com/elfriede-jelinek-premio-nobel-lettaratura-2004/",
+   "data": "2022-02-07",
+   "categorie": [
+    25
+   ],
+   "estratto": "Elfriede Jelinek (Mürzzuschlag, 20 ottobre 1946) è una scrittrice, drammaturga e traduttrice austriaca.Nel 2004 le è stato conferito il Premio Nobel per la letteratura.Elfriede Jelinek scrive contro il malcostume politico e della vita pubblica ma anche privata della società austriaca. Giudica l’Aust",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2022/02/Ursula_Stock_452.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 18415,
+   "titolo": "Georgi Gospodinov",
+   "link": "https://www.alloradillo.com/georgi-gospodinov/",
+   "data": "2020-12-20",
+   "categorie": [
+    25
+   ],
+   "estratto": "Georgi Gospodinov è uno scrittore, poeta e drammaturgo con sede a Sofia, in Bulgaria. Uno degli autori bulgari più tradotti dopo il 1989, ha quattro libri di poesie premiati con premi letterari nazionali. Il primo, Lapidarium, ha vinto il National Debut Prize Georgi Gospodinov, nato il 7 Gennaio 196",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/12/Georgi-Gospodinov.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 7143,
+   "titolo": "MAI UN CESPUGLIO CHE PRENDA FUOCO!!!",
+   "link": "https://www.alloradillo.com/mai-un-cespuglio-che-prenda-fuoco/",
+   "data": "2014-03-02",
+   "categorie": [
+    14
+   ],
+   "estratto": "2 Mar, 2014 Ieri, in via Poma a Milano, si è dato fuoco un uomo, del cui gesto si ignorano le cause. L’unica cosa accertata dai giornali è che avesse problemi di mente – l’unica, per me, è che avesse problemi, e basta. Ieri la Russia ha invaso la Crimea, preparandosi ad entrare in forze […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2014/03/1661049_626055540774948_651314008_n.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 4222,
+   "titolo": "PER IL CAMBIAMENTO – Milan Kundera",
+   "link": "https://www.alloradillo.com/per-il-cambiamento-milan-kundera/",
+   "data": "2013-05-03",
+   "categorie": [
+    19
+   ],
+   "estratto": "Bisogna prima conoscere il mondo così com’ è per poterlo cambiare radicalmente … Se i miei nemici non sono anche i tuoi nemici, allora anche tu mi sei nemica. … l giovane rivoluzionario vuole un mondo totalmente nuovo, fatto di un unico pensiero chiaro; per questo i giovani non tollerano i compromes",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/1454641_10204988736490522_4390165112270905768_n-nc.jpg",
+   "tema": "Repubblica Ceca"
+  },
+  {
+   "id": 19238,
+   "titolo": "Alfred Leopold Isidor Kubin (1877 – 1959) #Biografia",
+   "link": "https://www.alloradillo.com/alfred-leopold-isidor-kubin-1877-1959/",
+   "data": "2022-01-19",
+   "categorie": [
+    25
+   ],
+   "estratto": "Alfred Leopold Isidor Kubin (Leitmeritz, 10 aprile 1877 – Zwickledt, 20 agosto 1959) è stato un illustratore, litografo, pittore e scrittore austriaco.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2022/01/laltra-parte-kuplin.jpg",
+   "tema": "Boemia"
+  },
+  {
+   "id": 14049,
+   "titolo": "I CAVALIERI DI MALTA (Cavalieri Ospitalieri) – Tradizioni",
+   "link": "https://www.alloradillo.com/i-cavalieri-di-malta-cavalieri-ospitalieri-tradizioni/",
+   "data": "2018-06-12",
+   "categorie": [
+    29582
+   ],
+   "estratto": "Quella dei Cavalieri Ospitalieri, nati come Cavalieri dell’Ordine dell’Ospedale di San Giovanni di Gerusalemme, quindi conosciuti come Cavalieri di Cipro, poi come Cavalieri di Rodi e in seguito come Cavalieri di Malta, è una tradizione che inizia come ordine ospedaliero intorno alla prima metà dell",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2018/06/cavalieri-di-malta.jpg",
+   "tema": "Boemia"
+  },
+  {
+   "id": 12714,
+   "titolo": "MONADE GEROGLIFICA – John Dee: significato del simbolo e storia",
+   "link": "https://www.alloradillo.com/monade-geroglifica-john-dee/",
+   "data": "2016-11-28",
+   "categorie": [
+    3174
+   ],
+   "estratto": "La Monas Hieroglyphica («Monade geroglifica») è il trattato più misterioso di John Dee, matematico, astrologo e consigliere della regina Elisabetta I. Pubblicata ad Anversa nel 1564 e dedicata all’imperatore Massimiliano II, spiega in ventiquattro teoremi un unico simbolo, la Monade, che riunisce Lu",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/monas-hieroglyphica-john-dee.jpg",
+   "tema": "Boemia"
+  },
+  {
+   "id": 8524,
+   "titolo": "IL LIBRO DEL RISO E DELL’OBLIO – Milan kundera",
+   "link": "https://www.alloradillo.com/il-libro-del-riso-e-delloblio-milan-kundera/",
+   "data": "2014-11-24",
+   "categorie": [
+    27
+   ],
+   "estratto": "La lotta dell’uomo contro il potere è la lotta della memoria contro l’oblio. L’assassinio di Allende ha rapidamente cancellato il ricordo dell’invasione russa in Boemia, il sanguinoso massacro nel Bangladesh ha fatto dimentica Allende, la guerra nel deserto del Sinai ha soffocato il pianto del Bangl",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/10636181_10204287701526508_6750404389644055380_n2-nc.jpg",
+   "tema": "Boemia"
+  },
+  {
+   "id": 21798,
+   "titolo": "6 Testi di JAKUB ČERMÁK – #Poesiaceca #Brno",
+   "link": "https://www.alloradillo.com/6-testi-di-jakub-cernak-poesiaceca-brno/",
+   "data": "2025-09-19",
+   "categorie": [
+    33556,
+    27
+   ],
+   "estratto": "Lontano sul ghiaccio giungono le lapponi una di loro bronzea come cleopatra si è incurvata e ha preso un po’ di luce in bocca la neve scricchiola sotto il ghiaccio centinaia di pesci infermi ficcano la testa in cielo in questo rimbombo del mondo io sono uno di loro * Un piccolo incantesimo pioviggin",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/09/cermaque_neboj_indies_scope2.jpg",
+   "tema": "Brno"
+  },
+  {
+   "id": 21790,
+   "titolo": "Alcune poesie di MIROSLAV FIšMEISTER (#PoesiaCeca)",
+   "link": "https://www.alloradillo.com/alcune-poesie-di-miroslav-fismeister-poesiaceca/",
+   "data": "2025-08-30",
+   "categorie": [
+    33556,
+    27
+   ],
+   "estratto": "Quella finestra è piccola! (brani) Più mi immergo tra le fragoline di bosco, meno le capisco. Oramai siamo solo tre, e così camminiamo in fila. o sotto il cielo nocchiuto cavalli isolati in punti remoti o Il vino del non guardarsi attorno prima di attraversare la strada; capelli robotizzati all’ombr",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/08/MIROSLAV-FISMEISTER.jpg",
+   "tema": "Brno"
+  },
+  {
+   "id": 21746,
+   "titolo": "THE BRNO PABITEL. Andrea Giramundo (short story – EN)",
+   "link": "https://www.alloradillo.com/the-brno-pabitel-andrea-giramundo-short-story/",
+   "data": "2025-06-14",
+   "categorie": [
+    33556,
+    33760
+   ],
+   "estratto": "Schracthhh!!! I couldn’t believe it really happened! The Pábitel (a word practically untranslatable in any language other than Czech) is an invention of the writer Bohumil Hrabal. The Pábitel is a person who makes up stories and does it by going around, stories to tell to people he meets, often in t",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/06/Brno-ghetto-zidenice-andrea-giramundo.jpg",
+   "tema": "Brno"
+  },
+  {
+   "id": 12678,
+   "titolo": "LE SOLITUDINI E ALTRE POESIE – Luis De Gongora (testo spagnolo-italiano)",
+   "link": "https://www.alloradillo.com/le-solitudini-e-altre-poesie-luis-de-gongora-testo-spagnolo-italiano/",
+   "data": "2016-11-08",
+   "categorie": [
+    27
+   ],
+   "estratto": "1590 Piangeva la giovinetta (e ne aveva ben ragione) l’assai lunga lontananza dell’ingrato suo amore. La lasciò ch’era bambina, io non credo avesse ancora tutti gli anni che da quando la lasciò sono trascorsi. Piangendo la lontananza del galante traditore, ora la trova la Luna, ed ora la ascia il So",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/unnamed1-224x300-nc.jpg",
+   "tema": "Mucha"
+  },
+  {
+   "id": 9989,
+   "titolo": "Manifiesto (Hablo por mi diferencia) – Pedro Lemebel",
+   "link": "https://www.alloradillo.com/manifiesto-hablo-por-mi-diferencia-pedro-lemebel/",
+   "data": "2015-02-14",
+   "categorie": [
+    27
+   ],
+   "estratto": "No soy Pasolini pidiendo explicaciones No soy Ginsberg expulsado de Cuba No soy un marica disfrazado de poeta No necesito disfraz Aquí está mi cara Hablo por mi diferencia Defiendo lo que soy Y no soy tan raro Me apesta la injusticia Y sospecho de esta cueca democrática Pero no me hable del proletar",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/02/10931344_909123055773646_2305321250064470396_n.jpg",
+   "tema": "Mucha"
+  },
+  {
+   "id": 4368,
+   "titolo": "TU SIN MI di Dread Mar I",
+   "link": "https://www.alloradillo.com/tu-sin-mi-di-dread-mar-i/",
+   "data": "2013-05-19",
+   "categorie": [
+    7
+   ],
+   "estratto": "Dread Mar I – Tu Sin Mi (Video oficial) Con Letra . by Prettyingpant Es terrible percibir que te vas y no sabes el dolor que has dejado justo en mi, te has llevado la ilusión que un día tú serás solamente para mi, para mí. Muchas cosas han pasado, mucho tiempo, fue la duda […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2013/04/dread_mar_I.jpg",
+   "tema": "Mucha"
+  },
+  {
+   "id": 2260,
+   "titolo": "GIRAMUNDO – Roy Paci & Aretuska feat Pau (Negrita)",
+   "link": "https://www.alloradillo.com/giramundo-roy-paci-aretuska-feat-pau-negrita/",
+   "data": "2012-12-05",
+   "categorie": [
+    7
+   ],
+   "estratto": "Giramundo gira gira entre verdad y mentira Senza meta o direzione, la tua destinazione Varia in base a un temporale, al dondolio del mare A dove batte il sole, a dove suona il canto dell’amore Suono che si mescola, al ritmo dei tamburi, bomba che trapassa i muri e scoppia in mille direzioni nei port",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/06/11535895_10153308570435781_8395153201144552544_n.jpg",
+   "tema": "Mucha"
+  },
+  {
+   "id": 18738,
+   "titolo": "Per scrivere poesia – Rainer Maria Rilke",
+   "link": "https://www.alloradillo.com/per-scrivere-poesia-rainer-maria-rilke/",
+   "data": "2021-06-19",
+   "categorie": [
+    20
+   ],
+   "estratto": "«Bisognerebbe saper attendere e raccogliere, per una vita intera e possibilmente lunga, senso e dolcezza, e poi, proprio alla fine, si potrebbero forse scrivere dieci righe valide. Perché i versi non sono, come crede la gente, sentimenti (che si acquistano precocemente), sono esperienze. Per scriver",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2017/10/scrittore-disegno-stilizzato-poeta.png",
+   "tema": "Kafka"
+  },
+  {
+   "id": 17942,
+   "titolo": "RACCONTI FANTASTICI DEL ‘900 #Libri",
+   "link": "https://www.alloradillo.com/racconti-fantastici-del-900-libri/",
+   "data": "2020-05-16",
+   "categorie": [
+    15
+   ],
+   "estratto": "Nato dal sogno romantico e portato a compimento dai simbolisti, il genere fantastico si è profondamente trasformato nel Novecento. Molti grandi scrittori vi si sono misurati e questa antologia, curata dal noto specialista Giuseppe Lippi, offre al lettore una panoramica variegata che copre la produzi",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/05/96216220_3089216067789464_6167807812853301248_n-1.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 17237,
+   "titolo": "ANTOLOGIA DELLA LETTERATURA FANTASTICA – Jorge Luis Borges, Adolfo Bioy Casares e Silvina Ocampo #LIBRI",
+   "link": "https://www.alloradillo.com/antologia-della-letteratura-fantastica-jorge-luis-borges-adolfo-bioy-casares-e-silvina-ocampo-libri/",
+   "data": "2019-09-01",
+   "categorie": [
+    15
+   ],
+   "estratto": "Verso la fine degli anni ’30 tre amici di Buenos Aires – Jorge Luis Borges, Adolfo Bioy Casares e sua moglie Silvina Ocampo – decidono di inventare una sorta di personalissima antologia dei propri autori preferiti. Ne nasce, nel 1940, l’”Antologia della letteratura fantastica”, una silloge straordin",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/08/Antologia-della-letteratura-fantastica.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 17124,
+   "titolo": "Roland Barthes (Cherbourg, 12 novembre 1915 – Parigi, 26 marzo 1980)",
+   "link": "https://www.alloradillo.com/roland-barthes-cherbourg-12-novembre-1915-parigi-26-marzo-1980/",
+   "data": "2019-07-08",
+   "categorie": [
+    25
+   ],
+   "estratto": "Roland Barthes (Cherbourg, 12 novembre 1915 – Parigi, 26 marzo 1980) è stato un saggista, critico letterario, linguista e semiologo francese, fra i maggiori esponenti della nuova critica francese di orientamento strutturalista. Figlio di Louis Barthes (1883-1916), sottotenente di vascello e Henriett",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/07/6a00d8341bfb1653ef01bb081e3e11970d-1.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 16750,
+   "titolo": "IL ROGO DEI LIBRI NAZISTA (Bücherverbrennungen) : Cos’è stato e perché ?",
+   "link": "https://www.alloradillo.com/il-rogo-dei-libri-nazista-bucherverbrennungen-cose-stato-e-perche/",
+   "data": "2019-05-16",
+   "categorie": [
+    3174
+   ],
+   "estratto": "«Là dove si bruciano i libri si finisce per bruciare anche gli uomini» (Heinrich Heine) Le cosiddette Bücherverbrennungen (in italiano “roghi di libri”) sono stati dei roghi organizzati nel 1933 dalle autorità della Germania nazista, durante i quali vennero bruciati tutti i libri non corrispondenti ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/05/Bundesarchiv_Bild_102-14597_Berlin_Opernplatz_Bücherverbrennung.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 16744,
+   "titolo": "CIAO KAFKA – Un racconto di Sebastiano Vassali",
+   "link": "https://www.alloradillo.com/ciao-kafka-un-racconto-di-sebastiano-vassali/",
+   "data": "2019-05-15",
+   "categorie": [
+    3124,
+    33760
+   ],
+   "estratto": "Prima venne la ruota. Con la ruota si fece il carro, che serviva in tempo di pace a trasportare i prodotti della terra, per esempio il grano o le ceste piene d’uva, e in tempo di guerra a trasportare gli eroi sui campi di battaglia. Era così che si combattevano le guerre ai tempi di […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/05/news_img1_61922_palermo-traffico.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 14861,
+   "titolo": "Carmelo Bene è stato il più importante maestro del teatro italiano del Novecento. (@L’Espresso Cultura)",
+   "link": "https://www.alloradillo.com/carmelo-bene-e-stato-il-piu-importante-maestro-del-teatro-italiano-del-novecento-lespresso-cultura/",
+   "data": "2019-01-21",
+   "categorie": [
+    25
+   ],
+   "estratto": "Carmelo Bene è stato il più importante maestro del teatro italiano del Novecento nonché uno dei principali intellettuali del nostro Paese. Giancarlo Dotto, giornalista e scrittore, è stato suo grande amico. Di Bene, scomparso il 16 marzo 2002, Dotto ha scritto la biografia “Vita di Carmelo Bene” (Bo",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/01/montale-e-bene.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 14333,
+   "titolo": "Bartleby lo scrivano di Herman Melville. Recensione Libro",
+   "link": "https://www.alloradillo.com/bartleby-lo-scrivano-di-herman-melville-recensione-libro/",
+   "data": "2018-10-13",
+   "categorie": [
+    15
+   ],
+   "estratto": "Bartleby lo scrivano: una storia di Wall Street (titolo originale Bartleby the Scrivener: A Story of Wall Street) è un racconto di Herman Melville. Lo scritto fu pubblicato all’inizio anonimamente, in due parti, sulla rivista Putnam’s Magazine a novembre e dicembre 1853, e fu poi incluso nella racco",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2018/10/9788866203230-it-300.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 13863,
+   "titolo": "André Breton – Biografia",
+   "link": "https://www.alloradillo.com/andre-breton-biografia/",
+   "data": "2018-03-12",
+   "categorie": [
+    25
+   ],
+   "estratto": "André Breton (Tinchebray, 19 febbraio 1896 – Parigi, 28 settembre 1966) è stato un poeta, saggista e critico d’arte. Noto come poeta e teorico del surrealismo, che favorì con la stesura dei manifesti e curando riviste, mostre e incontri; fu allievo del filosofo André Cresson.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2018/03/Andre-Breton.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 13340,
+   "titolo": "LA VITA È L’UNICA PROPRIETÀ CHE VALE QUALCHE COSA SOLO QUANDO NON L’APPREZZIAMO – Heinrich von Kleist",
+   "link": "https://www.alloradillo.com/la-vita-e-lunica-proprieta-che-vale-qualche-cosa-solo-quando-non-lapprezziamo-heinrich-von-kleist/",
+   "data": "2017-08-03",
+   "categorie": [
+    19
+   ],
+   "estratto": "La vita è l’unica proprietà che vale qualche cosa solo quando non l’apprezziamo. È spregevole non saperla abbandonare con facilità per grandi fini, se ne può servire soltanto colui che è capace di buttarla via facilmente e serenamente. Chi la ama profondamente è già moralmente morto poiché la sua su",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2016/02/amore-rabbia-pasolini-giovane-fiore-rivoluzione.png",
+   "tema": "Kafka"
+  },
+  {
+   "id": 10861,
+   "titolo": "INDAGINE SU UN CITTADINO AL DI SOPRA DI OGNI SOSPETTO. Elio Petri",
+   "link": "https://www.alloradillo.com/indagine-su-un-cittadino-al-di-sopra-di-ogni-sospetto-elio-petri/",
+   "data": "2015-06-17",
+   "categorie": [
+    8
+   ],
+   "estratto": "Fenomenologia dell’esercizio del potere “Indagine su un cittadino al di sopra di ogni sospetto” è soprattutto opera in cui viene messo in scena, in modo esplicito e coraggioso, l’esercizio del potere attraverso l’azione del Commissario. Gian Maria Volonté regala una delle sue prove interpretative pi",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/06/Indagine_su_un_cittadino_al_di_sopra_di_ogni_sospetto_LOC.jpg",
+   "tema": "Kafka"
+  },
+  {
+   "id": 18859,
+   "titolo": "Virus – Molly Brown # Libri",
+   "link": "https://www.alloradillo.com/virus-molly-brown-libri/",
+   "data": "2021-08-12",
+   "categorie": [
+    15
+   ],
+   "estratto": "Jean-Honoré Fragonard, «Giovane che legge», 1770 circa (Public domain) virus molly brown (Public domain, Erskine Palmer, Ph.D.) ‘UN RACCONTO DI FANTASCIENZA STRAORDINARIO PER LA SUA PREVEGGENZA’ È il 2078. una guerra scoppiata anni prima ha messo in forse la sopravvivenza della vita sull’intero pian",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/fragonard-giovane-che-legge-2-1.jpg",
+   "tema": "Čapek"
+  },
+  {
+   "id": 21768,
+   "titolo": "Mi piacciono quei pochi minuti prima delle sette di sera. BOHUMIL HRABAL (La Tonsura)",
+   "link": "https://www.alloradillo.com/mi-piacciono-quei-pochi-minuti-prima-delle-sette-di-sera-bohumil-hrabal-la-tonsura/",
+   "data": "2025-08-14",
+   "categorie": [
+    33556,
+    2852
+   ],
+   "estratto": "Mi piacciono quei pochi minuti prima delle sette di sera in cui con gli stracci e con i fogli accartocciati di giornale, vecchi numeri di “Narodni politika”, lucido i cilindri di vetro delle lampade, raddrizzo con un fiammifero il nero degli stoppini bruciacchiati, rimonto i cappelletti di ottone e,",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/08/Bohumil_Hrabal_1985_cesky_spisovatel_foto_Hana_Hamplova-1.jpg",
+   "tema": "Hrabal"
+  },
+  {
+   "id": 29536,
+   "titolo": "Addio a Frank Miller, il fumettista che ha reinventato Daredevil e Batman",
+   "link": "https://www.alloradillo.com/frank-miller-opere-fondamentali-da-dove-iniziare/",
+   "data": "2026-12-10",
+   "categorie": [
+    35844
+   ],
+   "estratto": "Frank Miller è morto il 6 dicembre a New York, a 69 anni: ha reinventato Daredevil e Batman, creato Sin City e 300. Da dove cominciare a leggerlo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frank-miller-addio-card.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 29532,
+   "titolo": "La parola del giorno: David",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-david-39/",
+   "data": "2026-12-10",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era DAVID. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-david-2026-12-10.png",
+   "tema": "parola"
+  },
+  {
+   "id": 23757,
+   "titolo": "GUGGING: vent’anni di Art brut alle porte di Vienna",
+   "link": "https://www.alloradillo.com/museum-gugging-20-anni-art-brut-vienna/",
+   "data": "2026-12-09",
+   "categorie": [
+    9
+   ],
+   "estratto": "Dall’ospedale psichiatrico alla casa degli artisti: il Museum Gugging festeggia vent’anni di Art brut con Walla e Hauser, a mezz’ora da Vienna, fino al 17/1.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/haus-der-kuenstler-gugging.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 29498,
+   "titolo": "La parola del giorno: Renzo",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-renzo-38/",
+   "data": "2026-12-09",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era RENZO. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-renzo-2026-12-09.png",
+   "tema": "parola"
+  },
+  {
+   "id": 29337,
+   "titolo": "Allora, di’ la tua! Qui non si tifa: si ragiona",
+   "link": "https://www.alloradillo.com/allora-di-la-tua-qui-non-si-tifa/",
+   "data": "2026-12-08",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Oggi ogni notizia diventa una partita da stadio. La nuova rubrica di Alloradillo fa il contrario: i due lati di un fatto, il terreno comune, poi la tua idea.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/allora-di-la-tua-qui-non-si-tifa.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 29109,
+   "titolo": "La parola del giorno: Vivaldi",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-vivaldi-37/",
+   "data": "2026-12-08",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era VIVALDI. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-vivaldi-2026-12-08.png",
+   "tema": "parola"
+  },
+  {
+   "id": 26748,
+   "titolo": "La parola del giorno: Faust",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-faust-36/",
+   "data": "2026-12-07",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era FAUST. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-faust-2026-12-07.png",
+   "tema": "parola"
+  },
+  {
+   "id": 26695,
+   "titolo": "La parola del giorno: Monet",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-monet-35/",
+   "data": "2026-12-06",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era MONET. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-monet-2026-12-06.png",
+   "tema": "parola"
+  },
+  {
+   "id": 23847,
+   "titolo": "Antonia Pozzi, «Parole»",
+   "link": "https://www.alloradillo.com/antonia-pozzi-parole/",
+   "data": "2026-12-05",
+   "categorie": [
+    15
+   ],
+   "estratto": "Nessuna poesia pubblicata in vita, un padre che corresse i suoi versi, due studiose che li restituirono: «Parole» di ANTONIA POZZI, un diario in versi.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/antonia-pozzi-parole.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 23845,
+   "titolo": "FILM BLU – Krzysztof Kieślowski: la libertà di chi non ha più niente da perdere",
+   "link": "https://www.alloradillo.com/film-blu-kieslowski/",
+   "data": "2026-12-04",
+   "categorie": [
+    8
+   ],
+   "estratto": "Una zolletta di zucchero che si scioglie, una piscina di notte, una musica che torna: «Film blu» di KRZYSZTOF KIEŚLOWSKI, Leone d’oro con Juliette Binoche.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/film-blu-locandina.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 25534,
+   "titolo": "I FIORI DEL MALE di Baudelaire: guida completa alle poesie, ai temi e alle traduzioni",
+   "link": "https://www.alloradillo.com/i-fiori-del-male-baudelaire-guida-poesie/",
+   "data": "2026-12-04",
+   "categorie": [
+    26,
+    35630
+   ],
+   "estratto": "Guida ai Fiori del male di Charles Baudelaire: cos’è, il processo del 1857, le sezioni, i temi e tutte le poesie con traduzione in italiano su Alloradillo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/charles-baudelaire-carjat.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 23841,
+   "titolo": "Nicola Lagioia, «Santa Barbara»",
+   "link": "https://www.alloradillo.com/lagioia-santa-barbara/",
+   "data": "2026-12-03",
+   "categorie": [
+    15
+   ],
+   "estratto": "Una santa che legge il cuore delle donne, due famiglie, la Puglia dalla miseria al boom: «Santa Barbara», il nuovo romanzo di NICOLA LAGIOIA per Einaudi.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/lagioia-santa-barbara.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 23696,
+   "titolo": "CATTELAN: NIGHT, la notte di Berlino nella sala di vetro di Mies van der Rohe",
+   "link": "https://www.alloradillo.com/cattelan-night-berlino-mostra/",
+   "data": "2026-12-02",
+   "categorie": [
+    9
+   ],
+   "estratto": "Berlino, Neue Nationalgalerie: Maurizio Cattelan con NIGHT fino al 7 marzo 2027, le opere in mostra, orari, biglietti e consigli per la visita",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/cattelan-night-neue-nationalgalerie.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 23839,
+   "titolo": "IL DIVO – Paolo Sorrentino: Andreotti, il potere come corpo immobile",
+   "link": "https://www.alloradillo.com/il-divo-film/",
+   "data": "2026-12-01",
+   "categorie": [
+    8
+   ],
+   "estratto": "Andreotti con gli aghi nella fronte, immobile al buio: «Il divo» di PAOLO SORRENTINO, Premio della Giuria a Cannes, e il potere recitato da TONI SERVILLO.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/il-divo-locandina.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 23835,
+   "titolo": "5 poesie di ANNIE VIVANTI: Lasciami andare, Aut-aut, Ritratto e altre da «Lirica»",
+   "link": "https://www.alloradillo.com/annie-vivanti-poesie/",
+   "data": "2026-11-30",
+   "categorie": [
+    27
+   ],
+   "estratto": "Cinque poesie da «Lirica» di ANNIE VIVANTI, l’esordio del 1890 con la prefazione di Carducci: libertà, amore assoluto, un ritratto, il dubbio all’alba.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/annie-vivanti-ritratto.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 18839,
+   "titolo": "Origine dell’aggettivo LUDICO #Parole",
+   "link": "https://www.alloradillo.com/origine-dellaggettivo-ludico-parole/",
+   "data": "2021-08-05",
+   "categorie": [
+    20
+   ],
+   "estratto": "L’astuzia dei tiranni nell’abbruttire i propri sudditi si dà a vedere nel modo più chiaro in quel che Ciro fece ai Lidi, dopo essersi impadronito di Sardi, la capitale, e avere catturato e preso in suo potere Creso, il più ricco dei re. Gli giunse la notizia che gli abitanti di Sardi si erano rivolt",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/09/1551508_666216973422731_1190019613_n-224x3001-224x300.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 17936,
+   "titolo": "ORIGINE DEL ROMANZO – D.A.F. De Sade (da Considerazioni sui romanzi, 1800)",
+   "link": "https://www.alloradillo.com/origine-del-romanzo-d-a-f-de-sade-da-considerazioni-sui-romanzi-1800/",
+   "data": "2020-05-15",
+   "categorie": [
+    20
+   ],
+   "estratto": "Si chiama romanzo l’opera fantastica che si compone attingendo alle più singolari avventure della vita degli uomini. Ma perché si dà a questo genere d composizione il nome di romanzo? Presso quale popolo dobbiamo cercarne l’origine? Poiché nulla sappiamo della definizione data dai popoli dell’antich",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/05/sade_scrive.gif",
+   "tema": "etimologia"
+  },
+  {
+   "id": 17450,
+   "titolo": "DI BESTIA IN BESTIA – Michele Mari #Libri",
+   "link": "https://www.alloradillo.com/di-bestia-in-bestia-michele-mari-libri/",
+   "data": "2019-11-17",
+   "categorie": [
+    15
+   ],
+   "estratto": "Di bestia in bestia è il romanzo di una vita, così ripete Michele Mari nella introduzione e nella postfazione a questa nuova edizione. Si tratta di una storia gotica, con tre viandanti che per sbaglio giungono ad una sorta di castello templare in una terra inospitale. Li accoglie Osmoc, un erudito c",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/11/di-bestia-in-bestia.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 13885,
+   "titolo": "ORIGINE DEL NOME ANDREA: significato, etimologia e onomastico",
+   "link": "https://www.alloradillo.com/origine-del-nome-andrea/",
+   "data": "2018-03-16",
+   "categorie": [
+    3174
+   ],
+   "estratto": "Andrea (pronuncia: /anˈdrɛa/) è un nome proprio di persona italiano maschile e femminile; primariamente maschile, si registra in Italia un suo uso molto minoritario anche al femminile.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/crocifissione-sant-andrea-caravaggio.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 13479,
+   "titolo": "NEGOZI SENZA IMBALLAGGI: LA SOLUZIONE AL PROBLEMA RIFIUTI ?",
+   "link": "https://www.alloradillo.com/negozi-senza-imballaggi-la-soluzione-al-problema-rifiuti/",
+   "data": "2017-09-23",
+   "categorie": [
+    2852
+   ],
+   "estratto": "L’idea di progresso include, per etimologia della parola stessa, l’immagine di movimento in avanti. Il futuro dell’uomo è, almeno dalle teorie evoluzionistiche in poi, legato allo sviluppo del sopracitato concetto di progresso. Per chi invece vede questa tendenza come, non solo inutile e stupida, ma",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2017/09/negozi-spina-italia-senza-imballaggi-dove-trovarli-1-640x480.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 12773,
+   "titolo": "LA POETICA – Aristotele – Libri",
+   "link": "https://www.alloradillo.com/la-poetica-aristotele/",
+   "data": "2016-12-14",
+   "categorie": [
+    15
+   ],
+   "estratto": "La Poetica è un trattato di Aristotele, scritto ad uso didattico, probabilmente tra il 334 e il 330 a.C., ed è il primo esempio, nella civiltà occidentale, di un’analisi dell’arte distinta dall’etica e dalla morale. Nella Poetica, Aristotele esamina la tragedia e l’epica. L’esistenza di un secondo l",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2016/12/poetica-aristotele.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 8814,
+   "titolo": "UN UOMO CHE COLTIVA IL SUO GIARDINO – Jorge Luis Borges",
+   "link": "https://www.alloradillo.com/un-uomo-che-coltiva-il-suo-giardino-jorge-luis-borges/",
+   "data": "2014-12-21",
+   "categorie": [
+    3124
+   ],
+   "estratto": "UN UOMO CHE COLTIVA IL SUO GIARDINO – Jorge Luis Borges . Un uomo che coltiva il suo giardino, come voleva Voltaire. Chi è contento che sulla terra esista la musica. Chi scopre con piacere un’etimologia. Due impiegati che in un caffè del Sur giocano in silenzio agli scacchi. Il ceramista che premedi",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2014/02/1620680_10203021753895589_235263050_n-e1698672629608.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 7297,
+   "titolo": "LA COMPAGNIA DEGLI HOBOS",
+   "link": "https://www.alloradillo.com/la-compagnia-degli-hobos/",
+   "data": "2014-04-01",
+   "categorie": [
+    13
+   ],
+   "estratto": "Hobo: etimologia sconosciuta. Le ipotesi formulate sono molte: hoe-boy, bracciante; “Ho, beau!”, saluto in uso presso i lavoratori delle ferrovie statunitensi nell’800; crasi delle iniziali di homeward bound (di ritorno a casa); contrazione di homeless boy. Successivamente la cultura hobo trova prat",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2014/04/1441304_164086947134983_636436629_n-212x3001.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 26577,
+   "titolo": "Grazia Deledda, «Canne al vento»",
+   "link": "https://www.alloradillo.com/grazia-deledda-canne-al-vento/",
+   "data": "2026-12-10",
+   "categorie": [
+    15
+   ],
+   "estratto": "«Canne al vento» di Grazia Deledda, unica italiana premio Nobel per la letteratura: Efix, le dame Pintor, Galte e la colpa che piega gli uomini come canne.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/grazia-deledda-nomellini.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 29334,
+   "titolo": "Un museo per Mario Sironi: riscoperta o celebrazione?",
+   "link": "https://www.alloradillo.com/museo-sironi-roma-pro-contro/",
+   "data": "2026-12-08",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Roma avrà nel 2027 un museo dedicato a Mario Sironi, grande pittore e fascista convinto. Riscoperta doverosa o rischio di celebrazione? Le ragioni dei due lati.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/museo-sironi-di-la-tua-social.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23756,
+   "titolo": "DEMEURE DU CHAOS: l’apocalisse scolpita alle porte di Lione",
+   "link": "https://www.alloradillo.com/demeure-du-chaos-lione/",
+   "data": "2026-12-05",
+   "categorie": [
+    9
+   ],
+   "estratto": "Teschi d’acciaio, facciate nere, un parco che di sera si accende di rosa: la Demeure du Chaos di Thierry Ehrmann, vicino a Lione, apre il 10 dicembre.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/demeure-du-chaos-saint-romain-au-mont-dor.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23877,
+   "titolo": "NIDHAL CHAMEKH: «D’altronde, siamo di qui». Esilio, archivio e montaggio",
+   "link": "https://www.alloradillo.com/nidhal-chamekh-esilio-archivio-montaggio/",
+   "data": "2026-11-28",
+   "categorie": [
+    35172,
+    13,
+    25
+   ],
+   "estratto": "Nidhal Chamekh, artista tunisino fra Tunisi e Parigi, monta immagini d’archivio coloniale e di migrazione: esilio, diaspora e il suo «Sans titre #3» del 2021.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/Nidhal-Chamekh.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23695,
+   "titolo": "WARHOL: l’ultimo ritratto è per Beethoven, in mostra nella sua casa natale a Bonn",
+   "link": "https://www.alloradillo.com/warhol-beethoven-bonn-mostra/",
+   "data": "2026-11-28",
+   "categorie": [
+    9
+   ],
+   "estratto": "Bonn, Beethoven-Haus: la mostra Beethoven by Warhol fino al 5 aprile 2027, la storia dell’ultima serie di Warhol, orari, biglietti e consigli di visita",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/beethoven-by-warhol-bonn-mostra.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23660,
+   "titolo": "SALGADO: cinquant’anni di sguardo sul mondo, a Bassano del Grappa",
+   "link": "https://www.alloradillo.com/sebastiao-salgado-bassano-del-grappa-mostra-museo-civico/",
+   "data": "2026-11-25",
+   "categorie": [
+    9
+   ],
+   "estratto": "Sebastião Salgado a Bassano del Grappa: al Museo Civico oltre 160 fotografie dalla collezione MEP di Parigi, da Sahel a Genesis, fino al 4 aprile 2027",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/sebastiao-salgado-bassano-mostra-banner.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23606,
+   "titolo": "VICENZA: da Canova a Kiefer, la Basilica Palladiana racconta il dialogo tra Italia e Germania",
+   "link": "https://www.alloradillo.com/vicenza-basilica-palladiana-italia-germania-da-canova-a-kiefer/",
+   "data": "2026-11-18",
+   "categorie": [
+    9
+   ],
+   "estratto": "Vicenza, Basilica Palladiana: la mostra Italia Germania da Canova a Kiefer, quasi 150 opere fino al 2 maggio 2027, orari, biglietti e consigli di visita",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/italia-germania-vicenza-basilica-palladiana-banner.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23703,
+   "titolo": "KEISUKE SHIROTA: A Sense of Distance, dipingere il bordo della memoria",
+   "link": "https://www.alloradillo.com/keisuke-shirota-a-sense-of-distance/",
+   "data": "2026-11-15",
+   "categorie": [
+    35172,
+    13,
+    25
+   ],
+   "estratto": "Keisuke Shirota incolla una fotografia sulla tela e dipinge ciò che la macchina non ha mai visto: le lacune e i prolungamenti di una memoria che sbiadisce.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/keisuke-shirota.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23607,
+   "titolo": "FAYUM: i volti che ci guardano da duemila anni, a Roma all’Ara Pacis",
+   "link": "https://www.alloradillo.com/roma-ara-pacis-volti-del-fayum-il-potere-del-ritratto/",
+   "data": "2026-11-14",
+   "categorie": [
+    9
+   ],
+   "estratto": "Volti del Fayum all’Ara Pacis di Roma: quasi cinquanta ritratti dell’Egitto romano, il Tondo dei Due Fratelli dal Cairo, orari e biglietti della mostra",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/volti-del-fayum-ara-pacis-mostra.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 23568,
+   "titolo": "PAOLO BARATELLA: la pittura politica che parlava la lingua dei giornali",
+   "link": "https://www.alloradillo.com/paolo-baratella/",
+   "data": "2026-11-06",
+   "categorie": [
+    35172,
+    13,
+    25
+   ],
+   "estratto": "C’è un modo di fare pittura politica che consiste nel gridare, e un altro che consiste nel cambiare la lingua con cui si parla. Paolo Baratella ha scelto il secondo. Negli anni Sessanta e Settanta ha dipinto il potere, la guerra, il lavoro straniero, usando le stesse immagini con cui il potere parla",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/Paolo-Baratella-foto.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 22582,
+   "titolo": "FABRIZIO PLESSI: la carta prima del video",
+   "link": "https://www.alloradillo.com/fabrizio-plessi-la-carta-prima-del-video/",
+   "data": "2026-11-03",
+   "categorie": [
+    35172,
+    13,
+    25
+   ],
+   "estratto": "Ci sono due modi di fare avanguardia: uno passa dalla solennità, l’altro dalla barzelletta. Fabrizio Plessi è tra i pochi ad aver fatto della barzelletta una strategia di ricerca. Lo si ricorda come il pioniere italiano della videoarte, l’uomo dei monitor impilati in torri, delle cascate elettronich",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/062.HAPPENINGS_Fabrizio-Plessi-Museo-Pascali-Polignano-2014©-Aurelio-Amendola-1.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 26686,
+   "titolo": "5 poesie di Dino Campana: La Chimera, L’invetriata, Giardino autunnale, La sera di fiera, Viaggio a Montevideo",
+   "link": "https://www.alloradillo.com/5-poesie-dino-campana-canti-orfici/",
+   "data": "2026-12-08",
+   "categorie": [
+    27
+   ],
+   "estratto": "Cinque poesie di Dino Campana dai Canti orfici, con la storia del poeta di Marradi e del manoscritto perduto e riscritto a memoria.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/dino-campana-poeta.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 26569,
+   "titolo": "Santa Lucia è davvero il giorno più corto dell’anno? Il proverbio spiegato",
+   "link": "https://www.alloradillo.com/santa-lucia-giorno-piu-corto-proverbio/",
+   "data": "2026-12-07",
+   "categorie": [
+    3174,
+    35630
+   ],
+   "estratto": "Santa Lucia è il giorno più corto? No, ma il proverbio ha una ragione: il vecchio calendario giuliano, la riforma del 1582 e il tramonto più precoce.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/santa-lucia-francesco-del-cossa.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 23740,
+   "titolo": "Krzysztof Muszynski | Postwstyd / Postvergogna",
+   "link": "https://www.alloradillo.com/krzysztof-muszynski-postwstyd-postvergogna/",
+   "data": "2026-11-29",
+   "categorie": [
+    27
+   ],
+   "estratto": "Migranti, schermi e vergogna del presente: le poesie di KRZYSZTOF MUSZYNSKI da «Leggeri nascono i pianeti», con il testo polacco a fronte.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/krzysztof-muszynski-postvergogna-inverso-scaled.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 23637,
+   "titolo": "Fabrizio Lombardo e Milo De Angelis | Il massimo divisore",
+   "link": "https://www.alloradillo.com/fabrizio-lombardo-e-milo-de-angelis-il-massimo-divisore/",
+   "data": "2026-11-12",
+   "categorie": [
+    27
+   ],
+   "estratto": "Luigi Riccio fa dialogare La linea spezzata di Fabrizio Lombardo e Linea intera, linea spezzata di Milo De Angelis: due poetiche, continuo e discontinuo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/lombardo-de-angelis-il-massimo-divisore-inverso.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 23620,
+   "titolo": "DEAD MAN – Jim Jarmusch: il western di chi è già morto",
+   "link": "https://www.alloradillo.com/dead-man-film/",
+   "data": "2026-11-10",
+   "categorie": [
+    8
+   ],
+   "estratto": "Jarmusch, Depp e la chitarra di Neil Young: Dead Man è il western più lento e poetico degli anni Novanta, un viaggio verso la fine con William Blake.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/top-100-movies-1990s-deadman.jpg",
+   "tema": "viaggio"
+  }
+ ],
+ "video": [
+  {
+   "file": "bozze/robot_schiavi/robot_schiavi.mp4",
+   "url": "https://raw.githubusercontent.com/Alloradilloreel-prog/alloradillo-video-guide/uscite/bozze/robot_schiavi/robot_schiavi.mp4",
+   "mb": 2.3,
+   "stato": "bozza (serve OK di Andrea)"
+  },
+  {
+   "file": "pubblicati/reel_ahoj_facebook_instagram.mp4",
+   "url": "https://raw.githubusercontent.com/Alloradilloreel-prog/alloradillo-video-guide/uscite/pubblicati/reel_ahoj_facebook_instagram.mp4",
+   "mb": 2.9,
+   "stato": "pubblicato"
+  },
+  {
+   "file": "pubblicati/short_ahoj_youtube.mp4",
+   "url": "https://raw.githubusercontent.com/Alloradilloreel-prog/alloradillo-video-guide/uscite/pubblicati/short_ahoj_youtube.mp4",
+   "mb": 2.9,
+   "stato": "pubblicato"
+  }
+ ]
+}
