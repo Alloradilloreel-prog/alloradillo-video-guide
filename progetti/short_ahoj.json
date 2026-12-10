@@ -1,0 +1,21 @@
+{
+ "titolo": "Perché i cechi salutano come i marinai (e dicono ciao all'italiana)",
+ "sottotitoli": {
+  "1": "Ahoj viene dall'inglese «ahoy», il richiamo che si lanciavano le navi.",
+  "6": "E con lui un'altra parola: ciao. Qui si scrive con una c col cappellino: čau.",
+  "7": "E ciao viene dal veneziano «s-ciào»: schiavo vostro.",
+  "9": "Così, quando a Praga senti «ahoj» e «čau», sono un marinaio inglese e un veneziano che si salutano."
+ },
+ "scene": [
+  {"righe": "firma_inizio", "grande": "Ahoj, ciao!", "taglia": 190},
+  {"righe": [0], "grande": "AHOJ", "piccolo": "il saluto ceco… da marinai", "icona": "ancora", "taglia": 230},
+  {"righe": [1], "grande": "ahoy → ahoj", "piccolo": "dall'inglese delle navi", "icona": "onde"},
+  {"righe": [2], "grande": "0 km di mare", "piccolo": "la Repubblica Ceca non ha coste"},
+  {"righe": [3], "grande": "Anni '30", "piccolo": "i ragazzi in canoa sui fiumi", "icona": "canoa"},
+  {"righe": [5], "grande": "La grande strada azzurra", "piccolo": "film italiano, 1957", "icona": "pellicola", "taglia": 120},
+  {"righe": [6], "grande": "ciao → čau", "taglia": 190},
+  {"righe": [7], "grande": "s-ciào", "piccolo": "veneziano: «schiavo vostro»", "taglia": 200},
+  {"righe": [9], "grande": "ahoj + čau", "piccolo": "un marinaio inglese e un veneziano", "taglia": 180},
+  {"righe": "firma_fine", "grande": "Ahoj, ciao!", "piccolo": "@alloradilloarte", "taglia": 190}
+ ]
+}
