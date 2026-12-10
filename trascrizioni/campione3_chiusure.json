@@ -1,0 +1,525 @@
+[
+ {
+  "inizio": 0.0,
+  "fine": 5.92,
+  "testo": "Praticamente quando Repubblica Cerca due persone si stanno salutando e sentite",
+  "parole": [
+   [
+    0.0,
+    1.18,
+    " Praticamente"
+   ],
+   [
+    1.18,
+    1.62,
+    " quando"
+   ],
+   [
+    1.62,
+    2.42,
+    " Repubblica"
+   ],
+   [
+    2.42,
+    2.88,
+    " Cerca"
+   ],
+   [
+    2.88,
+    3.12,
+    " due"
+   ],
+   [
+    3.12,
+    3.68,
+    " persone"
+   ],
+   [
+    3.68,
+    3.96,
+    " si"
+   ],
+   [
+    3.96,
+    4.28,
+    " stanno"
+   ],
+   [
+    4.28,
+    4.98,
+    " salutando"
+   ],
+   [
+    4.98,
+    5.2,
+    " e"
+   ],
+   [
+    5.2,
+    5.92,
+    " sentite"
+   ]
+  ]
+ },
+ {
+  "inizio": 5.92,
+  "fine": 11.92,
+  "testo": "ahoi ciao, queste due persone sono diretti discendenti del linguaggio di un",
+  "parole": [
+   [
+    5.92,
+    6.68,
+    " ahoi"
+   ],
+   [
+    6.68,
+    7.08,
+    " ciao,"
+   ],
+   [
+    7.54,
+    7.66,
+    " queste"
+   ],
+   [
+    7.66,
+    7.9,
+    " due"
+   ],
+   [
+    7.9,
+    8.46,
+    " persone"
+   ],
+   [
+    8.46,
+    8.98,
+    " sono"
+   ],
+   [
+    8.98,
+    9.46,
+    " diretti"
+   ],
+   [
+    9.46,
+    10.26,
+    " discendenti"
+   ],
+   [
+    10.26,
+    10.48,
+    " del"
+   ],
+   [
+    10.48,
+    11.5,
+    " linguaggio"
+   ],
+   [
+    11.5,
+    11.7,
+    " di"
+   ],
+   [
+    11.7,
+    11.92,
+    " un"
+   ]
+  ]
+ },
+ {
+  "inizio": 11.92,
+  "fine": 22.02,
+  "testo": "marinaio inglese e di un marinaio veneziano ahoi ahoi ahoi ciao",
+  "parole": [
+   [
+    11.92,
+    12.7,
+    " marinaio"
+   ],
+   [
+    12.7,
+    13.4,
+    " inglese"
+   ],
+   [
+    13.4,
+    13.62,
+    " e"
+   ],
+   [
+    13.62,
+    13.7,
+    " di"
+   ],
+   [
+    13.7,
+    13.88,
+    " un"
+   ],
+   [
+    13.88,
+    14.38,
+    " marinaio"
+   ],
+   [
+    14.38,
+    16.14,
+    " veneziano"
+   ],
+   [
+    16.14,
+    19.4,
+    " ahoi"
+   ],
+   [
+    19.4,
+    20.72,
+    " ahoi"
+   ],
+   [
+    20.72,
+    21.3,
+    " ahoi"
+   ],
+   [
+    21.3,
+    22.02,
+    " ciao"
+   ]
+  ]
+ },
+ {
+  "inizio": 23.74,
+  "fine": 25.84,
+  "testo": "Claude saluto finale",
+  "parole": [
+   [
+    23.74,
+    24.76,
+    " Claude"
+   ],
+   [
+    24.76,
+    25.24,
+    " saluto"
+   ],
+   [
+    25.24,
+    25.84,
+    " finale"
+   ]
+  ]
+ },
+ {
+  "inizio": 26.72,
+  "fine": 35.64,
+  "testo": "ciao ciao ciao ciao ciao ciao ciao ciao ciao ciao",
+  "parole": [
+   [
+    26.72,
+    27.48,
+    " ciao"
+   ],
+   [
+    27.48,
+    29.92,
+    " ciao"
+   ],
+   [
+    29.92,
+    30.56,
+    " ciao"
+   ],
+   [
+    30.56,
+    31.7,
+    " ciao"
+   ],
+   [
+    31.7,
+    33.24,
+    " ciao"
+   ],
+   [
+    33.24,
+    33.58,
+    " ciao"
+   ],
+   [
+    33.58,
+    33.74,
+    " ciao"
+   ],
+   [
+    33.74,
+    34.28,
+    " ciao"
+   ],
+   [
+    34.28,
+    35.58,
+    " ciao"
+   ],
+   [
+    35.58,
+    36.28,
+    " ciao"
+   ]
+  ]
+ },
+ {
+  "inizio": 36.26,
+  "fine": 41.96,
+  "testo": "alla prossima ciao ciao ciao ciao alla prossima",
+  "parole": [
+   [
+    36.26,
+    37.68,
+    " alla"
+   ],
+   [
+    37.68,
+    38.52,
+    " prossima"
+   ],
+   [
+    38.52,
+    38.8,
+    " ciao"
+   ],
+   [
+    38.8,
+    39.84,
+    " ciao"
+   ],
+   [
+    39.84,
+    40.22,
+    " ciao"
+   ],
+   [
+    40.22,
+    41.1,
+    " ciao"
+   ],
+   [
+    41.1,
+    41.52,
+    " alla"
+   ],
+   [
+    41.52,
+    42.22,
+    " prossima"
+   ]
+  ]
+ },
+ {
+  "inizio": 43.72,
+  "fine": 52.0,
+  "testo": "e quindi esempi di tono conclusivo mandamelo per mail come le altre",
+  "parole": [
+   [
+    43.72,
+    44.62,
+    " e"
+   ],
+   [
+    44.62,
+    46.06,
+    " quindi"
+   ],
+   [
+    46.06,
+    47.3,
+    " esempi"
+   ],
+   [
+    47.3,
+    47.6,
+    " di"
+   ],
+   [
+    47.6,
+    47.96,
+    " tono"
+   ],
+   [
+    47.96,
+    49.42,
+    " conclusivo"
+   ],
+   [
+    49.42,
+    50.84,
+    " mandamelo"
+   ],
+   [
+    50.84,
+    51.14,
+    " per"
+   ],
+   [
+    51.14,
+    51.34,
+    " mail"
+   ],
+   [
+    51.34,
+    51.6,
+    " come"
+   ],
+   [
+    51.6,
+    51.82,
+    " le"
+   ],
+   [
+    51.82,
+    52.0,
+    " altre"
+   ]
+  ]
+ },
+ {
+  "inizio": 52.0,
+  "fine": 57.84,
+  "testo": "appena arriva rimonto lo short con la tua frase finale vera la musica e la",
+  "parole": [
+   [
+    52.0,
+    53.12,
+    " appena"
+   ],
+   [
+    53.12,
+    54.12,
+    " arriva"
+   ],
+   [
+    54.12,
+    54.58,
+    " rimonto"
+   ],
+   [
+    54.58,
+    54.82,
+    " lo"
+   ],
+   [
+    54.82,
+    55.16,
+    " short"
+   ],
+   [
+    55.16,
+    55.4,
+    " con"
+   ],
+   [
+    55.4,
+    55.58,
+    " la"
+   ],
+   [
+    55.58,
+    55.7,
+    " tua"
+   ],
+   [
+    55.7,
+    56.06,
+    " frase"
+   ],
+   [
+    56.06,
+    56.38,
+    " finale"
+   ],
+   [
+    56.38,
+    56.84,
+    " vera"
+   ],
+   [
+    56.84,
+    57.08,
+    " la"
+   ],
+   [
+    57.08,
+    57.58,
+    " musica"
+   ],
+   [
+    57.58,
+    57.68,
+    " e"
+   ],
+   [
+    57.68,
+    57.84,
+    " la"
+   ]
+  ]
+ },
+ {
+  "inizio": 57.84,
+  "fine": 64.26,
+  "testo": "scheda finale aggiornata la musica e la scheda finale aggiornata",
+  "parole": [
+   [
+    57.84,
+    58.16,
+    " scheda"
+   ],
+   [
+    58.16,
+    58.48,
+    " finale"
+   ],
+   [
+    58.48,
+    60.1,
+    " aggiornata"
+   ],
+   [
+    60.1,
+    61.98,
+    " la"
+   ],
+   [
+    61.98,
+    62.54,
+    " musica"
+   ],
+   [
+    62.54,
+    62.66,
+    " e"
+   ],
+   [
+    62.66,
+    62.82,
+    " la"
+   ],
+   [
+    62.82,
+    63.2,
+    " scheda"
+   ],
+   [
+    63.2,
+    63.46,
+    " finale"
+   ],
+   [
+    63.46,
+    64.26,
+    " aggiornata"
+   ]
+  ]
+ }
+]

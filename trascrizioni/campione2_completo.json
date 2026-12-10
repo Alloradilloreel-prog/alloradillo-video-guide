@@ -11,7 +11,7 @@
    ],
    [
     3.02,
-    3.48,
+    3.5,
     " Aoi,"
    ],
    [
@@ -20,7 +20,7 @@
     " ciao."
    ],
    [
-    5.18,
+    5.2,
     5.4,
     " Oggi"
    ],
@@ -102,7 +102,7 @@
     " Praga,"
    ],
    [
-    13.44,
+    13.46,
     13.6,
     " ma"
    ],
@@ -133,11 +133,11 @@
    ],
    [
     15.56,
-    15.68,
+    15.66,
     " che"
    ],
    [
-    15.68,
+    15.66,
     15.82,
     " vedi"
    ],
@@ -160,8 +160,8 @@
  },
  {
   "inizio": 16.84,
-  "fine": 22.74,
-  "testo": "quando sul Ponte Carlo ci sono soli fotografi e carche cane a passeggio. La moldava è",
+  "fine": 23.2,
+  "testo": "quando sul Ponte Carlo ci sono soli fotografi e cacchecane a passeggio. La moldava è ferma,",
   "parole": [
    [
     16.84,
@@ -205,18 +205,13 @@
    ],
    [
     19.36,
-    19.5,
+    19.48,
     " e"
    ],
    [
-    19.5,
-    19.76,
-    " carche"
-   ],
-   [
-    19.76,
+    19.48,
     19.94,
-    " cane"
+    " cacchecane"
    ],
    [
     19.94,
@@ -229,7 +224,7 @@
     " passeggio."
    ],
    [
-    21.78,
+    21.74,
     21.96,
     " La"
    ],
@@ -242,31 +237,31 @@
     22.48,
     22.74,
     " è"
-   ]
-  ]
- },
- {
-  "inizio": 22.74,
-  "fine": 28.0,
-  "testo": "ferma, grigia, il castello sembra ancora addormentato, è il momento in cui la città",
-  "parole": [
+   ],
    [
     22.74,
     23.2,
     " ferma,"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 23.38,
+  "fine": 28.76,
+  "testo": "grigia, il castello sembra ancora addormentato. È il momento in cui la città è vostra.",
+  "parole": [
    [
     23.38,
     23.74,
     " grigia,"
    ],
    [
-    23.88,
-    24.04,
+    23.9,
+    24.06,
     " il"
    ],
    [
-    24.04,
+    24.06,
     24.5,
     " castello"
    ],
@@ -277,21 +272,21 @@
    ],
    [
     24.86,
-    25.16,
+    25.18,
     " ancora"
    ],
    [
-    25.16,
-    26.2,
-    " addormentato,"
+    25.18,
+    26.24,
+    " addormentato."
    ],
    [
-    26.6,
-    26.7,
-    " è"
+    26.54,
+    26.68,
+    " È"
    ],
    [
-    26.7,
+    26.68,
     26.88,
     " il"
    ],
@@ -302,11 +297,11 @@
    ],
    [
     27.1,
-    27.28,
+    27.3,
     " in"
    ],
    [
-    27.28,
+    27.3,
     27.34,
     " cui"
    ],
@@ -317,33 +312,33 @@
    ],
    [
     27.54,
-    28.0,
+    27.98,
     " città"
+   ],
+   [
+    27.98,
+    28.18,
+    " è"
+   ],
+   [
+    28.18,
+    28.76,
+    " vostra."
    ]
   ]
  },
  {
-  "inizio": 28.0,
-  "fine": 37.94,
-  "testo": "è vostra. 2. Partiamo dai conti. Il biglietto del castello costa 450 corone più o meno",
+  "inizio": 29.74,
+  "fine": 39.88,
+  "testo": "2. Partiamo dai conti. Il biglietto del castello costa 450 corone, più o meno 18 euro e vale 2 giorni.",
   "parole": [
    [
-    28.0,
-    28.0,
-    " è"
-   ],
-   [
-    28.0,
-    29.78,
-    " vostra."
-   ],
-   [
-    29.9,
-    30.62,
+    29.74,
+    30.5,
     " 2."
    ],
    [
-    32.24,
+    32.26,
     32.46,
     " Partiamo"
    ],
@@ -358,7 +353,7 @@
     " conti."
    ],
    [
-    33.84,
+    33.92,
     33.92,
     " Il"
    ],
@@ -369,88 +364,88 @@
    ],
    [
     34.26,
-    34.4,
+    34.38,
     " del"
    ],
    [
-    34.4,
+    34.38,
     34.94,
     " castello"
    ],
    [
     34.94,
-    35.46,
+    35.48,
     " costa"
    ],
    [
-    35.46,
+    35.48,
     36.22,
     " 450"
    ],
    [
     36.22,
     37.3,
-    " corone"
+    " corone,"
    ],
    [
-    37.3,
-    37.52,
+    37.34,
+    37.54,
     " più"
    ],
    [
-    37.52,
+    37.54,
     37.68,
     " o"
    ],
    [
     37.68,
-    37.94,
+    37.92,
     " meno"
-   ]
-  ]
- },
- {
-  "inizio": 37.94,
-  "fine": 50.18,
-  "testo": "18 euro e vale due giorni. Partiamo dai conti. Il biglietto del castello costa 450 corone",
-  "parole": [
+   ],
    [
-    37.94,
-    38.36,
+    37.92,
+    38.38,
     " 18"
    ],
    [
-    38.36,
+    38.38,
     38.84,
     " euro"
    ],
    [
     38.84,
-    39.1,
+    39.06,
     " e"
    ],
    [
-    39.1,
-    39.28,
+    39.06,
+    39.3,
     " vale"
    ],
    [
-    39.28,
+    39.3,
     39.54,
-    " due"
+    " 2"
    ],
    [
     39.54,
-    44.14,
+    39.92,
     " giorni."
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 44.84,
+  "fine": 53.06,
+  "testo": "Partiamo dai conti. Il biglietto del castello costa 450 corone, più o meno 18 euro e vale 2 giorni.",
+  "parole": [
    [
-    44.86,
-    45.34,
+    44.84,
+    45.32,
     " Partiamo"
    ],
    [
-    45.34,
+    45.32,
     45.5,
     " dai"
    ],
@@ -471,98 +466,103 @@
    ],
    [
     47.5,
-    47.64,
+    47.62,
     " del"
    ],
    [
-    47.64,
+    47.62,
     48.08,
     " castello"
    ],
    [
     48.08,
-    48.6,
+    48.56,
     " costa"
    ],
    [
-    48.6,
+    48.56,
     49.38,
     " 450"
    ],
    [
     49.38,
-    50.18,
-    " corone"
-   ]
-  ]
- },
- {
-  "inizio": 50.18,
-  "fine": 56.82,
-  "testo": "più o meno 18 euro e vale due giorni. I trasporti. Un biglietto da 24 ore costa",
-  "parole": [
+    50.16,
+    " corone,"
+   ],
    [
-    50.18,
-    50.36,
+    50.24,
+    50.38,
     " più"
    ],
    [
-    50.36,
+    50.38,
     50.58,
     " o"
    ],
    [
     50.58,
-    50.76,
+    50.74,
     " meno"
    ],
    [
-    50.76,
+    50.74,
     51.3,
     " 18"
    ],
    [
     51.3,
-    51.7,
+    51.68,
     " euro"
    ],
    [
-    51.7,
-    51.98,
+    51.68,
+    51.92,
     " e"
    ],
    [
-    51.98,
+    51.92,
     52.18,
     " vale"
    ],
    [
     52.18,
     52.42,
-    " due"
+    " 2"
    ],
    [
     52.42,
-    53.08,
+    53.06,
     " giorni."
+   ]
+  ]
+ },
+ {
+  "inizio": 53.06,
+  "fine": 59.52,
+  "testo": "3. I trasporti. Un biglietto da 24 ore costa 140 corone se lo compri con l'applicazione,",
+  "parole": [
+   [
+    53.06,
+    53.6,
+    " 3."
    ],
    [
-    53.42,
-    53.66,
+    53.6,
+    53.6,
     " I"
    ],
    [
-    53.66,
-    54.52,
+    53.6,
+    54.84,
     " trasporti."
    ],
    [
-    55.04,
-    55.14,
+    55.06,
+    55.16,
     " Un"
    ],
    [
-    55.14,
+    55.16,
     55.56,
     " biglietto"
    ],
@@ -573,11 +573,11 @@
    ],
    [
     55.66,
-    56.16,
+    56.08,
     " 24"
    ],
    [
-    56.16,
+    56.08,
     56.42,
     " ore"
    ],
@@ -585,36 +585,29 @@
     56.42,
     56.82,
     " costa"
-   ]
-  ]
- },
- {
-  "inizio": 56.82,
-  "fine": 64.46,
-  "testo": "140 corone se lo compri con l'applicazione. 150 se è di carta. Quello da 72 ore è 340.",
-  "parole": [
+   ],
    [
     56.82,
-    57.34,
+    57.58,
     " 140"
    ],
    [
-    57.34,
-    58.04,
+    57.58,
+    58.02,
     " corone"
    ],
    [
-    58.04,
-    58.16,
+    58.02,
+    58.18,
     " se"
    ],
    [
-    58.16,
-    58.36,
+    58.18,
+    58.38,
     " lo"
    ],
    [
-    58.36,
+    58.38,
     58.6,
     " compri"
    ],
@@ -630,36 +623,43 @@
    ],
    [
     58.8,
-    59.54,
-    "'applicazione."
-   ],
+    59.52,
+    "'applicazione,"
+   ]
+  ]
+ },
+ {
+  "inizio": 59.8,
+  "fine": 66.86,
+  "testo": "150 se è di carta. Quello da 72 ore, 340. E attenzione, la prima domenica del mese e",
+  "parole": [
    [
-    59.92,
-    60.4,
+    59.8,
+    60.42,
     " 150"
    ],
    [
-    60.4,
+    60.42,
     60.62,
     " se"
    ],
    [
     60.62,
-    60.68,
+    60.7,
     " è"
    ],
    [
-    60.68,
+    60.7,
     60.88,
     " di"
    ],
    [
     60.88,
-    61.34,
+    61.24,
     " carta."
    ],
    [
-    62.28,
+    62.24,
     62.46,
     " Quello"
    ],
@@ -676,27 +676,15 @@
    [
     63.08,
     63.44,
-    " ore"
-   ],
-   [
-    63.44,
-    63.52,
-    " è"
+    " ore,"
    ],
    [
     63.52,
     64.46,
     " 340."
-   ]
-  ]
- },
- {
-  "inizio": 64.8,
-  "fine": 68.76,
-  "testo": "E attenzione, la prima domenica del mese e molte collezioni alla Galleria Nazionale sono",
-  "parole": [
+   ],
    [
-    64.8,
+    64.76,
     64.94,
     " E"
    ],
@@ -722,83 +710,90 @@
    ],
    [
     66.2,
-    66.4,
+    66.42,
     " del"
    ],
    [
-    66.4,
+    66.42,
     66.64,
     " mese"
    ],
    [
     66.64,
-    66.84,
+    66.86,
     " e"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 66.86,
+  "fine": 69.58,
+  "testo": "molte collezioni nella galleria nazionale sono gratis.",
+  "parole": [
    [
-    66.84,
-    67.02,
+    66.86,
+    67.04,
     " molte"
    ],
    [
-    67.02,
+    67.04,
     67.42,
     " collezioni"
    ],
    [
     67.42,
     67.6,
-    " alla"
+    " nella"
    ],
    [
     67.6,
-    68.0,
-    " Galleria"
+    67.98,
+    " galleria"
    ],
    [
-    68.0,
+    67.98,
     68.5,
-    " Nazionale"
+    " nazionale"
    ],
    [
     68.5,
-    68.76,
+    68.78,
     " sono"
+   ],
+   [
+    68.78,
+    69.58,
+    " gratis."
    ]
   ]
  },
  {
-  "inizio": 70.32,
-  "fine": 80.7,
-  "testo": "gratis. 3. Ma vi siete mai chiesti perché qui tutti dicono oi? Ma vi siete mai chiesti",
+  "inizio": 70.94,
+  "fine": 76.02,
+  "testo": "3. Ma vi siete mai chiesti perché qui tutti dicono aoi?",
   "parole": [
    [
-    70.32,
-    70.8,
-    " gratis."
-   ],
-   [
-    70.8,
-    71.28,
+    70.94,
+    71.54,
     " 3."
    ],
    [
-    73.04,
-    73.26,
+    73.14,
+    73.28,
     " Ma"
    ],
    [
-    73.26,
+    73.28,
     73.44,
     " vi"
    ],
    [
     73.44,
-    73.64,
+    73.66,
     " siete"
    ],
    [
-    73.64,
+    73.66,
     73.82,
     " mai"
    ],
@@ -814,11 +809,11 @@
    ],
    [
     74.5,
-    74.8,
+    74.82,
     " qui"
    ],
    [
-    74.8,
+    74.82,
     75.14,
     " tutti"
    ],
@@ -829,53 +824,53 @@
    ],
    [
     75.58,
-    76.08,
-    " oi?"
-   ],
-   [
-    79.62,
-    79.82,
-    " Ma"
-   ],
-   [
-    79.82,
-    80.04,
-    " vi"
-   ],
-   [
-    80.04,
-    80.26,
-    " siete"
-   ],
-   [
-    80.26,
-    80.4,
-    " mai"
-   ],
-   [
-    80.4,
-    80.7,
-    " chiesti"
+    76.02,
+    " aoi?"
    ]
   ]
  },
  {
-  "inizio": 80.7,
-  "fine": 87.3,
-  "testo": "poi perché tutti qui dicono oi? Sembra un saluto da marinai, no? Invece siamo nel cuore",
+  "inizio": 79.54,
+  "fine": 82.92,
+  "testo": "Ma vi siete mai chiesti poi perché tutti qui dicono aoi?",
   "parole": [
    [
-    80.7,
-    81.06,
+    79.54,
+    79.84,
+    " Ma"
+   ],
+   [
+    79.84,
+    80.02,
+    " vi"
+   ],
+   [
+    80.02,
+    80.26,
+    " siete"
+   ],
+   [
+    80.26,
+    80.42,
+    " mai"
+   ],
+   [
+    80.42,
+    80.86,
+    " chiesti"
+   ],
+   [
+    80.86,
+    81.14,
     " poi"
    ],
    [
-    81.06,
-    81.5,
+    81.14,
+    81.48,
     " perché"
    ],
    [
-    81.5,
+    81.48,
     81.9,
     " tutti"
    ],
@@ -891,32 +886,39 @@
    ],
    [
     82.58,
-    83.6,
-    " oi?"
-   ],
+    82.92,
+    " aoi?"
+   ]
+  ]
+ },
+ {
+  "inizio": 83.6,
+  "fine": 89.14,
+  "testo": "Sembra un saluto da marinai, no? Invece siamo nel cuore dell'Europa, a centinaia di chilometri",
+  "parole": [
    [
-    83.78,
+    83.6,
     84.04,
     " Sembra"
    ],
    [
     84.04,
-    84.24,
+    84.22,
     " un"
    ],
    [
-    84.24,
+    84.22,
     84.46,
     " saluto"
    ],
    [
     84.46,
-    84.7,
+    84.68,
     " da"
    ],
    [
-    84.7,
-    85.18,
+    84.68,
+    85.2,
     " marinai,"
    ],
    [
@@ -925,7 +927,7 @@
     " no?"
    ],
    [
-    86.14,
+    86.2,
     86.58,
     " Invece"
    ],
@@ -941,38 +943,31 @@
    ],
    [
     87.0,
-    87.3,
+    87.28,
     " cuore"
-   ]
-  ]
- },
- {
-  "inizio": 87.3,
-  "fine": 92.74,
-  "testo": "dell'Europa a centinaia di chilometri dal mare. Incredibile. E sapete che ha portato",
-  "parole": [
+   ],
    [
-    87.3,
-    87.48,
+    87.28,
+    87.46,
     " dell"
    ],
    [
-    87.48,
+    87.46,
     87.9,
-    "'Europa"
+    "'Europa,"
    ],
    [
-    87.9,
-    88.1,
+    87.98,
+    88.12,
     " a"
    ],
    [
-    88.1,
-    88.52,
+    88.12,
+    88.5,
     " centinaia"
    ],
    [
-    88.52,
+    88.5,
     88.78,
     " di"
    ],
@@ -980,7 +975,14 @@
     88.78,
     89.14,
     " chilometri"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 89.14,
+  "fine": 95.76,
+  "testo": "dal mare. Incredibile. E sapete che ha portato il ciao? Un film italiano. Proprio così.",
+  "parole": [
    [
     89.14,
     89.36,
@@ -992,17 +994,17 @@
     " mare."
    ],
    [
-    90.38,
+    90.42,
     91.02,
     " Incredibile."
    ],
    [
-    91.62,
-    91.8,
+    91.64,
+    91.82,
     " E"
    ],
    [
-    91.8,
+    91.82,
     92.12,
     " sapete"
    ],
@@ -1013,21 +1015,14 @@
    ],
    [
     92.22,
-    92.32,
+    92.36,
     " ha"
    ],
    [
-    92.32,
+    92.36,
     92.74,
     " portato"
-   ]
-  ]
- },
- {
-  "inizio": 92.74,
-  "fine": 101.68,
-  "testo": "il ciao? Un film italiano. Proprio così. 4. Le tre cose da non comprare sono queste.",
-  "parole": [
+   ],
    [
     92.74,
     93.0,
@@ -1035,22 +1030,22 @@
    ],
    [
     93.0,
-    93.22,
+    93.24,
     " ciao?"
    ],
    [
     93.62,
-    93.82,
+    93.8,
     " Un"
    ],
    [
-    93.82,
+    93.8,
     94.1,
     " film"
    ],
    [
     94.1,
-    94.68,
+    94.66,
     " italiano."
    ],
    [
@@ -1060,23 +1055,30 @@
    ],
    [
     95.4,
-    95.8,
+    95.76,
     " così."
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 97.2,
+  "fine": 105.48,
+  "testo": "4. Le 3 cose da non comprare sono queste. Primo, il pasto ristico se restate solo 2 giorni.",
+  "parole": [
    [
-    97.22,
-    97.74,
+    97.2,
+    97.8,
     " 4."
    ],
    [
-    99.42,
-    99.54,
+    99.44,
+    99.56,
     " Le"
    ],
    [
-    99.54,
+    99.56,
     99.7,
-    " tre"
+    " 3"
    ],
    [
     99.7,
@@ -1090,11 +1092,11 @@
    ],
    [
     100.2,
-    100.48,
+    100.44,
     " non"
    ],
    [
-    100.48,
+    100.44,
     100.92,
     " comprare"
    ],
@@ -1107,41 +1109,34 @@
     101.24,
     101.68,
     " queste."
-   ]
-  ]
- },
- {
-  "inizio": 102.08,
-  "fine": 107.32,
-  "testo": "Primo, il pasto ristico se restate solo due giorni. Secondo, il biglietto salta",
-  "parole": [
+   ],
    [
-    102.08,
-    102.48,
+    102.1,
+    102.46,
     " Primo,"
    ],
    [
-    102.96,
-    103.1,
+    102.98,
+    103.12,
     " il"
    ],
    [
-    103.1,
-    103.52,
+    103.12,
+    103.5,
     " pasto"
    ],
    [
-    103.52,
-    103.94,
+    103.5,
+    103.96,
     " ristico"
    ],
    [
-    103.94,
-    104.14,
+    103.96,
+    104.16,
     " se"
    ],
    [
-    104.14,
+    104.16,
     104.54,
     " restate"
    ],
@@ -1152,26 +1147,33 @@
    ],
    [
     104.78,
-    104.98,
-    " due"
+    104.96,
+    " 2"
    ],
    [
-    104.98,
-    105.52,
+    104.96,
+    105.48,
     " giorni."
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 105.76,
+  "fine": 111.44,
+  "testo": "Secondo, il biglietto salta la coda in pieno inverno. Terzo, le crociere sul fiume all'ora",
+  "parole": [
    [
-    105.74,
-    106.24,
+    105.76,
+    106.26,
     " Secondo,"
    ],
    [
     106.38,
-    106.5,
+    106.48,
     " il"
    ],
    [
-    106.5,
+    106.48,
     106.96,
     " biglietto"
    ],
@@ -1179,21 +1181,14 @@
     106.96,
     107.32,
     " salta"
-   ]
-  ]
- },
- {
-  "inizio": 107.32,
-  "fine": 114.8,
-  "testo": "la coda in pieno inverno. Terzo, le crociere sul fiume all'ora di cena care e lente. 5.",
-  "parole": [
+   ],
    [
     107.32,
-    107.42,
+    107.54,
     " la"
    ],
    [
-    107.42,
+    107.54,
     107.76,
     " coda"
    ],
@@ -1209,21 +1204,21 @@
    ],
    [
     108.2,
-    109.14,
+    108.98,
     " inverno."
    ],
    [
-    109.36,
-    109.92,
+    109.24,
+    109.8,
     " Terzo,"
    ],
    [
     110.14,
-    110.28,
+    110.3,
     " le"
    ],
    [
-    110.28,
+    110.3,
     110.7,
     " crociere"
    ],
@@ -1234,113 +1229,256 @@
    ],
    [
     110.92,
-    111.26,
+    111.24,
     " fiume"
    ],
    [
-    111.26,
-    111.32,
+    111.24,
+    111.3,
     " all"
    ],
    [
-    111.32,
+    111.3,
     111.44,
     "'ora"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 111.44,
+  "fine": 114.68,
+  "testo": "di cena, care e lente. Cinque.",
+  "parole": [
    [
     111.44,
-    111.72,
+    111.62,
     " di"
    ],
    [
-    111.72,
-    111.96,
-    " cena"
+    111.62,
+    112.0,
+    " cena,"
    ],
    [
-    111.96,
-    112.42,
+    112.18,
+    112.44,
     " care"
    ],
    [
-    112.42,
+    112.44,
     112.7,
     " e"
    ],
    [
     112.7,
-    113.64,
+    113.72,
     " lente."
    ],
    [
-    114.24,
-    114.8,
-    " 5."
+    114.18,
+    114.82,
+    " Cinque."
    ]
   ]
  },
  {
-  "inizio": 146.24,
-  "fine": 166.02,
-  "testo": "6. Vivo qua da anni. Vivo qua ormai da anni. 6. Sono oramai due anni che vivo in Repubblica",
+  "inizio": 117.7,
+  "fine": 131.88,
+  "testo": "Radciani, mala strana, staromieschie, namiesti, viserad, vele streni palazzi, Agnieszki",
   "parole": [
    [
-    146.24,
-    147.24,
-    " 6."
+    117.7,
+    118.78,
+    " Radciani,"
    ],
    [
-    147.34,
+    119.42,
+    119.78,
+    " mala"
+   ],
+   [
+    119.78,
+    120.86,
+    " strana,"
+   ],
+   [
+    121.54,
+    122.94,
+    " staromieschie,"
+   ],
+   [
+    123.04,
+    125.22,
+    " namiesti,"
+   ],
+   [
+    125.76,
+    127.0,
+    " viserad,"
+   ],
+   [
+    128.5,
+    128.84,
+    " vele"
+   ],
+   [
+    128.84,
+    129.38,
+    " streni"
+   ],
+   [
+    129.38,
+    130.34,
+    " palazzi,"
+   ],
+   [
+    131.26,
+    131.88,
+    " Agnieszki"
+   ]
+  ]
+ },
+ {
+  "inizio": 131.88,
+  "fine": 144.12,
+  "testo": "Laster, Alfons Mucha, Baumil Harabal, Franz Kafka, Museum Canpa, Rodolfinum, Museo Narodni.",
+  "parole": [
+   [
+    131.88,
+    132.74,
+    " Laster,"
+   ],
+   [
+    133.7,
+    134.02,
+    " Alfons"
+   ],
+   [
+    134.02,
+    134.84,
+    " Mucha,"
+   ],
+   [
+    135.1,
+    135.52,
+    " Baumil"
+   ],
+   [
+    135.52,
+    136.46,
+    " Harabal,"
+   ],
+   [
+    136.88,
+    137.18,
+    " Franz"
+   ],
+   [
+    137.18,
+    137.72,
+    " Kafka,"
+   ],
+   [
+    138.68,
+    139.16,
+    " Museum"
+   ],
+   [
+    139.16,
+    140.28,
+    " Canpa,"
+   ],
+   [
+    140.94,
+    142.62,
+    " Rodolfinum,"
+   ],
+   [
+    143.26,
+    143.66,
+    " Museo"
+   ],
+   [
+    143.66,
+    144.27,
+    " Narodni."
+   ]
+  ]
+ },
+ {
+  "inizio": 146.56,
+  "fine": 154.0,
+  "testo": "Sei. Vivo qua da anni. Vivo qua ormai da anni. Sei.",
+  "parole": [
+   [
+    146.56,
+    146.9,
+    " Sei."
+   ],
+   [
+    148.18,
     148.32,
     " Vivo"
    ],
    [
     148.32,
-    148.6,
+    148.56,
     " qua"
    ],
    [
-    148.6,
-    148.86,
+    148.56,
+    148.88,
     " da"
    ],
    [
-    148.86,
-    149.9,
+    148.88,
+    149.58,
     " anni."
    ],
    [
-    150.1,
-    150.4,
+    150.16,
+    150.44,
     " Vivo"
    ],
    [
-    150.4,
-    150.68,
+    150.44,
+    150.7,
     " qua"
    ],
    [
-    150.68,
-    151.38,
+    150.7,
+    151.42,
     " ormai"
    ],
    [
-    151.38,
+    151.42,
     151.68,
     " da"
    ],
    [
     151.68,
-    152.86,
+    152.42,
     " anni."
    ],
    [
-    155.02,
-    156.02,
+    153.5,
+    154.0,
+    " Sei."
+   ]
+  ]
+ },
+ {
+  "inizio": 160.2,
+  "fine": 169.24,
+  "testo": "6. Sono oramai due anni che vivo in Repubblica Cieca e ogni volta che passo davanti a un quadro",
+  "parole": [
+   [
+    160.2,
+    160.88,
     " 6."
    ],
    [
-    162.12,
+    162.16,
     162.32,
     " Sono"
    ],
@@ -1351,63 +1489,61 @@
    ],
    [
     162.7,
-    162.96,
+    162.98,
     " due"
    ],
    [
-    162.96,
+    162.98,
     163.52,
     " anni"
    ],
    [
     163.52,
-    164.52,
+    164.46,
     " che"
    ],
    [
-    164.52,
-    164.84,
+    164.46,
+    164.86,
     " vivo"
    ],
    [
-    164.84,
-    165.36,
+    164.86,
+    165.34,
     " in"
    ],
    [
-    165.36,
+    165.34,
     166.02,
     " Repubblica"
-   ]
-  ]
- },
- {
-  "inizio": 166.02,
-  "fine": 172.66,
-  "testo": "e ogni volta che passo davanti a un quadro che amo mi fermo. Anche se questa frase,",
-  "parole": [
+   ],
    [
     166.02,
-    166.82,
+    166.46,
+    " Cieca"
+   ],
+   [
+    166.46,
+    167.08,
     " e"
    ],
    [
-    166.82,
-    167.42,
+    167.08,
+    167.44,
     " ogni"
    ],
    [
-    167.42,
-    167.82,
+    167.44,
+    167.8,
     " volta"
    ],
    [
-    167.82,
-    168.0,
+    167.8,
+    168.02,
     " che"
    ],
    [
-    168.0,
+    168.02,
     168.26,
     " passo"
    ],
@@ -1418,26 +1554,33 @@
    ],
    [
     168.6,
-    168.72,
+    168.7,
     " a"
    ],
    [
-    168.72,
-    168.88,
+    168.7,
+    168.86,
     " un"
    ],
    [
-    168.88,
+    168.86,
     169.24,
     " quadro"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 169.24,
+  "fine": 175.88,
+  "testo": "che amo mi fermo. Anche se questa frase, sto parlando a te Claude, non ha molto senso.",
+  "parole": [
    [
     169.24,
-    169.52,
+    169.48,
     " che"
    ],
    [
-    169.52,
+    169.48,
     169.82,
     " amo"
    ],
@@ -1448,16 +1591,16 @@
    ],
    [
     170.1,
-    171.34,
+    171.32,
     " fermo."
    ],
    [
-    171.56,
-    171.76,
+    171.54,
+    171.74,
     " Anche"
    ],
    [
-    171.76,
+    171.74,
     171.94,
     " se"
    ],
@@ -1470,16 +1613,9 @@
     172.24,
     172.66,
     " frase,"
-   ]
-  ]
- },
- {
-  "inizio": 172.66,
-  "fine": 181.1,
-  "testo": "sto parlando a te Claude, non ha molto senso. Non perché sia famoso, ma perché mi ricorda",
-  "parole": [
+   ],
    [
-    172.66,
+    172.68,
     172.94,
     " sto"
    ],
@@ -1500,16 +1636,16 @@
    ],
    [
     173.76,
-    174.26,
+    174.24,
     " Claude,"
    ],
    [
-    174.38,
-    174.64,
+    174.4,
+    174.62,
     " non"
    ],
    [
-    174.64,
+    174.62,
     174.86,
     " ha"
    ],
@@ -1520,59 +1656,59 @@
    ],
    [
     175.32,
-    176.66,
+    175.88,
     " senso."
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 178.12,
+  "fine": 184.22,
+  "testo": "Non perché sia famoso, ma perché mi ricorda qualcosa. L'arte serve a questo. A farti",
+  "parole": [
    [
-    178.54,
-    178.7,
+    178.12,
+    178.68,
     " Non"
    ],
    [
-    178.7,
+    178.68,
     179.08,
     " perché"
    ],
    [
     179.08,
-    179.38,
+    179.36,
     " sia"
    ],
    [
-    179.38,
+    179.36,
     179.84,
     " famoso,"
    ],
    [
     179.9,
-    180.08,
+    180.06,
     " ma"
    ],
    [
-    180.08,
+    180.06,
     180.36,
     " perché"
    ],
    [
     180.36,
-    180.6,
+    180.64,
     " mi"
    ],
    [
-    180.6,
+    180.64,
     181.1,
     " ricorda"
-   ]
-  ]
- },
- {
-  "inizio": 181.1,
-  "fine": 186.58,
-  "testo": "qualcosa. L'arte serve a questo. A farti fermare un momento. E se un video vi aiuta",
-  "parole": [
+   ],
    [
     181.1,
-    181.64,
+    181.78,
     " qualcosa."
    ],
    [
@@ -1592,24 +1728,31 @@
    ],
    [
     183.08,
-    183.34,
+    183.36,
     " a"
    ],
    [
-    183.34,
-    183.66,
+    183.36,
+    183.64,
     " questo."
    ],
    [
     183.84,
-    184.0,
+    183.98,
     " A"
    ],
    [
-    184.0,
+    183.98,
     184.22,
     " farti"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 184.22,
+  "fine": 189.1,
+  "testo": "fermare un momento. E se un video vi aiuta a trovare quel momento senza spendere troppo,",
+  "parole": [
    [
     184.22,
     184.52,
@@ -1617,21 +1760,21 @@
    ],
    [
     184.52,
-    184.72,
+    184.7,
     " un"
    ],
    [
-    184.72,
+    184.7,
     185.12,
     " momento."
    ],
    [
     185.44,
-    185.58,
+    185.56,
     " E"
    ],
    [
-    185.58,
+    185.56,
     185.66,
     " se"
    ],
@@ -1652,18 +1795,11 @@
    ],
    [
     186.28,
-    186.58,
+    186.56,
     " aiuta"
-   ]
-  ]
- },
- {
-  "inizio": 186.58,
-  "fine": 190.6,
-  "testo": "a trovare quel momento senza spendere troppo, allora ha fatto il suo lavoro.",
-  "parole": [
+   ],
    [
-    186.58,
+    186.56,
     186.76,
     " a"
    ],
@@ -1689,31 +1825,38 @@
    ],
    [
     188.0,
-    188.52,
+    188.54,
     " spendere"
    ],
    [
-    188.52,
-    189.12,
+    188.54,
+    189.1,
     " troppo,"
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 189.38,
+  "fine": 193.8,
+  "testo": "allora ho fatto il suo lavoro. Allora ha fatto il suo lavoro.",
+  "parole": [
    [
     189.38,
-    189.6,
+    189.62,
     " allora"
    ],
    [
-    189.6,
-    189.68,
-    " ha"
+    189.62,
+    189.74,
+    " ho"
    ],
    [
-    189.68,
-    189.96,
+    189.74,
+    189.94,
     " fatto"
    ],
    [
-    189.96,
+    189.94,
     190.12,
     " il"
    ],
@@ -1724,53 +1867,83 @@
    ],
    [
     190.2,
-    190.6,
+    190.62,
+    " lavoro."
+   ],
+   [
+    192.02,
+    192.36,
+    " Allora"
+   ],
+   [
+    192.36,
+    192.6,
+    " ha"
+   ],
+   [
+    192.6,
+    192.94,
+    " fatto"
+   ],
+   [
+    192.94,
+    193.14,
+    " il"
+   ],
+   [
+    193.14,
+    193.24,
+    " suo"
+   ],
+   [
+    193.24,
+    193.8,
     " lavoro."
    ]
   ]
  },
  {
-  "inizio": 195.16,
-  "fine": 213.74,
-  "testo": "7. Se vi è stato utile, iscrivetevi al canale. Ogni settimana una città, un museo,",
+  "inizio": 206.02,
+  "fine": 211.18,
+  "testo": "7. Se vi è stato utile, iscrivetevi al canale.",
   "parole": [
    [
-    195.16,
-    195.6,
+    206.02,
+    206.48,
     " 7."
    ],
    [
-    208.54,
+    208.5,
     208.64,
     " Se"
    ],
    [
     208.64,
-    208.82,
+    208.8,
     " vi"
    ],
    [
-    208.82,
-    208.88,
+    208.8,
+    208.94,
     " è"
    ],
    [
-    208.88,
+    208.94,
     209.2,
     " stato"
    ],
    [
     209.2,
-    209.72,
+    209.74,
     " utile,"
    ],
    [
     209.88,
-    210.48,
+    210.5,
     " iscrivetevi"
    ],
    [
-    210.48,
+    210.5,
     210.66,
     " al"
    ],
@@ -1778,51 +1951,51 @@
     210.66,
     211.18,
     " canale."
-   ],
+   ]
+  ]
+ },
+ {
+  "inizio": 211.34,
+  "fine": 217.92,
+  "testo": "Ogni settimana una città, un museo con i suoi costi veri. Ci vediamo alla prossima. Aoi. Ciao.",
+  "parole": [
    [
-    211.32,
+    211.34,
     211.56,
     " Ogni"
    ],
    [
     211.56,
-    212.1,
+    212.12,
     " settimana"
    ],
    [
-    212.1,
+    212.12,
     212.32,
     " una"
    ],
    [
     212.32,
-    212.84,
+    212.86,
     " città,"
    ],
    [
-    212.96,
-    213.06,
+    212.98,
+    213.08,
     " un"
    ],
    [
-    213.06,
+    213.08,
     213.74,
-    " museo,"
-   ]
-  ]
- },
- {
-  "inizio": 213.84,
-  "fine": 217.92,
-  "testo": "con i suoi costi veri. Ci vediamo alla prossima. Aoi. Ciao.",
-  "parole": [
+    " museo"
+   ],
    [
-    213.84,
-    214.0,
+    213.74,
+    213.98,
     " con"
    ],
    [
-    214.0,
+    213.98,
     214.1,
     " i"
    ],
@@ -1833,12 +2006,12 @@
    ],
    [
     214.24,
-    214.6,
+    214.62,
     " costi"
    ],
    [
-    214.6,
-    215.18,
+    214.62,
+    215.22,
     " veri."
    ],
    [
@@ -1858,12 +2031,12 @@
    ],
    [
     216.12,
-    216.8,
+    216.78,
     " prossima."
    ],
    [
     216.96,
-    217.4,
+    217.42,
     " Aoi."
    ],
    [
