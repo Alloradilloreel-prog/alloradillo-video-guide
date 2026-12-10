@@ -1,0 +1,59 @@
+{
+ "secondi_caricamento": 12,
+ "secondi_generazione": 719,
+ "secondi_audio": 23.0,
+ "rapporto_calcolo_audio": 30.39,
+ "riferimento": "voce/rif2_R3.wav",
+ "esagerazione": 0.55,
+ "cfg": 0.3,
+ "temperatura": 0.8,
+ "velocita": 1.03,
+ "blocco": 260,
+ "seme": 42,
+ "candidati": 3,
+ "rifinitura": true,
+ "voti": [
+  {
+   "blocco": 0,
+   "voti": [
+    {
+     "mos": 3.43,
+     "errori": 0.109,
+     "punteggio": 3.213
+    },
+    {
+     "mos": 3.475,
+     "errori": 0.217,
+     "punteggio": 3.04
+    },
+    {
+     "mos": 3.479,
+     "errori": 0.087,
+     "punteggio": 3.305
+    }
+   ],
+   "scelto": 2
+  },
+  {
+   "blocco": 1,
+   "voti": [
+    {
+     "mos": 3.711,
+     "errori": 0.188,
+     "punteggio": 3.336
+    },
+    {
+     "mos": 3.022,
+     "errori": 0.312,
+     "punteggio": 2.397
+    },
+    {
+     "mos": 3.446,
+     "errori": 0.125,
+     "punteggio": 3.196
+    }
+   ],
+   "scelto": 0
+  }
+ ]
+}
