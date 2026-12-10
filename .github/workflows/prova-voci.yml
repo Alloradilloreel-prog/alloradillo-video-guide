@@ -15,10 +15,10 @@ jobs:
       matrix:
         include:
           # numero = etichetta che sente Andrea; la variante vera è scritta solo in prove/chiave.json
-          - { n: '1', rif: voce/rif_C.wav,            cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
-          - { n: '2', rif: voce/riferimento_20s.wav,  cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
-          - { n: '3', rif: voce/riferimento_20s.wav,  cfg: '0.5', ex: '0.7',  temp: '0.8', vel: '1.10' }
-          - { n: '4', rif: voce/rif_B.wav,            cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
+          - { n: '5', rif: voce/rif2_R3.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
+          - { n: '6', rif: voce/rif2_R1.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
+          - { n: '7', rif: voce/rif2_R4.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
+          - { n: '8', rif: voce/rif2_R2.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
