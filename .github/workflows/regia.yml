@@ -1,0 +1,34 @@
+name: Regia diffusione – candidati
+# Ogni sabato 14:37 Roma (dopo la ricarica del credito di Claude, prima della regia delle 15:13):
+# raccoglie articoli nuovi e sempreverdi del sito + video pronti e scrive regia/candidati.json sul ramo uscite.
+# Repo pubblico = minuti GitHub gratuiti. Non pubblica nulla.
+on:
+  schedule:
+    - cron: "37 13 * * 6"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/regia_candidati.py', '.github/workflows/regia.yml']
+permissions:
+  contents: write
+concurrency: { group: ramo-uscite, cancel-in-progress: false }
+jobs:
+  candidati:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ramo uscite
+        run: |
+          git fetch --depth 1 origin uscite
+          git worktree add /tmp/uscite FETCH_HEAD
+      - name: Raccogli
+        run: python3 scripts/regia_candidati.py /tmp/uscite /tmp/uscite/regia/candidati.json
+      - name: Salva
+        run: |
+          cd /tmp/uscite
+          git config user.name "regia-bot"; git config user.email "regia-bot@users.noreply.github.com"
+          git add regia/candidati.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Regia: candidati $(date +%F)"
+          for i in 1 2 3; do git push origin HEAD:uscite && break; git pull --rebase origin uscite; sleep 5; done
