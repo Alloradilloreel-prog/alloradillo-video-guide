@@ -3,48 +3,48 @@
   "riga": 0,
   "testo": "In Repubblica Ceca ci si saluta come i marinai.",
   "inizio": 0.0,
-  "fine": 4.16
+  "fine": 2.916
  },
  {
   "riga": 1,
   "testo": "Ahòi viene dall'inglese ahòi, il richiamo che si lanciavano le navi.",
-  "inizio": 4.34,
-  "fine": 10.06
+  "inizio": 2.916,
+  "fine": 6.946
  },
  {
   "riga": 2,
   "testo": "Strano, per un paese senza mare.",
-  "inizio": 10.24,
-  "fine": 13.88
+  "inizio": 6.946,
+  "fine": 9.066
  },
  {
   "riga": 3,
   "testo": "Negli anni Trenta lo adottarono i ragazzi che scendevano i fiumi in canoa, e da lì passò a tutti.",
-  "inizio": 14.06,
-  "fine": 20.98
+  "inizio": 9.066,
+  "fine": 14.633
  },
  {
   "riga": 5,
   "testo": "Poi, alla fine degli anni Cinquanta, nei cinema arrivò un film italiano, La grande strada azzurra.",
-  "inizio": 21.46,
-  "fine": 28.66
+  "inizio": 15.288,
+  "fine": 21.449
  },
  {
   "riga": 6,
   "testo": "E con lui un'altra parola: ciao. Qui si scrive con una c col cappellino: ciàu.",
-  "inizio": 28.84,
-  "fine": 34.28
+  "inizio": 21.449,
+  "fine": 26.446
  },
  {
   "riga": 7,
   "testo": "E ciao viene dal veneziano sciào: schiavo vostro.",
-  "inizio": 34.46,
-  "fine": 39.02
+  "inizio": 26.446,
+  "fine": 29.758
  },
  {
   "riga": 9,
   "testo": "Così, quando a Praga senti ahòi e ciàu, sono un marinaio inglese e un veneziano che si salutano.",
-  "inizio": 39.5,
-  "fine": 46.58
+  "inizio": 30.35,
+  "fine": 37.668
  }
 ]
