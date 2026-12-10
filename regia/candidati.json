@@ -1,5 +1,5 @@
 {
- "creato": "2026-12-10T16:59+00:00",
+ "creato": "2026-12-10T18:33+00:00",
  "errori": [],
  "categorie": {
   "26": "'Les Fleurs du Mal'",
@@ -59,6 +59,17 @@
   "1": "Uncategorized"
  },
  "nuovi": [
+  {
+   "id": 26580,
+   "titolo": "Stefano Bottero e Giorgiomaria Cornelio | Deviandone la destinazione",
+   "link": "https://www.alloradillo.com/bottero-cornelio-deviandone-la-destinazione/",
+   "data": "2026-12-10",
+   "categorie": [
+    27
+   ],
+   "estratto": "Stefano Bottero dialoga con Giorgiomaria Cornelio sulla stortura, il corpo e la ferita: un dialogo da Inverso – Giornale di poesia.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/bottero-cornelio-deviandone-la-destinazione-inverso-logo-1.jpg"
+  },
   {
    "id": 29536,
    "titolo": "Addio a Frank Miller, il fumettista che ha reinventato Daredevil e Batman",
@@ -1356,6 +1367,190 @@
    "estratto": "Jarmusch, Depp e la chitarra di Neil Young: Dead Man è il western più lento e poetico degli anni Novanta, un viaggio verso la fine con William Blake.",
    "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/top-100-movies-1990s-deadman.jpg",
    "tema": "viaggio"
+  }
+ ],
+ "stessa_settimana_anni_passati": [
+  {
+   "id": 21645,
+   "titolo": "Un Racconto di MATTIA GRIGOLO dalla raccolta TEMEVO DICESSI L’AMORE",
+   "link": "https://www.alloradillo.com/un-racconto-di-mattia-grigolo-dalla-raccolta-temevo-dicessi-lamore/",
+   "data": "2024-12-19",
+   "categorie": [
+    33760
+   ],
+   "estratto": "INSEPARABILI C’è un uomo con una voliera adagiata ai suoi piedi. Volge lo sguardo al cielo come ad aspettare, con serafica calma, che qualcosa gli cada addosso. Invece sta cercando. Mi avvicino. «Cosa succede?» «Il mio pappagallo è scappato. Dev’essere tra quei rami.» Seguo con lo sguardo la sua ste",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2024/12/cover_Temevo-dicessi-lamore_Mattia-Grigolo.jpg",
+   "anni_fa": 2
+  },
+  {
+   "id": 21636,
+   "titolo": "Un racconto di GRACE PALEY da PIÙ TARDI NEL POMERIGGIO",
+   "link": "https://www.alloradillo.com/un-racconto-di-grace-paley-da-piu-tardi-nel-pomeriggio/",
+   "data": "2024-12-12",
+   "categorie": [
+    19,
+    33760,
+    2852
+   ],
+   "estratto": "IN QUESTO PAESE, MA IN UN’ALTRA LINGUA, MIA ZIA RIFIUTA DI SPOSARE GLI UOMINI CHE TUTTI VOGLIONO FARLE SPOSARE La nonna sedeva sulla sua seggiola. Disse, Quando mi corico la notte non riesco a riposare, ho le ossa che premono una contro l’altra. Quando mi sveglio al mattino mi dico, Come? Ho dormito",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2024/08/gracepaley.jpg",
+   "anni_fa": 2
+  },
+  {
+   "id": 19751,
+   "titolo": "CHIESA NATIVA AMERICANA E PEYOTISMO",
+   "link": "https://www.alloradillo.com/chiesa-nativa-americana-e-peyotismo/",
+   "data": "2022-12-14",
+   "categorie": [
+    29582
+   ],
+   "estratto": "La Chiesa nativa americana e il peyotismo: origini, riti, uso del peyote e diritti religiosi dei nativi negli Stati Uniti, in Canada e in Messico.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/peyote-lophophora-williamsii.jpg",
+   "anni_fa": 4
+  },
+  {
+   "id": 19168,
+   "titolo": "Caro compatriota, sono anche i tuoi soldi. (Da CRONORIFUGIO di Georgi Gospodinov)",
+   "link": "https://www.alloradillo.com/caro-patriota-sono-anche-i-tuoi-soldi-da-cronorifugio-di-georgi-gospodinov/",
+   "data": "2021-12-17",
+   "categorie": [
+    2852
+   ],
+   "estratto": "Guarda un po’ dove va il mondo, disse una mattina Gaustin… Un disastro totale, tutto quello che tempo fa ci aspettavamo per i successivi venti-trenta anni, non si è verificato. E tu sai bene che in parte il fallimento del futuro è anche il fallimento della medicina. Il mondo invecchia e ogni tre sec",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/gospodinov-giramundo-cronorifugio.jpg",
+   "anni_fa": 5
+  },
+  {
+   "id": 19160,
+   "titolo": "E noi come #stronzi rimanemmo a guardare – PIF #CinemaItaliano",
+   "link": "https://www.alloradillo.com/e-noi-come-stronzi-rimanemmo-a-guardare-pif-cinemaitaliano/",
+   "data": "2021-12-12",
+   "categorie": [
+    8
+   ],
+   "estratto": "E noi come #stronzi rimanemmo a guardare è #CinemaItaliano #2021 diretto da #Pif e interpretato dalla bravissima #IleniaPastorelli e #FabioDeLuigi. In un prossimo futuro, Arturo è un manager aziendale che progetta un algoritmo la cui funzione è determinare l’utilità effettiva dei dipendenti dell’azi",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/e-noi-come-stronzi-rimanemmo-a-guardare_pif_fabio-de-luigi_es5-e1635203884366.jpg",
+   "anni_fa": 5
+  },
+  {
+   "id": 19150,
+   "titolo": "Economia Circolare: un’opportunità da 100 miliardi di euro. Matteo Cavallito",
+   "link": "https://www.alloradillo.com/economia-circolare-unopportunita-da-100-miliardi-di-euro-matteo-cavallito/",
+   "data": "2021-12-12",
+   "categorie": [
+    19
+   ],
+   "estratto": "Jean-Honoré Fragonard, «Giovane che legge», 1770 circa (pubblico dominio) L’adozione di strategie manageriali per l’economia circolare può generare entro il 2030 un potenziale economico annuo da quasi 100 miliardi di euro nelle imprese italiane. È la conclusione dell’ultimo studio di Energy & Strate",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/fragonard-giovane-che-legge.jpg",
+   "anni_fa": 5
+  },
+  {
+   "id": 19147,
+   "titolo": "Ma ad un tratto si alzò Paolo e si fece un improvviso silenzio. MAKSIM GORKJI (da La Madre)",
+   "link": "https://www.alloradillo.com/ma-ad-un-tratto-si-alzo-paolo-e-si-fece-un-improvviso-silenzio-maksim-gorkji-da-la-madre/",
+   "data": "2021-12-12",
+   "categorie": [
+    2852
+   ],
+   "estratto": "Ma ad un tratto si alzò Paolo e si fece un improvviso silenzio. La madre si sporse con tutta la persona in avanti. Paolo cominciò a parlare con calma: Io sono un uomo di partito e non riconosco che il tribunale del mio partito. Parlerò ora, non a mia propria difesa, ma per spiegarvi ciò […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/la-madre-massimo-gorkji.jpg",
+   "anni_fa": 5
+  },
+  {
+   "id": 18413,
+   "titolo": "Sull’Amore – Kahlil Gibran",
+   "link": "https://www.alloradillo.com/sullamore-kahlil-gibran/",
+   "data": "2020-12-15",
+   "categorie": [
+    3124
+   ],
+   "estratto": "“Quando l’amore vi chiama, seguitelo. Anche se le sue vie sono dure e scoscese. e quando le sue ali vi avvolgeranno, affidatevi a lui. Anche se la sua lama, nascosta tra le piume vi può ferire. E quando vi parla, abbiate fede in lui, Anche se la sua voce può distruggere i vostri sogni come […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/1380515_10152335544939148_1142433236_n-nc.jpg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18410,
+   "titolo": "Lentamente, il poeta costruisce un cammino – André Frénaud",
+   "link": "https://www.alloradillo.com/lentamente-il-poeta-costruisce-un-cammino-andre-frenaud/",
+   "data": "2020-12-14",
+   "categorie": [
+    19
+   ],
+   "estratto": "Lentamente, e a volte febbrilmente e precipitandosi, il poeta costruisce un cammino nell’opacità fluente del mondo e di se stesso, fermandosi di colpo a chiedersi se non si stia allontanando, se ogni passo che fa: ogni verso, ogni altopiano che attraversa, ogni ascesa che eleva : ogni strofa non lo ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/06/11696750_10207429843124712_1515503963_n.jpg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18407,
+   "titolo": "LETTERA – Poesia di Elsa Morante (da Alibi)",
+   "link": "https://www.alloradillo.com/lettera-poesia-di-elsa-morante-da-alibi/",
+   "data": "2020-12-14",
+   "categorie": [
+    27
+   ],
+   "estratto": "Tutto quel che t’appartiene, o che da te proviene, è ricco d’una grazia favolosa: perfino i tuoi amanti, perfino le mie lagrime. L’invidia mia riveste d’incanti straordinari i miei rivali: essi vanno per vie negate ai mortali, hanno cuore sapiente, cortesia d’angeli. E le lagrime che mi fai piangere",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/09/elsa-morante.jpeg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18405,
+   "titolo": "Una volta però non c’era niente di tutto questo. Una volta eri libero, scatenato, omicida. HENRY MILLER",
+   "link": "https://www.alloradillo.com/una-volta-pero-non-cera-niente-di-tutto-questo-una-volta-eri-libero-scatenato-omicida-henry-miller/",
+   "data": "2020-12-10",
+   "categorie": [
+    2852
+   ],
+   "estratto": "Ero però nato in strada e crebbi in strada: “La strada aperta, post-meccanica, dove la più bella e allucinante vegetazione di ferro” eccetera… nato sotto il segno dell’Ariete, che dà un corpo ardente, attivo, energico e piuttosto inquieto. Con Marte nella nona casa! Nascere in strada significa vagar",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/11/henry-miller.jpg",
+   "anni_fa": 6
+  },
+  {
+   "id": 17519,
+   "titolo": "TRILOGIA DELLA CITTÀ DI K. – Agota Kristof #LIBRO",
+   "link": "https://www.alloradillo.com/trilogia-della-citta-di-k-agota-kristof-libro/",
+   "data": "2019-12-17",
+   "categorie": [
+    15
+   ],
+   "estratto": "Una donna e due bambini trascinano valigie di cartone lungo le strade di una Piccola Città, diretti al casolare della mamma di lei, che è al limitare dell’abitato. Oltre a loro sull’asfalto e nel fango solo camion militari che passano rombando. Arrivano dalla Grande Città, K., che è bombardata giorn",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/12/cover-la-trilogia-della-città-di-k-1170x658.png",
+   "anni_fa": 7
+  },
+  {
+   "id": 17511,
+   "titolo": "OSTIA (Dedicata a Pier Paolo Pasolini) – Ottavio Fatica #Poesia",
+   "link": "https://www.alloradillo.com/ostia-dedicata-a-pier-paolo-pasolini-ottavio-fatica-poesia/",
+   "data": "2019-12-14",
+   "categorie": [
+    27
+   ],
+   "estratto": "OSTIA – Dedicata a Pier Paolo Pasolini La Trinità nel nome? Madre-copula-Figlio e una lacuna grande come l’Agro: quanto rosso cruore in quello schivo cuore d’adolescente in quello scuro lavacro vermiglione in quelle lacrime da Cristo carnicino; schiavo il corpo d’Amore in contrappunto anche il più i",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/12/Pasolini-roma.png",
+   "anni_fa": 7
+  },
+  {
+   "id": 17502,
+   "titolo": "CRESCERE – Rossella Tempesta #Poesia",
+   "link": "https://www.alloradillo.com/crescere-rossella-tempesta-poesia/",
+   "data": "2019-12-12",
+   "categorie": [
+    27
+   ],
+   "estratto": "CRESCERE Cresce ogni pianta nell’orto, si allunga il manto della cagnetta bianca si allungano come spade le gambe di un figlio la luce nei suoi occhi è screziata, si chiama adolescenza. Cresce in me ogni sapere inesorabile la consapevolezza lo sguardo si arrende al dolore, ne è spiazzato mozzato il ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2017/08/bambino-piedi-nudi-orfano-guerra-povero-bimbo.jpg",
+   "anni_fa": 7
+  },
+  {
+   "id": 17498,
+   "titolo": "SIRIA – Eugenio Montale #Poesia",
+   "link": "https://www.alloradillo.com/siria-eugenio-montale-poesia/",
+   "data": "2019-12-10",
+   "categorie": [
+    27
+   ],
+   "estratto": "SIRIA Dicevano gli antichi che la poesia è scala a Dio. Forse non è così se mi leggi. Ma il giorno io lo seppi che ritrovai per te la voce, sciolto in un gregge di nuvoli e di capre dirompenti da un greppo a brucar bave di pruno e di falasco, e i volti scarni […]",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/12/turchia-guerra-siria-ottobre-2019-1024x887.png",
+   "anni_fa": 7
   }
  ],
  "video": [
