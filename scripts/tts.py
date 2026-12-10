@@ -3,6 +3,7 @@
 Uso: python scripts/tts.py copioni/NOME.txt uscite/NOME
 
 Copione: una frase per riga; righe vuote e righe con # ignorate; «[pausa 0.8]» = silenzio voluto.
+VOCE DEL CANALE = prova 10 scelta da Andrea il 10/12/2026 (valori predefiniti qui sotto).
 v2 (10/12/2026, dopo l'ascolto di Andrea: voce trascinata, intonazione che riparte a ogni frase,
 pause meccaniche):
 - le frasi vicine sono generate INSIEME a blocchi (fino a BLOCCO caratteri), così l'intonazione
@@ -22,14 +23,14 @@ import librosa
 
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 
-RIF = os.environ.get("VOCE_RIF", "voce/riferimento_20s.wav")
-ESAGERAZIONE = float(os.environ.get("ESAGERAZIONE", "0.55"))
-CFG = float(os.environ.get("CFG", "0.3"))
+RIF = os.environ.get("VOCE_RIF", "voce/rif2_R3.wav")
+ESAGERAZIONE = float(os.environ.get("ESAGERAZIONE", "0.65"))
+CFG = float(os.environ.get("CFG", "0.35"))
 TEMPERATURA = float(os.environ.get("TEMPERATURA", "0.8"))
-VELOCITA = float(os.environ.get("VELOCITA", "1.07"))
+VELOCITA = float(os.environ.get("VELOCITA", "1.03"))
 BLOCCO = int(os.environ.get("BLOCCO", "260"))
 SEME = int(os.environ.get("SEME", "42"))
-CANDIDATI = int(os.environ.get("CANDIDATI", "1"))   # versioni generate per ogni blocco; si tiene la migliore
+CANDIDATI = int(os.environ.get("CANDIDATI", "3"))   # versioni generate per ogni blocco; si tiene la migliore
 RIFINITURA = os.environ.get("RIFINITURA", "1") == "1"  # leggera pulizia del suono finale
 # pausa dopo la fine di un blocco, secondo l'ultimo segno
 PAUSE = {".": 0.36, "?": 0.42, "!": 0.40, ":": 0.28, ";": 0.28, ",": 0.20}
