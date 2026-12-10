@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { fetch-depth: 20 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11', cache: pip }
       - uses: actions/cache@v4
@@ -36,7 +36,11 @@ jobs:
         id: quali
         run: |
           if [ -n "${{ github.event.inputs.copione }}" ]; then echo "lista=${{ github.event.inputs.copione }}" >> $GITHUB_OUTPUT
-          else echo "lista=$(git diff --name-only HEAD~1 HEAD -- 'copioni/*.txt' | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+          else
+            B="${{ github.event.before }}"
+            if [ -z "$B" ] || ! git cat-file -e "$B" 2>/dev/null; then L=$(ls copioni/*.txt); else L=$(git diff --name-only "$B" HEAD -- 'copioni/*.txt'); fi
+            echo "lista=$(echo $L | tr '\n' ' ')" >> $GITHUB_OUTPUT
+          fi
       - name: Genera
         run: |
           for c in ${{ steps.quali.outputs.lista }}; do
@@ -45,6 +49,7 @@ jobs:
             flac -s --best -f "uscite/$n/voce.wav" -o "uscite/$n/voce.flac"
           done
       - name: Salva sul ramo uscite
+        if: steps.quali.outputs.lista != ''
         run: |
           mkdir -p /tmp/out && cp -r uscite/* /tmp/out/
           find /tmp/out -name '*.wav' -delete

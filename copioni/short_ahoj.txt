@@ -1,4 +1,4 @@
-# Short «Perché i cechi salutano come i marinai» – v1 10/12/2026
+# Short «Perché i cechi salutano come i marinai» – v1.1 10/12/2026
 # Apertura e chiusura «Ahoj, ciao!» = firma con la voce vera di Andrea (aggiunta al montaggio).
 # Fonti: expats.cz (origini di ahoj e čau), Ústav pro jazyk český via ČT24, Wikipedia «Ciao».
 # Grafie fonetiche per la voce: ahòi = ahoj/ahoy, ciàu = čau, sciào = s-ciào (a schermo le grafie vere).
