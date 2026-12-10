@@ -1,0 +1,122 @@
+{
+ "secondi_caricamento": 9,
+ "secondi_generazione": 1545,
+ "secondi_audio": 45.6,
+ "rapporto_calcolo_audio": 32.86,
+ "riferimento": "voce/rif2_R3.wav",
+ "esagerazione": 0.65,
+ "cfg": 0.35,
+ "temperatura": 0.8,
+ "velocita": 1.03,
+ "blocco": 260,
+ "seme": 42,
+ "candidati": 3,
+ "rifinitura": true,
+ "voti": [
+  {
+   "blocco": 0,
+   "voti": [
+    {
+     "mos": 3.721,
+     "errori": 0.071,
+     "punteggio": 3.578
+    },
+    {
+     "mos": 3.337,
+     "errori": 0.0,
+     "punteggio": 3.337
+    },
+    {
+     "mos": 3.709,
+     "errori": 0.036,
+     "punteggio": 3.638
+    }
+   ],
+   "scelto": 2
+  },
+  {
+   "blocco": 1,
+   "voti": [
+    {
+     "mos": 3.527,
+     "errori": 0.172,
+     "punteggio": 3.182
+    },
+    {
+     "mos": 3.385,
+     "errori": 0.103,
+     "punteggio": 3.178
+    },
+    {
+     "mos": 3.771,
+     "errori": 0.138,
+     "punteggio": 3.495
+    }
+   ],
+   "scelto": 2
+  },
+  {
+   "blocco": 2,
+   "voti": [
+    {
+     "mos": 3.294,
+     "errori": 0.242,
+     "punteggio": 2.809
+    },
+    {
+     "mos": 3.379,
+     "errori": 0.303,
+     "punteggio": 2.773
+    },
+    {
+     "mos": 3.271,
+     "errori": 0.273,
+     "punteggio": 2.725
+    }
+   ],
+   "scelto": 0
+  },
+  {
+   "blocco": 3,
+   "voti": [
+    {
+     "mos": 3.791,
+     "errori": 0.154,
+     "punteggio": 3.483
+    },
+    {
+     "mos": 3.972,
+     "errori": 0.308,
+     "punteggio": 3.357
+    },
+    {
+     "mos": 3.953,
+     "errori": 0.308,
+     "punteggio": 3.337
+    }
+   ],
+   "scelto": 0
+  },
+  {
+   "blocco": 4,
+   "voti": [
+    {
+     "mos": 3.821,
+     "errori": 0.048,
+     "punteggio": 3.726
+    },
+    {
+     "mos": 3.851,
+     "errori": 0.048,
+     "punteggio": 3.756
+    },
+    {
+     "mos": 3.798,
+     "errori": 0.048,
+     "punteggio": 3.703
+    }
+   ],
+   "scelto": 1
+  }
+ ]
+}
