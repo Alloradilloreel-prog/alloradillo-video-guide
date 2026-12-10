@@ -1,0 +1,110 @@
+{
+ "titolo": "Perché si chiamano robot? Il nome ceco dei servi perfetti",
+ "testata": "ALLORADILLO · PAROLE IN VIAGGIO",
+ "copione": "copioni/robot_schiavi.txt",
+ "musica": "pubblicati/musica_danza_slava_usaf_pubblico_dominio.mp3",
+ "musica_lufs": -33,
+ "musica_inizio": 0,
+ "testo_detto": [
+  "Ahoj, ciao!",
+  "I robot stanno arrivando nelle nostre case: piegano il bucato, caricano la lavastoviglie, e non chiedono mai lo stipendio.",
+  "Servi perfetti. E il loro nome lo diceva già.",
+  "Robot è una parola ceca: viene da «robota», il lavoro forzato che i servi dovevano al padrone.",
+  "E dentro «robota» c'è una radice slava antichissima: rab, cioè schiavo.",
+  "La parola nasce a Praga nel 1920, in un'opera teatrale di Karel Čapek: R.U.R.",
+  "Čapek voleva chiamare i suoi operai artificiali «labori», dal latino. Ma gli sembrava troppo da libro.",
+  "Fu il fratello Josef, pittore, a dirgli, col pennello in bocca: chiamali «roboti».",
+  "E come finisce l'opera? I robot si ribellano ai loro padroni.",
+  "Speriamo che quelli di casa non l'abbiano letta.",
+  "Ahoj, ciao!"
+ ],
+ "scene": [
+  {
+   "righe": "firma_inizio",
+   "grande": "Ahoj, ciao!",
+   "taglia": 190
+  },
+  {
+   "righe": [
+    0
+   ],
+   "grande": "Robot in casa",
+   "piccolo": "bucato, piatti… e niente stipendio",
+   "icona": "robot",
+   "taglia": 170
+  },
+  {
+   "righe": [
+    1
+   ],
+   "grande": "Servi perfetti",
+   "piccolo": "e il nome lo diceva già",
+   "taglia": 160
+  },
+  {
+   "righe": [
+    2
+   ],
+   "grande": "robota",
+   "piccolo": "in ceco: il lavoro forzato dei servi",
+   "icona": "catena",
+   "taglia": 210
+  },
+  {
+   "righe": [
+    3
+   ],
+   "grande": "rab",
+   "piccolo": "antico slavo: «schiavo»",
+   "taglia": 260
+  },
+  {
+   "righe": [
+    5
+   ],
+   "grande": "R.U.R.",
+   "piccolo": "Karel Čapek · Praga, 1920",
+   "icona": "sipario",
+   "taglia": 220
+  },
+  {
+   "righe": [
+    6
+   ],
+   "grande": "labori?",
+   "piccolo": "dal latino labor, «lavoro»",
+   "taglia": 200
+  },
+  {
+   "righe": [
+    7
+   ],
+   "grande": "«roboti»",
+   "piccolo": "un'idea del fratello Josef, pittore",
+   "icona": "pennello",
+   "taglia": 200
+  },
+  {
+   "righe": [
+    9
+   ],
+   "grande": "La rivolta",
+   "piccolo": "i robot contro i loro padroni",
+   "taglia": 170
+  },
+  {
+   "righe": [
+    10
+   ],
+   "grande": "Speriamo…",
+   "piccolo": "che quelli di casa non l'abbiano letta",
+   "taglia": 180
+  },
+  {
+   "righe": "firma_fine",
+   "grande": "Ahoj, ciao!",
+   "piccolo": "@alloradilloarte",
+   "taglia": 190
+  }
+ ]
+}

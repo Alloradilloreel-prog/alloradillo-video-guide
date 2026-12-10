@@ -10,7 +10,7 @@ on:
         required: true
 permissions:
   contents: write
-concurrency: { group: voce, cancel-in-progress: false }
+concurrency: { group: "voce-${{ github.sha }}", cancel-in-progress: false }
 jobs:
   voce:
     runs-on: ubuntu-latest
