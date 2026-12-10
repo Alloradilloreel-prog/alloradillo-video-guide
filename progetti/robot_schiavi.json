@@ -1,6 +1,9 @@
 {
  "titolo": "Perché si chiamano robot? Il nome ceco dei servi perfetti",
  "testata": "ALLORADILLO · PAROLE IN VIAGGIO",
+ "bandiere": [
+  "cz"
+ ],
  "copione": "copioni/robot_schiavi.txt",
  "musica": "pubblicati/musica_danza_slava_usaf_pubblico_dominio.mp3",
  "musica_lufs": -33,
