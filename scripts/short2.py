@@ -16,6 +16,9 @@ SANS_B = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 SANS = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
 F = lambda p, s: ImageFont.truetype(p, s)
 CAP_Y, CAP_SIZE, CAP_MAXW = 1320, 66, 840
+# v5 (10/12/2026, Andrea: salti più incisivi senza cambiare grafica): a ogni cambio di scheda la scheda
+# entra con un breve zoom che si assesta (PUNCH = ingrandimento iniziale, PUNCH_F = fotogrammi).
+PUNCH, PUNCH_F = float(os.environ.get("PUNCH", "0.08")), int(os.environ.get("PUNCH_F", "9"))
 
 
 def wrap(d, testo, f, maxw):
@@ -87,7 +90,13 @@ TESTATA = "ALLORADILLO · ARTE E VIAGGI"
 
 def scheda(sc, path):
     im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
-    d.text((W // 2, 170), TESTATA, font=F(SANS, 30), fill=GREY, anchor="mm")
+    if sc.get("rubrica"):  # copertina: nome della rubrica ben visibile
+        d.text((W // 2, 105), "ALLORADILLO", font=F(SANS, 30), fill=GREY, anchor="mm")
+        fr = F(SANS_B, 46); t = sc["rubrica"].upper(); tw = d.textlength(t, font=fr)
+        d.text((W // 2, 160), t, font=fr, fill=OCHRE, anchor="mm")
+        d.rectangle([W//2 - tw/2, 193, W//2 + tw/2, 197], fill=OCHRE)
+    else:
+        d.text((W // 2, 170), TESTATA, font=F(SANS, 30), fill=GREY, anchor="mm")
     y = 800 if sc.get("icona") else 640
     if sc.get("icona"): icona(d, sc["icona"], W // 2, 420)
     fg = F(SERIF, sc.get("taglia", 170))
@@ -105,7 +114,7 @@ def scheda(sc, path):
 def norm(t):
     t = t.lower().replace("ò", "o").replace("č", "c").replace("à", "a").replace("è", "e").replace("ù", "u")
     t = re.sub(r"[^\w]", "", t)
-    return {"ahoi": "ahoj", "oi": "ahoj", "aoi": "ahoj", "ahoy": "ahoj", "ciau": "cau", "sciao": "sciao", "ciapek": "capek", "iosef": "josef"}.get(t, t)
+    return {"ahoi": "ahoj", "oi": "ahoj", "aoi": "ahoj", "ahoy": "ahoj", "ciau": "cau", "sciao": "sciao", "ciapek": "capek", "iosef": "josef", "ciao": "cau", "chau": "cau"}.get(t, t)
 
 
 def allinea(rif, parole):
@@ -195,7 +204,8 @@ def main(spec_p, piano_p, parole_p, audio, out):
         d = p["fine"] - p["inizio"]; nf = max(int(round(d * 30)), 1)
         clip = os.path.join(tmp, f"c{i:02d}.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", png, "-frames:v", str(nf),
-                        "-vf", f"fps=30,fade=t=in:st=0:d=0.18:color=0x1C1E26,format=yuv420p",
+                        "-vf", ("fps=30," + (f"zoompan=z='1+{PUNCH}*pow(max(0\\,1-on/{PUNCH_F})\\,2)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps=30,"
+                                if i > 0 and PUNCH > 0 else "") + "fade=t=in:st=0:d=0.12:color=0x1C1E26,format=yuv420p"),
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", clip], check=True)
         clips.append(clip)
     lst = os.path.join(tmp, "clip.txt")

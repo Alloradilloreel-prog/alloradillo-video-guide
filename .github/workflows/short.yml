@@ -42,6 +42,9 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -in voce/campione3_chiusure.wav.enc -out /tmp/v/c3.wav -pass env:VOICE_KEY
           # «Ahoj, ciao!» conclusivo scelto il 10/12 (calo di tono): 31,80-32,95 s del campione 3
           ffmpeg -v error -y -i /tmp/v/c3.wav -af "atrim=31.80:32.95,asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st=1.05:d=0.10" /tmp/v/ahoj_fine.wav
+          # firma della rubrica (10/12/2026): «Ahoj!» in apertura e «Čau, čau!» in chiusura, registrati da Andrea
+          if [ -f voce/apertura_ahoj.wav.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -in voce/apertura_ahoj.wav.enc -out /tmp/v/firma.wav -pass env:VOICE_KEY; fi
+          if [ -f voce/chiusura_cau_cau.wav.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -in voce/chiusura_cau_cau.wav.enc -out /tmp/v/ahoj_fine.wav -pass env:VOICE_KEY; fi
       - name: Monta
         run: |
           git fetch -q origin uscite

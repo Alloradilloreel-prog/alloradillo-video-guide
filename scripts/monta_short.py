@@ -50,4 +50,19 @@ for sc in spec["scene"]:
 piano[0][0] = 0.0
 for k in range(1, len(piano)): piano[k][0] = piano[k - 1][1]  # nessun buco tra le scene
 json.dump([{"inizio": round(a, 3), "fine": round(b, 3)} for a, b in piano], open(out + ".piano.json", "w"), indent=1)
+
+# v5: leggero «swish» a ogni cambio di scheda (rumore filtrato generato qui, nessun diritto di terzi)
+SWISH_DB = float(spec.get("swish_db", -30))
+if SWISH_DB > -60 and len(piano) > 2:
+    sw = os.path.join(tmp, "swish.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anoisesrc=color=pink:duration=0.34:sample_rate=48000",
+                    "-af", "highpass=f=500,lowpass=f=6000,afade=t=in:d=0.16,afade=t=out:st=0.16:d=0.18,loudnorm=I=-20",
+                    "-ac", "1", sw], check=True)
+    tagli = [a for a, _ in piano[1:]]
+    ins = ["-i", audio] + sum([["-i", sw] for _ in tagli], [])
+    parti = "".join(f"[{k+1}]adelay={int(max(t - 0.12, 0) * 1000)},volume={10 ** ((SWISH_DB + 20) / 20):.4f}[s{k}];" for k, t in enumerate(tagli))
+    fc = parti + "[0]" + "".join(f"[s{k}]" for k in range(len(tagli))) + f"amix=inputs={len(tagli)+1}:duration=first:normalize=0,alimiter=limit=0.89[a]"
+    mix = os.path.join(tmp, "con_swish.wav")
+    subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", fc, "-map", "[a]", mix], check=True)
+    subprocess.run(["cp", mix, audio], check=True)
 print("audio", audio, round(totale, 1), "s; scene", len(piano))

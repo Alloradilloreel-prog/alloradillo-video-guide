@@ -6,24 +6,26 @@
  "musica_lufs": -33,
  "musica_inizio": 0,
  "testo_detto": [
-  "Ahoj, ciao!",
+  "Ahoj!",
   "I robot stanno arrivando nelle nostre case: piegano il bucato, caricano la lavastoviglie, e non chiedono mai lo stipendio.",
   "Servi perfetti. E il loro nome lo diceva già.",
   "Robot è una parola ceca: viene da «robota», il lavoro forzato che i servi dovevano al padrone.",
   "E dentro «robota» c'è una radice slava antichissima: rab, cioè schiavo.",
-  "La parola nasce a Praga nel 1920, in un'opera teatrale di Karel Čapek: R.U.R.",
+  "La parola nasce a Praga nel 1920, in un'opera teatrale di Karel Čapek.",
   "Čapek voleva chiamare i suoi operai artificiali «labori», dal latino. Ma gli sembrava troppo da libro.",
-  "Fu il fratello Josef, pittore, a dirgli, col pennello in bocca: chiamali «roboti».",
+  "Allora chiese al fratello Josef, che era pittore.",
+  "E Josef, mentre dipingeva, col pennello tra i denti, rispose: chiamali «roboti».",
   "E come finisce l'opera? I robot si ribellano ai loro padroni.",
   "Speriamo che quelli di casa non l'abbiano letta.",
-  "Ahoj, ciao!"
+  "Čau, čau!"
  ],
  "scene": [
   {
    "righe": "firma_inizio",
    "grande": "Perché si chiamano robot?",
    "icona": "robot",
-   "taglia": 150
+   "taglia": 150,
+   "rubrica": "Parole in viaggio"
   },
   {
    "righe": [
@@ -35,7 +37,7 @@
   },
   {
    "righe": [
-    1
+    2
    ],
    "grande": "Servi perfetti",
    "piccolo": "e il nome lo diceva già",
@@ -43,7 +45,7 @@
   },
   {
    "righe": [
-    2
+    4
    ],
    "grande": "robota",
    "piccolo": "in ceco: il lavoro forzato dei servi",
@@ -52,7 +54,7 @@
   },
   {
    "righe": [
-    3
+    6
    ],
    "grande": "rab",
    "piccolo": "antico slavo: «schiavo»",
@@ -60,7 +62,7 @@
   },
   {
    "righe": [
-    5
+    8
    ],
    "grande": "R.U.R.",
    "piccolo": "Karel Čapek · Praga, 1920",
@@ -69,7 +71,7 @@
   },
   {
    "righe": [
-    6
+    10
    ],
    "grande": "labori?",
    "piccolo": "dal latino labor, «lavoro»",
@@ -77,16 +79,24 @@
   },
   {
    "righe": [
-    7
+    12
+   ],
+   "grande": "Josef Čapek",
+   "piccolo": "il fratello pittore",
+   "icona": "pennello",
+   "taglia": 160
+  },
+  {
+   "righe": [
+    14
    ],
    "grande": "«roboti»",
-   "piccolo": "un'idea del fratello Josef, pittore",
-   "icona": "pennello",
+   "piccolo": "detto col pennello tra i denti",
    "taglia": 200
   },
   {
    "righe": [
-    9
+    16
    ],
    "grande": "La rivolta",
    "piccolo": "i robot contro i loro padroni",
@@ -94,7 +104,7 @@
   },
   {
    "righe": [
-    10
+    18
    ],
    "grande": "Speriamo…",
    "piccolo": "che quelli di casa non l'abbiano letta",
@@ -102,10 +112,16 @@
   },
   {
    "righe": "firma_fine",
-   "grande": "Ahoj, ciao!",
-   "piccolo": "@alloradilloarte",
+   "grande": "Čau, čau!",
+   "piccolo": "Alloradillo · Parole in viaggio",
    "taglia": 190
   }
  ],
- "copertina": "la prima scena è la copertina: domanda + icona (regola anteprime 10/12/2026)"
+ "copertina": "la prima scena è la copertina: domanda + icona (regola anteprime 10/12/2026)",
+ "firma": {
+  "apertura": "voce/apertura_ahoj.wav.enc",
+  "chiusura": "voce/chiusura_cau_cau.wav.enc",
+  "nota": "registrazioni vere di Andrea, da ricevere (10/12/2026)"
+ },
+ "swish_db": -30
 }
