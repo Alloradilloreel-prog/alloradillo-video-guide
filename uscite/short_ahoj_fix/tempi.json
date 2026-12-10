@@ -1,0 +1,32 @@
+[
+ {
+  "riga": 0,
+  "testo": "Poi, alla fine degli anni Cinquanta, nei cinema cecoslovacchi arrivò un film italiano molto amato: La grande strada azzurra.",
+  "inizio": 0.0,
+  "fine": 7.438
+ },
+ {
+  "riga": 1,
+  "testo": "Con quel film si diffuse tra i cechi una parola nostra: ciao.",
+  "inizio": 7.438,
+  "fine": 11.325
+ },
+ {
+  "riga": 2,
+  "testo": "Qui si scrive con una c col cappellino: ciàu.",
+  "inizio": 11.325,
+  "fine": 14.312
+ },
+ {
+  "riga": 4,
+  "testo": "E perché proprio ciao? Viene dal veneziano sciào vostro.",
+  "inizio": 14.967,
+  "fine": 18.757
+ },
+ {
+  "riga": 5,
+  "testo": "Vuol dire, letteralmente: sono vostro schiavo. Cioè, ai vostri ordini: un saluto di cortesia, che poi è diventato di tutti.",
+  "inizio": 18.757,
+  "fine": 26.515
+ }
+]
