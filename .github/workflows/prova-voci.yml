@@ -9,16 +9,14 @@ permissions:
 jobs:
   voce:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
         include:
           # numero = etichetta che sente Andrea; la variante vera è scritta solo in prove/chiave.json
-          - { n: '5', rif: voce/rif2_R3.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
-          - { n: '6', rif: voce/rif2_R1.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
-          - { n: '7', rif: voce/rif2_R4.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
-          - { n: '8', rif: voce/rif2_R2.wav, cfg: '0.3', ex: '0.55', temp: '0.8', vel: '1.07' }
+          - { n: '9',  rif: voce/rif2_R3.wav, cfg: '0.3',  ex: '0.55', temp: '0.8', vel: '1.03', cand: '3' }
+          - { n: '10', rif: voce/rif2_R3.wav, cfg: '0.35', ex: '0.65', temp: '0.8', vel: '1.03', cand: '3' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +31,7 @@ jobs:
         env: { VOICE_KEY: '${{ secrets.VOICE_KEY }}' }
         run: for f in voce/*.wav.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}" -pass env:VOICE_KEY; done
       - name: Genera
-        env: { VOCE_RIF: '${{ matrix.rif }}', CFG: '${{ matrix.cfg }}', ESAGERAZIONE: '${{ matrix.ex }}', TEMPERATURA: '${{ matrix.temp }}', VELOCITA: '${{ matrix.vel }}' }
+        env: { VOCE_RIF: '${{ matrix.rif }}', CFG: '${{ matrix.cfg }}', ESAGERAZIONE: '${{ matrix.ex }}', TEMPERATURA: '${{ matrix.temp }}', VELOCITA: '${{ matrix.vel }}', CANDIDATI: '${{ matrix.cand }}' }
         run: |
           python scripts/tts.py prove/voci.txt out
           mkdir -p r && ffmpeg -v error -y -i out/voce.wav -af loudnorm=I=-16:TP=-1.5 -c:a libmp3lame -b:a 160k "r/voce_${{ matrix.n }}.mp3"

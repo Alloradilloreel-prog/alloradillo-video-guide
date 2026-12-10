@@ -29,6 +29,8 @@ TEMPERATURA = float(os.environ.get("TEMPERATURA", "0.8"))
 VELOCITA = float(os.environ.get("VELOCITA", "1.07"))
 BLOCCO = int(os.environ.get("BLOCCO", "260"))
 SEME = int(os.environ.get("SEME", "42"))
+CANDIDATI = int(os.environ.get("CANDIDATI", "1"))   # versioni generate per ogni blocco; si tiene la migliore
+RIFINITURA = os.environ.get("RIFINITURA", "1") == "1"  # leggera pulizia del suono finale
 # pausa dopo la fine di un blocco, secondo l'ultimo segno
 PAUSE = {".": 0.36, "?": 0.42, "!": 0.40, ":": 0.28, ";": 0.28, ",": 0.20}
 
@@ -49,6 +51,26 @@ def blocchi(righe):
     return out
 
 
+_giudici = {}
+
+
+def valuta(y, sr, testo):
+    """Naturalezza stimata (UTMOS, 1-5) meno errori di pronuncia (Whisper, quota di parole sbagliate)."""
+    import jiwer
+    if not _giudici:
+        _giudici["mos"] = torch.hub.load("tarepan/SpeechMOS:v1.2.0", "utmos22_strong", trust_repo=True)
+        from faster_whisper import WhisperModel
+        _giudici["asr"] = WhisperModel("small", device="cpu", compute_type="int8")
+    w16 = librosa.resample(y, orig_sr=sr, target_sr=16000)
+    with torch.no_grad():
+        mos = float(_giudici["mos"](torch.from_numpy(w16).float().unsqueeze(0), 16000))
+    segs, _ = _giudici["asr"].transcribe(w16, language="it")
+    detto = " ".join(s.text for s in segs)
+    norm = lambda t: re.sub(r"[^\wàèéìòù ]", " ", t.lower())
+    wer = jiwer.wer(norm(testo), norm(detto)) if norm(testo).strip() else 0.0
+    return {"mos": round(mos, 3), "errori": round(wer, 3), "punteggio": round(mos - 2.0 * wer, 3)}
+
+
 def main(copione, cartella):
     os.makedirs(cartella, exist_ok=True)
     random.seed(SEME); torch.manual_seed(SEME)
@@ -59,14 +81,25 @@ def main(copione, cartella):
     righe = [r.strip() for r in open(copione, encoding="utf-8")]
     righe = [r for r in righe if r and not r.startswith("#")]
     testo = {i: r for i, r in enumerate(righe)}
-    pezzi, tempi, pos = [], [], 0.0
+    pezzi, tempi, pos, punteggi = [], [], 0.0, []
     fade = int(0.012 * sr)
     t1 = time.time()
     bl = blocchi(list(enumerate(righe)))
     for k, (frase, idx, extra) in enumerate(bl):
-        wav = model.generate(frase, language_id="it", audio_prompt_path=RIF,
-                             exaggeration=ESAGERAZIONE, cfg_weight=CFG, temperature=TEMPERATURA)
-        y = wav.squeeze(0).numpy()
+        cand = []
+        for c in range(CANDIDATI):
+            torch.manual_seed(SEME + 1000 * k + c)
+            wav = model.generate(frase, language_id="it", audio_prompt_path=RIF,
+                                 exaggeration=ESAGERAZIONE, cfg_weight=CFG, temperature=TEMPERATURA)
+            cand.append(wav.squeeze(0).numpy())
+        if CANDIDATI > 1:
+            voti = [valuta(y, sr, frase) for y in cand]
+            scelta = max(range(len(cand)), key=lambda c: voti[c]["punteggio"])
+            punteggi.append({"blocco": k, "voti": voti, "scelto": scelta})
+            print("  voti:", [v["punteggio"] for v in voti], "-> scelto", scelta, flush=True)
+            y = cand[scelta]
+        else:
+            y = cand[0]
         y, _ = librosa.effects.trim(y, top_db=40, frame_length=1024, hop_length=128)
         if len(y) > 2 * fade:
             y[:fade] *= np.linspace(0, 1, fade); y[-fade:] *= np.linspace(1, 0, fade)
@@ -85,7 +118,12 @@ def main(copione, cartella):
     grezzo = os.path.join(cartella, "voce_grezza.wav")
     ta.save(grezzo, torch.from_numpy(np.concatenate(pezzi)).float().unsqueeze(0), sr)
     finale = os.path.join(cartella, "voce.wav")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", grezzo, "-filter:a", f"atempo={VELOCITA}",
+    filtro = f"atempo={VELOCITA}"
+    if RIFINITURA:  # taglia rimbombi bassi, compressione dolce, presenza leggera, stanza appena accennata
+        filtro += (",highpass=f=75,equalizer=f=3500:t=q:w=1.2:g=1.5,"
+                   "acompressor=threshold=-22dB:ratio=2.2:attack=15:release=180:makeup=2,"
+                   "aecho=0.9:0.6:22|41:0.06|0.04")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", grezzo, "-filter:a", filtro,
                     "-ar", str(sr), "-c:a", "pcm_s16le", finale], check=True)
     os.remove(grezzo)
     for t in tempi:
@@ -95,7 +133,8 @@ def main(copione, cartella):
               "secondi_audio": round(pos / VELOCITA, 1),
               "rapporto_calcolo_audio": round(t_gen / max(pos, 1), 2), "riferimento": RIF,
               "esagerazione": ESAGERAZIONE, "cfg": CFG, "temperatura": TEMPERATURA,
-              "velocita": VELOCITA, "blocco": BLOCCO, "seme": SEME}
+              "velocita": VELOCITA, "blocco": BLOCCO, "seme": SEME,
+              "candidati": CANDIDATI, "rifinitura": RIFINITURA, "voti": punteggi}
     json.dump(misure, open(os.path.join(cartella, "misure.json"), "w"), indent=1)
     print(misure)
 

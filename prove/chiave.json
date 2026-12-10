@@ -8,5 +8,7 @@
  "6": "campione 2, racconto (11,6-22,6 s: «Oggi vi porto a Praga...»)",
  "7": "campione 2, tono caldo (178,3-190,8 s: «Non perché sia famoso...»)",
  "8": "campione 2, tono da guida con numeri (44,7-54,6 s: «Partiamo dai conti...»)",
- "comune_5_8": "tutte: cfg 0.3, esagerazione 0.55, velocità 1.07, voce v2"
+ "comune_5_8": "tutte: cfg 0.3, esagerazione 0.55, velocità 1.07, voce v2",
+ "9": "come 5 (pezzo vivace) + 3 candidati per blocco scelti con UTMOS e Whisper, velocità 1.03, rifinitura audio",
+ "10": "come 9 ma più espressiva: esagerazione 0.65, cfg 0.35"
 }
