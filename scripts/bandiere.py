@@ -34,8 +34,11 @@ def disegna(im, codici, x0=X0, y0=Y0, scala=1.0):
         ImageDraw.Draw(m).rounded_rectangle([0, 0, fw * 4 - 1, fh * 4 - 1], radius=r * 4, fill=255)
         m = m.resize((fw, fh), Image.LANCZOS)
         # filo chiaro sottile attorno, leggibile su fondo scuro e chiaro
+        # colore del filo scelto dallo sfondo: chiaro su fondo scuro, grigio su fondo chiaro (carta)
+        px = im.convert("RGB").getpixel((max(x - 6, 0), max(y - 6, 0)))
+        filo = (120, 112, 100, 170) if sum(px) / 3 > 140 else (240, 232, 216, 200)
         bordo = Image.new("RGBA", (fw + 4, fh + 4), (0, 0, 0, 0))
-        ImageDraw.Draw(bordo).rounded_rectangle([0, 0, fw + 3, fh + 3], radius=r + 2, fill=(240, 232, 216, 200))
+        ImageDraw.Draw(bordo).rounded_rectangle([0, 0, fw + 3, fh + 3], radius=r + 2, fill=filo)
         im.paste(bordo, (x - 2, y - 2), bordo)
         im.paste(f, (x, y), m)
         x += fw + gap
