@@ -3,54 +3,60 @@
   "riga": 0,
   "testo": "I robot stanno arrivando nelle nostre case: piegano il bucato, caricano la lavastoviglie, e non chiedono mai lo stipendio.",
   "inizio": 0.0,
-  "fine": 7.074
- },
- {
-  "riga": 1,
-  "testo": "Servi perfetti. E il loro nome lo diceva già.",
-  "inizio": 7.074,
-  "fine": 9.957
+  "fine": 7.343
  },
  {
   "riga": 2,
+  "testo": "Servi perfetti. E il loro nome lo diceva già.",
+  "inizio": 7.95,
+  "fine": 10.949
+ },
+ {
+  "riga": 4,
   "testo": "Robot è una parola ceca: viene da ròbota, il lavoro forzato che i servi dovevano al padrone.",
-  "inizio": 10.321,
-  "fine": 16.134
- },
- {
-  "riga": 3,
-  "testo": "E dentro ròbota c'è una radice slava antichissima: rab, cioè schiavo.",
-  "inizio": 16.134,
-  "fine": 20.61
- },
- {
-  "riga": 5,
-  "testo": "La parola nasce a Praga nel millenovecentoventi, in un'opera teatrale di Karel Ciàpek: erre u erre.",
-  "inizio": 21.201,
-  "fine": 27.029
+  "inizio": 11.491,
+  "fine": 18.073
  },
  {
   "riga": 6,
-  "testo": "Ciàpek voleva chiamare i suoi operai artificiali làbori, dal latino. Ma gli sembrava troppo da libro.",
-  "inizio": 27.029,
-  "fine": 32.965
+  "testo": "E dentro ròbota c'è una radice slava antichissima: rab, cioè schiavo.",
+  "inizio": 18.642,
+  "fine": 24.296
  },
  {
-  "riga": 7,
-  "testo": "Fu il fratello Iòsef, pittore, a dirgli, col pennello in bocca: chiamali ròboti.",
-  "inizio": 33.291,
-  "fine": 37.894
- },
- {
-  "riga": 9,
-  "testo": "E come finisce l'opera? I robot si ribellano ai loro padroni.",
-  "inizio": 38.507,
-  "fine": 42.448
+  "riga": 8,
+  "testo": "La parola nasce a Praga nel millenovecentoventi, in un'opera teatrale di Karel Ciàpek.",
+  "inizio": 24.908,
+  "fine": 31.155
  },
  {
   "riga": 10,
+  "testo": "Ciàpek voleva chiamare i suoi operai artificiali làbori, dal latino. Ma gli sembrava troppo da libro.",
+  "inizio": 31.772,
+  "fine": 38.475
+ },
+ {
+  "riga": 12,
+  "testo": "Allora chiese al fratello Iòsef, che era pittore.",
+  "inizio": 39.085,
+  "fine": 42.504
+ },
+ {
+  "riga": 14,
+  "testo": "E Iòsef, mentre dipingeva, col pennello tra i denti, rispose: chiamali ròboti.",
+  "inizio": 43.088,
+  "fine": 48.174
+ },
+ {
+  "riga": 16,
+  "testo": "E come finisce l'opera? I robot si ribellano ai loro padroni.",
+  "inizio": 48.772,
+  "fine": 53.626
+ },
+ {
+  "riga": 18,
   "testo": "Speriamo che quelli di casa non l'abbiano letta.",
-  "inizio": 42.448,
-  "fine": 45.647
+  "inizio": 54.21,
+  "fine": 57.333
  }
 ]

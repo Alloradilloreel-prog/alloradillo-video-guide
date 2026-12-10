@@ -1,8 +1,8 @@
 {
  "secondi_caricamento": 9,
- "secondi_generazione": 1545,
- "secondi_audio": 45.6,
- "rapporto_calcolo_audio": 32.86,
+ "secondi_generazione": 2050,
+ "secondi_audio": 57.3,
+ "rapporto_calcolo_audio": 34.71,
  "riferimento": "voce/rif2_R3.wav",
  "esagerazione": 0.65,
  "cfg": 0.35,
@@ -17,40 +17,46 @@
    "blocco": 0,
    "voti": [
     {
-     "mos": 3.721,
-     "errori": 0.071,
-     "punteggio": 3.578
+     "mos": 3.631,
+     "errori": 0.158,
+     "cadenza": 0.0,
+     "punteggio": 3.316
     },
     {
-     "mos": 3.337,
+     "mos": 3.535,
      "errori": 0.0,
-     "punteggio": 3.337
+     "cadenza": -0.907,
+     "punteggio": 3.935
     },
     {
-     "mos": 3.709,
-     "errori": 0.036,
-     "punteggio": 3.638
+     "mos": 3.532,
+     "errori": 0.053,
+     "cadenza": 0.0,
+     "punteggio": 3.427
     }
    ],
-   "scelto": 2
+   "scelto": 1
   },
   {
    "blocco": 1,
    "voti": [
     {
-     "mos": 3.527,
-     "errori": 0.172,
-     "punteggio": 3.182
+     "mos": 3.788,
+     "errori": 0.0,
+     "cadenza": -0.044,
+     "punteggio": 3.788
     },
     {
-     "mos": 3.385,
-     "errori": 0.103,
-     "punteggio": 3.178
+     "mos": 3.863,
+     "errori": 0.0,
+     "cadenza": 0.151,
+     "punteggio": 3.463
     },
     {
-     "mos": 3.771,
-     "errori": 0.138,
-     "punteggio": 3.495
+     "mos": 4.069,
+     "errori": 0.0,
+     "cadenza": -0.259,
+     "punteggio": 4.469
     }
    ],
    "scelto": 2
@@ -59,40 +65,46 @@
    "blocco": 2,
    "voti": [
     {
-     "mos": 3.294,
-     "errori": 0.242,
-     "punteggio": 2.809
+     "mos": 3.556,
+     "errori": 0.118,
+     "cadenza": 0.193,
+     "punteggio": 2.921
     },
     {
-     "mos": 3.379,
-     "errori": 0.303,
-     "punteggio": 2.773
+     "mos": 3.722,
+     "errori": 0.118,
+     "cadenza": 0.0,
+     "punteggio": 3.487
     },
     {
-     "mos": 3.271,
-     "errori": 0.273,
-     "punteggio": 2.725
+     "mos": 3.915,
+     "errori": 0.176,
+     "cadenza": 0.0,
+     "punteggio": 3.562
     }
    ],
-   "scelto": 0
+   "scelto": 2
   },
   {
    "blocco": 3,
    "voti": [
     {
-     "mos": 3.791,
-     "errori": 0.154,
-     "punteggio": 3.483
+     "mos": 3.839,
+     "errori": 0.333,
+     "cadenza": 0.0,
+     "punteggio": 3.173
     },
     {
-     "mos": 3.972,
-     "errori": 0.308,
-     "punteggio": 3.357
+     "mos": 3.846,
+     "errori": 0.417,
+     "cadenza": 0.0,
+     "punteggio": 3.013
     },
     {
-     "mos": 3.953,
-     "errori": 0.308,
-     "punteggio": 3.337
+     "mos": 3.802,
+     "errori": 0.167,
+     "cadenza": 0.117,
+     "punteggio": 3.069
     }
    ],
    "scelto": 0
@@ -101,22 +113,145 @@
    "blocco": 4,
    "voti": [
     {
-     "mos": 3.821,
-     "errori": 0.048,
-     "punteggio": 3.726
+     "mos": 3.68,
+     "errori": 0.214,
+     "cadenza": -0.61,
+     "punteggio": 3.651
     },
     {
-     "mos": 3.851,
-     "errori": 0.048,
-     "punteggio": 3.756
+     "mos": 3.757,
+     "errori": 0.214,
+     "cadenza": 0.0,
+     "punteggio": 3.329
     },
     {
-     "mos": 3.798,
-     "errori": 0.048,
-     "punteggio": 3.703
+     "mos": 3.578,
+     "errori": 0.214,
+     "cadenza": 0.0,
+     "punteggio": 3.149
+    }
+   ],
+   "scelto": 0
+  },
+  {
+   "blocco": 5,
+   "voti": [
+    {
+     "mos": 3.529,
+     "errori": 0.125,
+     "cadenza": -0.863,
+     "punteggio": 3.679
+    },
+    {
+     "mos": 3.93,
+     "errori": 0.188,
+     "cadenza": 0.038,
+     "punteggio": 3.555
+    },
+    {
+     "mos": 3.657,
+     "errori": 0.188,
+     "cadenza": 0.0,
+     "punteggio": 3.282
+    }
+   ],
+   "scelto": 0
+  },
+  {
+   "blocco": 6,
+   "voti": [
+    {
+     "mos": 3.681,
+     "errori": 0.5,
+     "cadenza": 0.0,
+     "punteggio": 2.681
+    },
+    {
+     "mos": 3.982,
+     "errori": 0.25,
+     "cadenza": 0.0,
+     "punteggio": 3.482
+    },
+    {
+     "mos": 3.95,
+     "errori": 0.375,
+     "cadenza": -0.01,
+     "punteggio": 3.2
     }
    ],
    "scelto": 1
+  },
+  {
+   "blocco": 7,
+   "voti": [
+    {
+     "mos": 3.646,
+     "errori": 0.25,
+     "cadenza": -0.131,
+     "punteggio": 3.546
+    },
+    {
+     "mos": 4.082,
+     "errori": 0.333,
+     "cadenza": -0.834,
+     "punteggio": 3.815
+    },
+    {
+     "mos": 4.118,
+     "errori": 0.25,
+     "cadenza": -0.029,
+     "punteggio": 3.618
+    }
+   ],
+   "scelto": 1
+  },
+  {
+   "blocco": 8,
+   "voti": [
+    {
+     "mos": 3.728,
+     "errori": 0.0,
+     "cadenza": 0.0,
+     "punteggio": 3.728
+    },
+    {
+     "mos": 3.461,
+     "errori": 0.083,
+     "cadenza": 0.1,
+     "punteggio": 2.894
+    },
+    {
+     "mos": 3.471,
+     "errori": 0.25,
+     "cadenza": 0.0,
+     "punteggio": 2.971
+    }
+   ],
+   "scelto": 0
+  },
+  {
+   "blocco": 9,
+   "voti": [
+    {
+     "mos": 4.314,
+     "errori": 0.0,
+     "cadenza": -0.446,
+     "punteggio": 4.714
+    },
+    {
+     "mos": 3.352,
+     "errori": 0.0,
+     "cadenza": 0.0,
+     "punteggio": 3.352
+    },
+    {
+     "mos": 4.034,
+     "errori": 0.111,
+     "cadenza": -0.596,
+     "punteggio": 4.212
+    }
+   ],
+   "scelto": 0
   }
  ]
 }
