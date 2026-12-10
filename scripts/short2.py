@@ -2,7 +2,7 @@
 - Sottotitoli a 2-4 parole, grandi, bianchi con bordo scuro, parola detta in ocra, sincronizzati parola per parola
   (tempi da Whisper sull'audio finale, testo con le grafie giuste del copione).
 - Scheda in alto (icona + titolo), sottotitoli nella zona sicura centrale-bassa, linee più spesse.
-- Leggero zoom continuo su ogni scheda.
+- Schede ferme con dissolvenza breve (deciso 10/12 15:30: troppe scritte in movimento); si muovono solo i sottotitoli.
 Uso: python scripts/short2.py spec.json piano.json parole.json audio.wav out.mp4
 """
 import difflib, json, os, re, subprocess, sys, tempfile
@@ -15,7 +15,7 @@ SERIF, ITAL = FD + "CrimsonText-SemiBold.ttf", FD + "CrimsonText-Italic.ttf"
 SANS_B = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 SANS = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
 F = lambda p, s: ImageFont.truetype(p, s)
-CAP_Y, CAP_SIZE, CAP_MAXW = 1210, 78, 880
+CAP_Y, CAP_SIZE, CAP_MAXW = 1320, 66, 840
 
 
 def wrap(d, testo, f, maxw):
@@ -119,24 +119,31 @@ def blocchi(tok):
 
 
 def sottotitolo(blocco, attiva, path):
+    """Riquadro morbido scuro semitrasparente con filo ocra; testo bianco, parola detta in ocra."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = F(SANS_B, CAP_SIZE)
     parole = [t[0] for t in blocco]
-    # righe (max 2)
     righe, cur = [], []
     for i, p in enumerate(parole):
         if cur and d.textlength(" ".join(parole[j] for j in cur + [i]), font=f) > CAP_MAXW:
             righe.append(cur); cur = []
         cur.append(i)
     righe.append(cur)
-    y = CAP_Y - (len(righe) - 1) * 50
+    passo = int(CAP_SIZE * 1.25)
+    larg = max(d.textlength(" ".join(parole[i] for i in r), font=f) for r in righe)
+    alt = passo * len(righe)
+    y0 = CAP_Y - alt / 2
+    d.rounded_rectangle([W/2 - larg/2 - 34, y0 - 18, W/2 + larg/2 + 34, y0 + alt + 10], 30,
+                        fill=(20, 22, 28, 200), outline=(196, 140, 62, 150), width=3)
+    y = y0 + passo / 2 - 4
     for r in righe:
         testo = " ".join(parole[i] for i in r); x = W / 2 - d.textlength(testo, font=f) / 2
         for i in r:
-            col = HL if i == attiva else (255, 255, 255)
-            d.text((x, y), parole[i], font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=(10, 10, 14))
+            col = HL if i == attiva else (246, 242, 234)
+            d.text((x + 2, y + 3), parole[i], font=f, fill=(0, 0, 0, 120), anchor="lm")
+            d.text((x, y), parole[i], font=f, fill=col, anchor="lm")
             x += d.textlength(parole[i] + " ", font=f)
-        y += 100
+        y += passo
     im.save(path)
 
 
@@ -157,7 +164,7 @@ def main(spec_p, piano_p, parole_p, audio, out):
         d = p["fine"] - p["inizio"]; nf = max(int(round(d * 30)), 1)
         clip = os.path.join(tmp, f"c{i:02d}.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", png, "-frames:v", str(nf),
-                        "-vf", f"scale=2160:3840,zoompan=z='1+0.05*on/{nf}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p",
+                        "-vf", f"fps=30,fade=t=in:st=0:d=0.18:color=0x1C1E26,format=yuv420p",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", clip], check=True)
         clips.append(clip)
     lst = os.path.join(tmp, "clip.txt")
