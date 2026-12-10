@@ -1,0 +1,64 @@
+name: Monta Short
+# Parte quando si aggiunge/modifica monta/NOME.txt (la voce di copioni/NOME.txt deve essere già sul ramo uscite).
+# Monta: firma vera + voce clonata + «Ahoj, ciao!» vero finale + musica + schede + sottotitoli parola per parola.
+# Il video va sul ramo uscite in bozze/NOME/ (da guardare e approvare prima di pubblicarlo).
+on:
+  push:
+    branches: [main]
+    paths: ['monta/*.txt']
+  workflow_dispatch:
+    inputs:
+      nome: { description: 'nome del progetto (es. short_robot)', required: true }
+permissions:
+  contents: write
+jobs:
+  monta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Installa
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter >/dev/null
+          sudo mkdir -p /usr/share/fonts/truetype/google-fonts/ofl/crimsontext && sudo cp fonts/crimsontext/* /usr/share/fonts/truetype/google-fonts/ofl/crimsontext/
+          pip install --quiet faster-whisper pillow
+      - name: Quali
+        id: quali
+        run: |
+          if [ -n "${{ github.event.inputs.nome }}" ]; then echo "lista=${{ github.event.inputs.nome }}" >> $GITHUB_OUTPUT
+          else
+            B="${{ github.event.before }}"
+            if [ -n "$B" ] && git cat-file -e "$B" 2>/dev/null; then L=$(git diff --name-only "$B" HEAD -- 'monta/*.txt'); else L=$(ls monta/*.txt); fi
+            echo "lista=$(for f in $L; do basename $f .txt; done | tr '\n' ' ')" >> $GITHUB_OUTPUT
+          fi
+      - name: Decifra la voce vera
+        env: { VOICE_KEY: '${{ secrets.VOICE_KEY }}' }
+        run: |
+          mkdir -p /tmp/v
+          openssl enc -d -aes-256-cbc -pbkdf2 -in voce/firma_ahoj_ciao.wav.enc -out /tmp/v/firma.wav -pass env:VOICE_KEY
+          openssl enc -d -aes-256-cbc -pbkdf2 -in voce/campione3_chiusure.wav.enc -out /tmp/v/c3.wav -pass env:VOICE_KEY
+          # «Ahoj, ciao!» conclusivo scelto il 10/12 (calo di tono): 31,80-32,95 s del campione 3
+          ffmpeg -v error -y -i /tmp/v/c3.wav -af "atrim=31.80:32.95,asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st=1.05:d=0.10" /tmp/v/ahoj_fine.wav
+      - name: Monta
+        run: |
+          git fetch -q origin uscite
+          for n in ${{ steps.quali.outputs.lista }}; do
+            mkdir -p "lavoro/$n" "bozze/$n"
+            git show "origin/uscite:$n/voce.flac" > "lavoro/$n/voce.flac"
+            git show "origin/uscite:$n/tempi.json" > "lavoro/$n/tempi.json"
+            M=$(python -c "import json;print(json.load(open('progetti/$n.json')).get('musica',''))")
+            ARG=""; if [ -n "$M" ]; then git show "origin/uscite:$M" > "lavoro/$n/musica.mp3"; ARG="lavoro/$n/musica.mp3"; fi
+            python scripts/monta_short.py "progetti/$n.json" "lavoro/$n" /tmp/v/firma.wav /tmp/v/ahoj_fine.wav "lavoro/$n/x" $ARG
+            python scripts/trascrivi.py "lavoro/$n/x.audio.wav" "bozze/$n/parole.json" medium
+            python scripts/short2.py "progetti/$n.json" "lavoro/$n/x.piano.json" "bozze/$n/parole.json" "lavoro/$n/x.audio.wav" "bozze/$n/$n.mp4"
+            cp "lavoro/$n/x.piano.json" "bozze/$n/piano.json"
+          done
+      - name: Salva sul ramo uscite
+        run: |
+          git clone -q --depth 1 -b uscite "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" u
+          mkdir -p u/bozze && cp -r bozze/* u/bozze/ && cd u
+          git config user.name fabbrica-video; git config user.email actions@users.noreply.github.com
+          git add -A && git commit -q -m "bozza: ${{ steps.quali.outputs.lista }}" && git push -q

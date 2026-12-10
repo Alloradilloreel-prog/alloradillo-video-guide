@@ -48,6 +48,32 @@ def icona(d, nome, cx, cy):
             x = cx - 250 + i * 83
             d.rectangle([x, cy-132, x+40, cy-102], fill=OCHRE); d.rectangle([x, cy+102, x+40, cy+132], fill=OCHRE)
         d.text((cx, cy), "1957", font=F(SERIF, 140), fill=PAPER, anchor="mm")
+    elif nome == "robot":
+        cy += 90  # testa squadrata con antenna, occhi e bocca a griglia
+        d.line([cx, cy-250, cx, cy-170], fill=OCHRE, width=L)
+        d.ellipse([cx-26, cy-286, cx+26, cy-234], fill=OCHRE)
+        d.rounded_rectangle([cx-170, cy-170, cx+170, cy+110], 36, outline=OCHRE, width=L)
+        d.ellipse([cx-105, cy-100, cx-35, cy-30], fill=PAPER); d.ellipse([cx+35, cy-100, cx+105, cy-30], fill=PAPER)
+        d.rounded_rectangle([cx-90, cy+15, cx+90, cy+60], 10, outline=OCHRE, width=10)
+        for k in range(1, 4): d.line([cx-90+k*45, cy+15, cx-90+k*45, cy+60], fill=OCHRE, width=8)
+        d.line([cx-215, cy-60, cx-170, cy-60], fill=OCHRE, width=L); d.line([cx+170, cy-60, cx+215, cy-60], fill=OCHRE, width=L)
+    elif nome == "sipario":
+        cy += 90  # teatro: arco e due tende
+        d.arc([cx-300, cy-260, cx+300, cy+40], 180, 360, fill=OCHRE, width=L)
+        d.line([cx-300, cy-110, cx-300, cy+150], fill=OCHRE, width=L); d.line([cx+300, cy-110, cx+300, cy+150], fill=OCHRE, width=L)
+        d.polygon([(cx-280, cy-190), (cx-80, cy-190), (cx-200, cy+150), (cx-280, cy+150)], fill=(120, 40, 40))
+        d.polygon([(cx+280, cy-190), (cx+80, cy-190), (cx+200, cy+150), (cx+280, cy+150)], fill=(120, 40, 40))
+        d.line([cx-330, cy+150, cx+330, cy+150], fill=OCHRE, width=L)
+    elif nome == "pennello":
+        cy += 90
+        d.line([cx-230, cy+170, cx+90, cy-150], fill=OCHRE, width=30)
+        d.polygon([(cx+70, cy-170), (cx+110, cy-130), (cx+230, cy-250), (cx+200, cy-280)], fill=PAPER)
+        d.ellipse([cx+170, cy-300, cx+250, cy-230], fill=(160, 60, 50))
+    elif nome == "catena":
+        for k in range(4):
+            x = cx - 270 + k * 150
+            box = [x, cy-70, x+190, cy+50] if k % 2 == 0 else [x+15, cy-45, x+175, cy+25]
+            d.rounded_rectangle(box, 55, outline=OCHRE if k % 2 == 0 else PAPER, width=L)
     elif nome == "onde":
         for i in range(4):
             y = cy - 70 + i * 52
@@ -56,9 +82,12 @@ def icona(d, nome, cx, cy):
                 d.arc([x, y, x + 110, y + 56], 200, 340, fill=GREY, width=10)
 
 
+TESTATA = "ALLORADILLO · ARTE E VIAGGI"
+
+
 def scheda(sc, path):
     im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
-    d.text((W // 2, 170), "ALLORADILLO · ARTE E VIAGGI", font=F(SANS, 30), fill=GREY, anchor="mm")
+    d.text((W // 2, 170), TESTATA, font=F(SANS, 30), fill=GREY, anchor="mm")
     y = 800 if sc.get("icona") else 640
     if sc.get("icona"): icona(d, sc["icona"], W // 2, 420)
     fg = F(SERIF, sc.get("taglia", 170))
@@ -74,9 +103,9 @@ def scheda(sc, path):
 
 
 def norm(t):
-    t = t.lower().replace("ò", "o").replace("č", "c").replace("à", "a")
+    t = t.lower().replace("ò", "o").replace("č", "c").replace("à", "a").replace("è", "e").replace("ù", "u")
     t = re.sub(r"[^\w]", "", t)
-    return {"ahoi": "ahoj", "oi": "ahoj", "aoi": "ahoj", "ahoy": "ahoj", "ciau": "cau", "sciao": "sciao"}.get(t, t)
+    return {"ahoi": "ahoj", "oi": "ahoj", "aoi": "ahoj", "ahoy": "ahoj", "ciau": "cau", "sciao": "sciao", "ciapek": "capek", "iosef": "josef"}.get(t, t)
 
 
 def allinea(rif, parole):
@@ -148,7 +177,9 @@ def sottotitolo(blocco, attiva, path):
 
 
 def main(spec_p, piano_p, parole_p, audio, out):
+    global TESTATA
     spec = json.load(open(spec_p, encoding="utf-8")); piano = json.load(open(piano_p))
+    TESTATA = spec.get("testata", TESTATA)
     tmp = tempfile.mkdtemp()
     # scene espanse come in short_chiusura (la chiusura vera occupa più voci del piano)
     sch = []
