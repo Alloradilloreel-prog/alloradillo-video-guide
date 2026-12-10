@@ -4,7 +4,9 @@
   "1": "Ahoj viene dall'inglese «ahoy», il richiamo che si lanciavano le navi.",
   "6": "E con lui un'altra parola: ciao. Qui si scrive con una c col cappellino: čau.",
   "7": "E ciao viene dal veneziano «s-ciào»: schiavo vostro.",
-  "9": "Così, quando a Praga senti «ahoj» e «čau», sono un marinaio inglese e un veneziano che si salutano."
+  "9": "Così, quando a Praga senti «ahoj» e «čau», sono un marinaio inglese e un veneziano che si salutano.",
+  "22": "Qui si scrive con una c col cappellino: čau.",
+  "24": "E perché proprio «ciao»? Viene dal veneziano «s-ciào vostro»."
  },
  "scene": [
   {
@@ -46,7 +48,7 @@
   },
   {
    "righe": [
-    5
+    20
    ],
    "grande": "La grande strada azzurra",
    "piccolo": "film italiano, 1957",
@@ -55,18 +57,28 @@
   },
   {
    "righe": [
-    6
+    21,
+    22
    ],
    "grande": "ciao → čau",
+   "piccolo": "una parola italiana diventata ceca",
    "taglia": 190
   },
   {
    "righe": [
-    7
+    24
    ],
    "grande": "s-ciào",
    "piccolo": "veneziano: «schiavo vostro»",
    "taglia": 200
+  },
+  {
+   "righe": [
+    25
+   ],
+   "grande": "ai vostri ordini",
+   "piccolo": "un saluto di cortesia, poi di tutti",
+   "taglia": 150
   },
   {
    "righe": "chiusura_vera",
@@ -82,7 +94,7 @@
   }
  ],
  "chiusura": {
-  "dopo_riga": 7,
+  "dopo_riga": 25,
   "sottotitoli": [
    "Praticamente, quando in Repubblica Ceca due persone si stanno salutando e sentite «ahoj», «čau»,",
    "queste due persone sono diretti discendenti del linguaggio di un marinaio inglese e di un marinaio veneziano."
@@ -95,9 +107,11 @@
   "Ahoj viene dall'inglese «ahoy», il richiamo che si lanciavano le navi.",
   "Strano, per un paese senza mare.",
   "Negli anni Trenta lo adottarono i ragazzi che scendevano i fiumi in canoa, e da lì passò a tutti.",
-  "Poi, alla fine degli anni Cinquanta, nei cinema arrivò un film italiano, La grande strada azzurra.",
-  "E con lui un'altra parola: ciao. Qui si scrive con una c col cappellino: čau.",
-  "E ciao viene dal veneziano «s-ciào»: schiavo vostro.",
+  "Poi, alla fine degli anni Cinquanta, nei cinema cecoslovacchi arrivò un film italiano molto amato: La grande strada azzurra.",
+  "Con quel film si diffuse tra i cechi una parola nostra: ciao.",
+  "Qui si scrive con una c col cappellino: čau.",
+  "E perché proprio «ciao»? Viene dal veneziano «s-ciào vostro».",
+  "Vuol dire, letteralmente: sono vostro schiavo. Cioè, ai vostri ordini: un saluto di cortesia, che poi è diventato di tutti.",
   "Praticamente, quando in Repubblica Ceca due persone si stanno salutando e sentite «ahoj», «čau»,",
   "queste due persone sono diretti discendenti del linguaggio di un marinaio inglese e di un marinaio veneziano.",
   "Ahoj, ciao!"
