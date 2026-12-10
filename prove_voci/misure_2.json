@@ -1,0 +1,13 @@
+{
+ "secondi_caricamento": 10,
+ "secondi_generazione": 132,
+ "secondi_audio": 21.5,
+ "rapporto_calcolo_audio": 5.74,
+ "riferimento": "voce/riferimento_20s.wav",
+ "esagerazione": 0.55,
+ "cfg": 0.3,
+ "temperatura": 0.8,
+ "velocita": 1.07,
+ "blocco": 260,
+ "seme": 42
+}

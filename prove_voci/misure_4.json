@@ -1,0 +1,13 @@
+{
+ "secondi_caricamento": 8,
+ "secondi_generazione": 110,
+ "secondi_audio": 20.8,
+ "rapporto_calcolo_audio": 4.92,
+ "riferimento": "voce/rif_B.wav",
+ "esagerazione": 0.55,
+ "cfg": 0.3,
+ "temperatura": 0.8,
+ "velocita": 1.07,
+ "blocco": 260,
+ "seme": 42
+}
