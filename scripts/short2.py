@@ -17,6 +17,40 @@ SERIF, ITAL = FD + "CrimsonText-SemiBold.ttf", FD + "CrimsonText-Italic.ttf"
 SANS_B = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 SANS = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
 F = lambda p, s: ImageFont.truetype(p, s)
+# MARCHIO FISSO (deciso Andrea 11/12/2026 02:36): al posto di «ALLORADILLO» grigio, in alto al centro di
+# ogni scheda e copertina, sempre nello stesso punto: icona tonda con le labbra (= immagine profilo
+# YouTube/Facebook, dal logo del sito) + «Allora dillo» in Fraunces dentro un filo rosso, come il logo.
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ICONA = os.path.join(RADICE, "grafica", "icona_labbra.png")
+FRAUNCES = os.path.join(RADICE, "fonts", "fraunces", "Fraunces-Variable.ttf")
+ROSSO = (242, 43, 12)
+MARCHIO_Y = 96   # centro verticale del marchio (px su 1080x1920)
+
+
+def fraunces(size, peso=400):
+    f = ImageFont.truetype(FRAUNCES, size)
+    try:
+        vals = []
+        for a in f.get_variation_axes():
+            n = a["name"].decode() if isinstance(a["name"], bytes) else a["name"]
+            vals.append({"Weight": peso, "Optical size": 36}.get(n, a["default"]))
+        f.set_variation_by_axes(vals)
+    except Exception:
+        pass
+    return f
+
+
+def marchio(im, y=MARCHIO_Y):
+    d = ImageDraw.Draw(im)
+    ic = Image.open(ICONA).convert("RGBA").resize((76, 76), Image.LANCZOS)
+    f = fraunces(40); t = "Allora dillo"; tw = d.textlength(t, font=f)
+    pad, gap = 16, 18
+    larg = 76 + gap + tw + 2 * pad
+    x = int(W / 2 - larg / 2)
+    im.paste(ic, (x, y - 38), ic)
+    bx0 = x + 76 + gap; bx1 = bx0 + tw + 2 * pad
+    d.rectangle([bx0, y - 30, bx1, y + 30], outline=ROSSO, width=3)
+    d.text(((bx0 + bx1) / 2, y + 1), t, font=f, fill=PAPER, anchor="mm")
 CAP_Y, CAP_SIZE, CAP_MAXW = 1320, 66, 840
 # v5 (10/12/2026, Andrea: salti più incisivi senza cambiare grafica): a ogni cambio di scheda la scheda
 # entra con un breve zoom che si assesta (PUNCH = ingrandimento iniziale, PUNCH_F = fotogrammi).
@@ -94,12 +128,14 @@ BANDIERE = []  # es. ["cz"] o ["cz", "it"]: obbligatorie per ogni argomento ceco
 def scheda(sc, path):
     im = Image.new("RGB", (W, H), INK); d = ImageDraw.Draw(im)
     if sc.get("rubrica"):  # copertina: nome della rubrica ben visibile
-        d.text((W // 2, 105), "ALLORADILLO", font=F(SANS, 30), fill=GREY, anchor="mm")
+        marchio(im)
         fr = F(SANS_B, 46); t = sc["rubrica"].upper(); tw = d.textlength(t, font=fr)
-        d.text((W // 2, 160), t, font=fr, fill=OCHRE, anchor="mm")
-        d.rectangle([W//2 - tw/2, 193, W//2 + tw/2, 197], fill=OCHRE)
+        d.text((W // 2, 172), t, font=fr, fill=OCHRE, anchor="mm")
+        d.rectangle([W//2 - tw/2, 205, W//2 + tw/2, 209], fill=OCHRE)
     else:
-        d.text((W // 2, 170), TESTATA, font=F(SANS, 30), fill=GREY, anchor="mm")
+        marchio(im)
+        sez = re.sub(r"^\s*ALLORADILLO\s*·\s*", "", TESTATA, flags=re.I)
+        if sez: d.text((W // 2, 172), sez.upper(), font=F(SANS, 30), fill=GREY, anchor="mm")
     y = 800 if sc.get("icona") else 640
     if sc.get("icona"): icona(d, sc["icona"], W // 2, 420)
     fg = F(SERIF, sc.get("taglia", 170))
