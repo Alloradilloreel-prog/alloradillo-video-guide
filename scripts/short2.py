@@ -8,7 +8,7 @@ Uso: python scripts/short2.py spec.json piano.json parole.json audio.wav out.mp4
 import difflib, json, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import bandiere  # regola 11/12/2026: bandierine del paese nell'angolo
+import bandiere  # bandierine: per Alloradillo SOLO accanto alla parola a rischio (regola 11/12/2026 03:20)
 
 W, H = 1080, 1920
 INK = (28, 30, 38); PAPER = (240, 232, 216); OCHRE = (196, 140, 62); HL = (236, 178, 84); GREY = (150, 145, 140)
@@ -122,7 +122,27 @@ def icona(d, nome, cx, cy):
 
 
 TESTATA = "ALLORADILLO · ARTE E VIAGGI"
-BANDIERE = []  # es. ["cz"] o ["cz", "it"]: obbligatorie per ogni argomento ceco (regola 11/12/2026)
+BANDIERE = []  # bandiere fisse nell'angolo: SOLO per progetti Ciao Brno / Bella Cesta ("bandiere" nel progetto)
+# REGOLA (Andrea 11/12/2026 03:20): per Alloradillo la bandierina serve solo dove il paese straniero non si
+# capisce subito, cioè accanto alla PRIMA menzione di «cechi/ceco/ceca/ceche» (che si legge «ciechi»).
+# Nel testo delle schede si scrive {cz} (o {it}) subito dopo la parola: es. "i cechi {cz} si salutano".
+TOKEN = re.compile(r"\{(cz|it)\}")
+RISCHIO = re.compile(r"\b(ceco|ceca|cechi|ceche)\b", re.I)
+
+
+def riga(im, d, cx, y, testo, font, fill):
+    """Scrive una riga centrata; i segni {cz}/{it} diventano bandierine alte quanto le minuscole."""
+    pezzi = TOKEN.split(testo)
+    fh = int(font.size * 0.5); fw = int(fh * 1.5); sp = d.textlength(" ", font=font)
+    larg = sum(d.textlength(p, font=font) if i % 2 == 0 else fw for i, p in enumerate(pezzi))
+    x = cx - larg / 2
+    for i, p in enumerate(pezzi):
+        if i % 2 == 0:
+            d.text((x, y), p, font=font, fill=fill, anchor="lm"); x += d.textlength(p, font=font)
+        else:
+            k = fh / bandiere.FH
+            bandiere.disegna(im, [p], x0=x / k, y0=(y - fh * 0.45) / k, scala=k)
+            x += fw
 
 
 def scheda(sc, path):
@@ -141,12 +161,12 @@ def scheda(sc, path):
     fg = F(SERIF, sc.get("taglia", 170))
     righe = wrap(d, sc.get("grande", ""), fg, W - 140)
     for r in righe:
-        d.text((W // 2, y), r, font=fg, fill=PAPER, anchor="mm"); y += int(fg.size * 1.02)
+        riga(im, d, W // 2, y, r, fg, PAPER); y += int(fg.size * 1.02)
     if sc.get("piccolo"):
         y += 10; d.rectangle([W//2-50, y-30, W//2+50, y-25], fill=OCHRE)
         fp = F(ITAL, 62)
         for r in (sc["piccolo"].split("\n") if "\n" in sc["piccolo"] else wrap(d, sc["piccolo"], fp, W - 180)):
-            d.text((W // 2, y + 20), r, font=fp, fill=OCHRE, anchor="mm"); y += 72
+            riga(im, d, W // 2, y + 20, r, fp, OCHRE); y += 72
     if BANDIERE: bandiere.disegna(im, BANDIERE)
     im.save(path)
 
@@ -230,10 +250,14 @@ def main(spec_p, piano_p, parole_p, audio, out):
     spec = json.load(open(spec_p, encoding="utf-8")); piano = json.load(open(piano_p))
     TESTATA = spec.get("testata", TESTATA)
     BANDIERE = spec.get("bandiere", [])
-    tutto = " ".join([spec.get("titolo", "")] + spec.get("testo_detto", []))
-    if re.search(r"\b(cec[oaih]e?|ceche|cechia|praga|brno|moravia|boemia|čapek)\b|[čřěůš]", tutto, re.I) and not BANDIERE:
-        sys.exit("ERRORE (regola 11/12/2026): argomento ceco senza bandiere. Aggiungi nel progetto "
-                 "\"bandiere\": [\"cz\"] (solo Cechia) o [\"cz\", \"it\"] (legame Italia-Cechia).")
+    # controllo: la prima scheda che nomina «cechi/ceco/ceca» deve avere la bandierina {cz} accanto
+    for sc in spec["scene"]:
+        t = " ".join(str(sc.get(k, "")) for k in ("grande", "piccolo"))
+        if RISCHIO.search(t):
+            if not re.search(RISCHIO.pattern + r"\s*\{cz\}", t, re.I):
+                sys.exit("ERRORE (regola 11/12/2026 03:20): alla prima menzione di «cechi/ceco/ceca» "
+                         "scrivi {cz} subito dopo la parola (si legge «ciechi»): " + t)
+            break
     tmp = tempfile.mkdtemp()
     # scene espanse come in short_chiusura (la chiusura vera occupa più voci del piano)
     sch = []
