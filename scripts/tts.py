@@ -14,7 +14,7 @@ pause meccaniche):
 Uscite: voce.wav, tempi.json (inizio/fine stimati di ogni riga, per montaggio e sottotitoli),
 misure.json (tempo di calcolo e parametri usati).
 """
-import json, os, random, re, subprocess, sys, time
+import hashlib, json, os, random, re, subprocess, sys, time
 
 import numpy as np
 import torch
@@ -32,6 +32,9 @@ BLOCCO = int(os.environ.get("BLOCCO", "260"))
 SEME = int(os.environ.get("SEME", "42"))
 CANDIDATI = int(os.environ.get("CANDIDATI", "3"))   # versioni generate per ogni blocco; si tiene la migliore
 RIFINITURA = os.environ.get("RIFINITURA", "1") == "1"
+# 12/12/2026 (Andrea): ARCHIVIO DEI PEZZI DI VOCE. Ogni blocco già generato si salva in CACHE_VOCE con una chiave
+# (testo + voce + parametri): se il copione cambia, si rigenerano SOLO i blocchi cambiati. Vuoto = archivio spento.
+CACHE_VOCE = os.environ.get("CACHE_VOCE", "")
 CODA = float(os.environ.get("CODA", "0.15"))           # coda della voce tenuta dopo il taglio del silenzio
 CADENZA = float(os.environ.get("CADENZA", "0.4"))      # premio ai candidati che chiudono con tono discendente  # leggera pulizia del suono finale
 # pausa dopo la fine di un blocco, secondo l'ultimo segno
@@ -92,9 +95,10 @@ def main(copione, cartella):
     os.makedirs(cartella, exist_ok=True)
     random.seed(SEME); torch.manual_seed(SEME)
     t0 = time.time()
-    model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    t_carica = time.time() - t0
-    sr = model.sr
+    model = None
+    t_carica = 0.0
+    sr = 24000  # frequenza di Chatterbox; si riprende da model.sr se il modello viene caricato
+    riusati = 0
     righe = [r.strip() for r in open(copione, encoding="utf-8")]
     righe = [r for r in righe if r and not r.startswith("#")]
     # dizionario di pronuncia (voce/pronuncia.json): parole intere -> grafia per la voce
@@ -110,13 +114,28 @@ def main(copione, cartella):
     t1 = time.time()
     bl = blocchi(list(enumerate(righe)))
     for k, (frase, idx, extra) in enumerate(bl):
-        cand = []
-        for c in range(CANDIDATI):
+        chiave = hashlib.sha1("|".join(map(str, [frase, RIF, ESAGERAZIONE, CFG, TEMPERATURA, SEME,
+                                                 CANDIDATI, CADENZA])).encode("utf-8")).hexdigest()[:20]
+        archivio = os.path.join(CACHE_VOCE, chiave + ".npz") if CACHE_VOCE else ""
+        if archivio and os.path.exists(archivio):
+            dati = np.load(archivio)
+            y = dati["y"].astype(np.float32); sr = int(dati["sr"]); riusati += 1
+            print(f"  blocco {k+1}: riusato dall'archivio", flush=True)
+            cand = None
+        else:
+            cand = []
+            if model is None:
+                tc = time.time()
+                model = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+                t_carica = time.time() - tc; sr = model.sr
+        for c in range(CANDIDATI if cand is not None else 0):
             torch.manual_seed(SEME + 1000 * k + c)
             wav = model.generate(frase, language_id="it", audio_prompt_path=RIF,
                                  exaggeration=ESAGERAZIONE, cfg_weight=CFG, temperature=TEMPERATURA)
             cand.append(wav.squeeze(0).numpy())
-        if CANDIDATI > 1:
+        if cand is None:
+            pass
+        elif CANDIDATI > 1:
             voti = [valuta(y, sr, frase) for y in cand]
             scelta = max(range(len(cand)), key=lambda c: voti[c]["punteggio"])
             punteggi.append({"blocco": k, "voti": voti, "scelto": scelta})
@@ -124,6 +143,9 @@ def main(copione, cartella):
             y = cand[scelta]
         else:
             y = cand[0]
+        if cand is not None and archivio:
+            os.makedirs(CACHE_VOCE, exist_ok=True)
+            np.savez_compressed(archivio, y=y.astype(np.float16), sr=sr)
         # v4 (10/12/2026, Andrea: fine frase poco conclusiva prima dei salti): si taglia il silenzio
         # ma si tiene la coda naturale della voce (CODA s) con una dissolvenza più lunga.
         _, (a_i, b_i) = librosa.effects.trim(y, top_db=40, frame_length=1024, hop_length=128)
@@ -163,7 +185,7 @@ def main(copione, cartella):
               "rapporto_calcolo_audio": round(t_gen / max(pos, 1), 2), "riferimento": RIF,
               "esagerazione": ESAGERAZIONE, "cfg": CFG, "temperatura": TEMPERATURA,
               "velocita": VELOCITA, "blocco": BLOCCO, "seme": SEME,
-              "candidati": CANDIDATI, "rifinitura": RIFINITURA, "voti": punteggi}
+              "candidati": CANDIDATI, "blocchi_riusati": riusati, "blocchi_totali": len(bl), "rifinitura": RIFINITURA, "voti": punteggi}
     json.dump(misure, open(os.path.join(cartella, "misure.json"), "w"), indent=1)
     print(misure)
 

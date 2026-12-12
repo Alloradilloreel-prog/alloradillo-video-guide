@@ -45,11 +45,15 @@ jobs:
             if [ -z "$B" ] || ! git cat-file -e "$B" 2>/dev/null; then L=$(ls copioni/*.txt); else L=$(git diff --name-only "$B" HEAD -- 'copioni/*.txt'); fi
             echo "lista=$(echo $L | tr '\n' ' ')" >> $GITHUB_OUTPUT
           fi
+      - name: Recupera l'archivio dei pezzi di voce
+        run: |
+          git fetch -q origin uscite --depth 1 && git checkout origin/uscite -- cache_voce 2>/dev/null || echo "archivio vuoto"
       - name: Genera
         # 12/12/2026 emergenza minuti GitHub (Andrea): le PROVE usano 1 sola versione per blocco e niente giudici
         # (circa 3 volte meno minuti); 3 versioni solo per la voce FINALE (Run workflow con «finale» acceso).
         env:
           CANDIDATI: ${{ github.event.inputs.finale == 'true' && '3' || '1' }}
+          CACHE_VOCE: cache_voce
         run: |
           for c in ${{ steps.quali.outputs.lista }}; do
             n=$(basename "$c" .txt)
@@ -60,6 +64,7 @@ jobs:
         if: steps.quali.outputs.lista != ''
         run: |
           mkdir -p /tmp/out && cp -r uscite/* /tmp/out/
+          if [ -d cache_voce ]; then cp -r cache_voce /tmp/out/; fi
           find /tmp/out -name '*.wav' -delete
           git config user.name "fabbrica-video"; git config user.email "actions@users.noreply.github.com"
           git fetch origin uscite || true
