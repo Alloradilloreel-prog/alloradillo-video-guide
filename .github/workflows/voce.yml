@@ -8,6 +8,10 @@ on:
       copione:
         description: 'percorso del copione (es. copioni/short_ahoj.txt)'
         required: true
+      finale:
+        description: 'Voce FINALE (3 versioni per blocco + giudici, ~3 volte i minuti). Lasciare spento per le prove'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: { group: "voce-${{ github.sha }}", cancel-in-progress: false }
@@ -42,6 +46,10 @@ jobs:
             echo "lista=$(echo $L | tr '\n' ' ')" >> $GITHUB_OUTPUT
           fi
       - name: Genera
+        # 12/12/2026 emergenza minuti GitHub (Andrea): le PROVE usano 1 sola versione per blocco e niente giudici
+        # (circa 3 volte meno minuti); 3 versioni solo per la voce FINALE (Run workflow con «finale» acceso).
+        env:
+          CANDIDATI: ${{ github.event.inputs.finale == 'true' && '3' || '1' }}
         run: |
           for c in ${{ steps.quali.outputs.lista }}; do
             n=$(basename "$c" .txt)
