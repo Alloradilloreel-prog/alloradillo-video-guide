@@ -1,5 +1,5 @@
 {
- "creato": "2026-12-12T14:49+00:00",
+ "creato": "2026-12-19T14:08+00:00",
  "errori": [],
  "categorie": {
   "26": "'Les Fleurs du Mal'",
@@ -25,13 +25,16 @@
   "3124": "CON LE PAROLE DI",
   "18": "COOList",
   "35913": "Da dove viene la parola",
+  "36135": "Da non crederci",
   "2390": "DORMIR EN TULUM",
   "35844": "Ecco perché",
+  "36201": "Festival, eventi e biglietti",
   "3174": "FIABE FAVOLE TRADIZIONI POPOLARI",
   "34766": "FIST",
   "12": "FOTO DEL GIORNO",
   "2683": "GUATEMALA",
   "35905": "Guide",
+  "36200": "In strada e in piazza",
   "9": "ITINERARI D’ARTE",
   "35687": "La parola del giorno",
   "14": "Leggi un pensiero",
@@ -40,6 +43,7 @@
   "35630": "Lo sapevi?",
   "23029": "Lyon - Lione",
   "16": "MESSICO",
+  "36228": "Mostre concluse",
   "29582": "MOVIMENTI",
   "2391": "NOCHE EN TULUM",
   "2680": "OCCIDENTE",
@@ -54,352 +58,399 @@
   "33760": "RACCONTI",
   "20": "SCRIVERE",
   "29583": "Senza categoria",
+  "36198": "Storie di scena",
   "21": "STREET - ART",
   "2852": "SULLA SOCIETA'",
   "2392": "TATTOO EN TULUM",
+  "36197": "Teatri",
+  "36196": "Teatro",
+  "36199": "Teatro e potere",
+  "36202": "Testi e parole di scena",
   "2388": "TULUM",
-  "1": "Uncategorized"
+  "1": "Uncategorized",
+  "36100": "Vite parallele"
  },
  "nuovi": [
   {
-   "id": 26589,
-   "titolo": "Gustave Flaubert, «Madame Bovary»",
-   "link": "https://www.alloradillo.com/gustave-flaubert-madame-bovary/",
-   "data": "2026-12-12",
+   "id": 30207,
+   "titolo": "La carne che resta: la poesia degli organi secondo Annachiara Atzei",
+   "link": "https://www.alloradillo.com/annachiara-atzei-organi-poesia/",
+   "data": "2026-12-19",
    "categorie": [
-    15
+    27
    ],
-   "estratto": "«Madame Bovary» di Gustave Flaubert: Emma, i sogni presi dai romanzi, il processo del 1857 per oltraggio alla morale e lo stile che inventò il romanzo moderno.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/gustave-flaubert-ritratto-scaled.jpg"
+   "estratto": "In Organi Annachiara Atzei affronta la donazione biologica e il lutto: la poesia scava nel confine medico ed etico dove la carne di chi muore fa vivere un altro.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/la-carne-che-resta-la-poesia-degli-organi-secondo-testata-2.jpg"
   },
   {
-   "id": 30230,
-   "titolo": "Jane Birkin: la carriera tra cinema, musica e il sodalizio con Serge Gainsbourg",
-   "link": "https://www.alloradillo.com/jane-birkin-ottant-anni-nascita-cinema-canzoni/",
-   "data": "2026-12-12",
+   "id": 30858,
+   "titolo": "Restaurare un capolavoro: riportare i colori o rispettare il tempo? Allora, di’ la tua!",
+   "link": "https://www.alloradillo.com/restauro-patina-colori-pro-contro/",
+   "data": "2026-12-18",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Il restauro della Cappella Sistina restituì colori che nessuno ricordava, e fece discutere il mondo. Fino a dove deve spingersi chi restaura?",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/restauro-patina-colori-pro-contro.jpg"
+  },
+  {
+   "id": 30349,
+   "titolo": "Babbo Natale è vestito di rosso per colpa della Coca-Cola?",
+   "link": "https://www.alloradillo.com/babbo-natale-rosso-coca-cola/",
+   "data": "2026-12-18",
+   "categorie": [
+    35630
+   ],
+   "estratto": "Si ripete che il costume rosso di Babbo Natale sia un’invenzione della Coca-Cola. Riviste, cartoline e pubblicità di molto prima raccontano un’altra storia.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/babbo-natale-vestito-di-rosso-per-colpa-della-coca-testata-2.jpg"
+  },
+  {
+   "id": 30852,
+   "titolo": "Meta: perché il Project Vellum digitalizza e distrugge libri per l’AI",
+   "link": "https://www.alloradillo.com/meta-libri-scansione-project-vellum-ia/",
+   "data": "2026-12-18",
    "categorie": [
     35844
    ],
-   "estratto": "Ottant’anni dalla nascita di Jane Birkin: dall’esordio nella swinging London allo scandalo di Je t’aime… moi non plus, fino al cinema d’autore francese.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/jane-birkin-ottant-anni-nascita-cinema-canzoni.jpg"
+   "estratto": "Meta ha pianificato di acquistare e tagliare i dorsi a 20 milioni di libri per addestrare la sua IA: le origini del Project Vellum e la disputa sul fair use.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/meta-libri-scansione-project-vellum-ia-2.jpg"
   },
   {
-   "id": 29785,
-   "titolo": "Cappuccino: significato e origine di una bevanda che si chiama come un frate",
-   "link": "https://www.alloradillo.com/cappuccino-significato-e-origine/",
-   "data": "2026-12-12",
+   "id": 30425,
+   "titolo": "Václav Havel: il drammaturgo diventato presidente che smontò la lingua del regime",
+   "link": "https://www.alloradillo.com/vaclav-havel-15-anni-dopo-drammaturgo-presidente/",
+   "data": "2026-12-18",
+   "categorie": [
+    13,
+    25,
+    33556,
+    36199
+   ],
+   "estratto": "Václav Havel, morto il 18 dicembre 2011, scrisse commedie sulle frasi fatte. Da presidente, il primo gennaio 1990, smentì quella di regime.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/v-clav-havel-il-drammaturgo-diventato-presidente-c-testata-1.jpg"
+  },
+  {
+   "id": 29703,
+   "titolo": "Soprano: significato e origine della voce che sta più in alto",
+   "link": "https://www.alloradillo.com/soprano-significato-e-origine/",
+   "data": "2026-12-18",
    "categorie": [
     35913
    ],
-   "estratto": "Cappuccino viene da cappuccio: prima il frate, poi il colore del saio, infine la bevanda «così detta per il suo colore». In inglese dal 1948. Ecco la storia.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/cappuccino-significato-e-origine.jpg"
+   "estratto": "Soprano viene da un aggettivo che vuol dire «che sta sopra»: è la voce più alta. In italiano dal 1477, in inglese dal 1730. Il soprano o la soprano?",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/soprano-significato-e-origine-della-voce-che-sta-p-testata-2.jpg"
   },
   {
-   "id": 30149,
-   "titolo": "Perché sulla tomba di Yasujirō Ozu c’è scritto solo «nulla»?",
-   "link": "https://www.alloradillo.com/tomba-ozu-mu-nulla-kamakura/",
-   "data": "2026-12-12",
-   "categorie": [
-    8,
-    35630
-   ],
-   "estratto": "Sulla lapide del grande regista giapponese, a Kamakura, non c’è il nome: c’è solo l’ideogramma 無, mu, il nulla. Ecco che cosa significa e perché.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/tomba-yasujiro-ozu-engaku-ji-kamakura-mu.jpg"
-  },
-  {
-   "id": 26584,
-   "titolo": "FILM ROSSO – Krzysztof Kieślowski: la fraternità, il caso e l’ultimo film del regista",
-   "link": "https://www.alloradillo.com/film-rosso-kieslowski-tre-colori/",
-   "data": "2026-12-11",
-   "categorie": [
-    8
-   ],
-   "estratto": "«Film rosso» di Krzysztof Kieślowski, ultimo capitolo di «Tre colori»: Valentine, il vecchio giudice, Ginevra e la fraternità tra sconosciuti.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/film-rosso-locandina.jpg"
-  },
-  {
-   "id": 29365,
-   "titolo": "Foto nei musei: una libertà da difendere o una distrazione? Allora, di’ la tua!",
-   "link": "https://www.alloradillo.com/foto-nei-musei-pro-contro/",
-   "data": "2026-12-11",
-   "categorie": [
-    35689
-   ],
-   "estratto": "Dal 2014 nei musei statali si può fotografare liberamente. Una conquista per tutti o un modo di guardare le opere senza vederle davvero?",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/foto-nei-musei-pro-contro.jpg"
-  },
-  {
-   "id": 26585,
-   "titolo": "5 poesie di SERGIO CORAZZINI: Desolazione del povero poeta sentimentale e altre dal «Piccolo libro inutile»",
-   "link": "https://www.alloradillo.com/sergio-corazzini-poesie/",
-   "data": "2026-12-11",
+   "id": 30428,
+   "titolo": "La furia e lo specchio nelle Rime di Vittorio Alfieri",
+   "link": "https://www.alloradillo.com/vittorio-alfieri-rime-analisi/",
+   "data": "2026-12-17",
    "categorie": [
     27
    ],
-   "estratto": "Cinque poesie di Sergio Corazzini da «Piccolo libro inutile» (1906), tra cui «Desolazione del povero poeta sentimentale», con la vita del poeta crepuscolare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/sergio-corazzini-ritratto.jpg"
+   "estratto": "Nelle Rime di Vittorio Alfieri la furia tragica cede il passo a una confessione scarna: l’isolamento tra i boschi e lo specchio impietoso dell’autoritratto.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/la-furia-e-lo-specchio-nelle-rime-di-vittorio-alfi-testata-2.jpg"
   },
   {
-   "id": 30100,
-   "titolo": "Intelligenza artificiale generativa: funzionamento e applicazioni",
-   "link": "https://www.alloradillo.com/intelligenza-artificiale-diritto-autore-proprieta-opere/",
-   "data": "2026-12-11",
+   "id": 30926,
+   "titolo": "Caspar David Friedrich: perché il Viandante sul mare di nebbia è in dubbio",
+   "link": "https://www.alloradillo.com/viandante-sul-mare-di-nebbia-friedrich-attribuzione/",
+   "data": "2026-12-17",
    "categorie": [
     35844
    ],
-   "estratto": "Chi possiede un’immagine o un testo creato dall’IA? Tra vuoti normativi e diritti morali, ecco come la legge tutela l’ingegno umano contro gli algoritmi.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/intelligenza-artificiale-diritto-autore-proprieta-opere.jpg"
+   "estratto": "I dubbi sull’attribuzione e la provenienza del «Viandante sul mare di nebbia»: cosa dicono le nuove indagini storiche sul capolavoro di Caspar David Friedrich.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/viandante-sul-mare-di-nebbia-friedrich-attribuzione.jpg"
   },
   {
-   "id": 29783,
-   "titolo": "Canoa: significato e origine di una parola scritta da Colombo nel 1492",
-   "link": "https://www.alloradillo.com/canoa-significato-e-origine/",
-   "data": "2026-12-11",
+   "id": 29667,
+   "titolo": "Ne me quitte pas di Jacques Brel: significato, storia e traduzione del titolo",
+   "link": "https://www.alloradillo.com/ne-me-quitte-pas-jacques-brel-significato-storia/",
+   "data": "2026-12-17",
+   "categorie": [
+    7
+   ],
+   "estratto": "La canzone d’amore più famosa in francese, che Brel definiva «un inno alla viltà degli uomini»: la storia, Zizou, le versioni (anche quella italiana) e 5 espressioni da capire.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/ne-me-quitte-pas-di-jacques-brel-significato-stori-testata.jpg"
+  },
+  {
+   "id": 30347,
+   "titolo": "Quanto durò il primo volo dei fratelli Wright?",
+   "link": "https://www.alloradillo.com/primo-volo-fratelli-wright-kitty-hawk/",
+   "data": "2026-12-17",
+   "categorie": [
+    35630
+   ],
+   "estratto": "Il 17 dicembre 1903 a Kitty Hawk i fratelli Wright volarono quattro volte: il primo volo durò 12 secondi, ma per anni quasi nessuno ci credette.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/quanto-dur-il-primo-volo-dei-fratelli-wright-testata-2.jpg"
+  },
+  {
+   "id": 29529,
+   "titolo": "Scrittrici con nome maschile: le storie dietro gli pseudonimi più famosi",
+   "link": "https://www.alloradillo.com/scrittrici-con-nome-maschile-le-storie-dietro-gli-pseudonimi-piu/",
+   "data": "2026-12-17",
+   "categorie": [
+    35819
+   ],
+   "estratto": "Dalle sorelle Brontë ad Alice Sheldon: storie e dibattiti sulle scrittrici che scelsero pseudonimi maschili per affermare la propria libertà letteraria.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/scrittrici-con-nome-maschile-le-storie-dietro-gli-testata-2.jpg"
+  },
+  {
+   "id": 30330,
+   "titolo": "Mais: significato e origine di una parola venuta dai Caraibi",
+   "link": "https://www.alloradillo.com/mais-significato-e-origine/",
+   "data": "2026-12-17",
    "categorie": [
     35913
    ],
-   "estratto": "Canoa è in italiano dal 1504: arriva dallo spagnolo, che l’aveva presa da una voce dei Caraibi, canaua. Significato, origine e differenza con il kayak.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/canoa-significato-e-origine.jpg"
+   "estratto": "Mais viene dallo spagnolo maiz e da una voce dei popoli dei Caraibi. In italiano dal 1519. Perché si dice anche granoturco, e che cos’è il tutolo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/mais-significato-e-origine-di-una-parola-venuta-da-testata.jpg"
   },
   {
-   "id": 26587,
-   "titolo": "Perché esistono più versioni dell’Urlo di Munch?",
-   "link": "https://www.alloradillo.com/urlo-munch-quante-versioni/",
-   "data": "2026-12-11",
+   "id": 29492,
+   "titolo": "BERNINI PITTORE: il ritratto nascosto nei depositi di Vienna ora in mostra",
+   "link": "https://www.alloradillo.com/bernini-pittore-vienna-palais-lobkowitz-itinerario/",
+   "data": "2026-12-16",
    "categorie": [
-    13,
+    9
+   ],
+   "estratto": "A Vienna riapre Palais Lobkowitz con la mostra «Bernini pittore»: un ritratto ritrovato nei depositi del Kunsthistorisches Museum svela il lato meno noto del maestro.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/bernini-pittore-il-ritratto-nascosto-nei-depositi-testata.jpg"
+  },
+  {
+   "id": 30509,
+   "titolo": "Tiffany Falcinelli: le ferie in sala operatoria, in Uganda",
+   "link": "https://www.alloradillo.com/tiffany-falcinelli-ferie-sala-operatoria-uganda/",
+   "data": "2026-12-16",
+   "categorie": [
+    35963
+   ],
+   "estratto": "Infermiera strumentista a Perugia, dal 2016 Tiffany Falcinelli usa le ferie per operare con Emergenza Sorrisi: a dicembre in Uganda. La sua storia e come aiutare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/tiffany-falcinelli-allora-si-puo-testata.jpg"
+  },
+  {
+   "id": 30353,
+   "titolo": "Perché il Natale si festeggia il 25 dicembre?",
+   "link": "https://www.alloradillo.com/perche-natale-25-dicembre/",
+   "data": "2026-12-16",
+   "categorie": [
     35630
    ],
-   "estratto": "L’urlo di Munch esiste in quattro versioni principali, tra dipinti e pastelli, più le litografie: perché l’artista tornò sullo stesso soggetto e che storia hanno.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/edvard-munch-urlo-1893.jpg"
+   "estratto": "I Vangeli non dicono quando nacque Gesù. La data del 25 dicembre compare a Roma nel IV secolo, e sul perché gli storici discutono ancora.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/perch-il-natale-si-festeggia-il-25-dicembre-testata.jpg"
   },
   {
-   "id": 29665,
-   "titolo": "Le Temps des cerises: testo, traduzione e storia della canzone della Comune",
-   "link": "https://www.alloradillo.com/le-temps-des-cerises-testo-traduzione-storia/",
-   "data": "2026-12-10",
+   "id": 29686,
+   "titolo": "Vulcano: significato e origine di una parola che porta il nome di un dio",
+   "link": "https://www.alloradillo.com/vulcano-significato-e-origine/",
+   "data": "2026-12-16",
    "categorie": [
-    7,
-    29582
+    35913
    ],
-   "estratto": "Una romanza d’amore del 1866 diventata la canzone della Comune di Parigi: la dedica a Louise, il testo francese con traduzione e 5 espressioni da capire.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/le-temps-des-cerises-barricata-comune-1871.jpg"
+   "estratto": "Vulcano viene dal latino Vulcanus, il dio romano del fuoco: in italiano dal 1555, è passato all’inglese volcano. Significato, origine e modi di dire.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/vulcano-significato-e-origine-di-una-parola-che-po-testata.jpg"
   },
   {
-   "id": 26580,
-   "titolo": "Stefano Bottero e Giorgiomaria Cornelio | Deviandone la destinazione",
-   "link": "https://www.alloradillo.com/bottero-cornelio-deviandone-la-destinazione/",
-   "data": "2026-12-10",
+   "id": 30370,
+   "titolo": "La guerra del maiale: due eserciti, 12 anni, una sola vittima",
+   "link": "https://www.alloradillo.com/guerra-del-maiale-1859/",
+   "data": "2026-12-16",
    "categorie": [
-    27
+    36135
    ],
-   "estratto": "Stefano Bottero dialoga con Giorgiomaria Cornelio sulla stortura, il corpo e la ferita: un dialogo da Inverso – Giornale di poesia.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/bottero-cornelio-deviandone-la-destinazione-inverso-logo-1.jpg"
+   "estratto": "Un contadino americano, un maiale britannico, un orto di patate: così due grandi potenze arrivarono a puntarsi i cannoni addosso per un’isola del Pacifico.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/guerra-del-maiale-1859-r006a1-copertina-sito.jpg"
   },
   {
-   "id": 29536,
-   "titolo": "Addio a Frank Miller, il fumettista che ha reinventato Daredevil e Batman",
-   "link": "https://www.alloradillo.com/frank-miller-opere-fondamentali-da-dove-iniziare/",
-   "data": "2026-12-10",
+   "id": 30374,
+   "titolo": "Frascati, sfratto per la libreria Grand Tour BookWineBar: la raccolta fondi",
+   "link": "https://www.alloradillo.com/grand-tour-bookwinebar-frascati-raccolta-fondi/",
+   "data": "2026-12-15",
    "categorie": [
-    13,
+    35963
+   ],
+   "estratto": "A Frascati il Grand Tour BookWineBar, libreria indipendente aperta da quasi cinque anni, deve lasciare la sede per uno sfratto: com’è nata la raccolta e come sostenerla.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frascati-sfratto-per-la-libreria-grand-tour-bookwi-testata.jpg"
+  },
+  {
+   "id": 29494,
+   "titolo": "Restare lontani dalla terra per capire il mondo nel capolavoro di Italo Calvino",
+   "link": "https://www.alloradillo.com/il-barone-rampante-italo-calvino-recensione/",
+   "data": "2026-12-15",
+   "categorie": [
+    15
+   ],
+   "estratto": "Analisi letteraria del romanzo Il barone rampante di Italo Calvino, pubblicato nel 1957. Un viaggio nella geometria dei rami e della libertà.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/restare-lontani-dalla-terra-per-capire-il-mondo-ne-testata-1.jpg"
+  },
+  {
+   "id": 30345,
+   "titolo": "La stella di Natale è velenosa? E perché il suo rosso non sono fiori ma foglie",
+   "link": "https://www.alloradillo.com/stella-di-natale-velenosa-perche-rossa/",
+   "data": "2026-12-15",
+   "categorie": [
+    35630
+   ],
+   "estratto": "Le parti rosse che compriamo a dicembre non sono petali ma foglie, la pianta conta le ore di buio e la fama di velenosa regge poco: cosa sapere sulla stella di Natale.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/la-stella-di-natale-velenosa-e-perch-il-suo-rosso-testata.jpg"
+  },
+  {
+   "id": 29481,
+   "titolo": "Linguaggio inclusivo in Italia: conquista o forzatura? La storia di un dibattito",
+   "link": "https://www.alloradillo.com/storia-linguaggio-inclusivo-italia/",
+   "data": "2026-12-15",
+   "categorie": [
+    35819
+   ],
+   "estratto": "Dalle Raccomandazioni di Alma Sabatini (1987) allo schwa: storia del linguaggio inclusivo in Italia, tra femminili delle professioni e ragioni opposte.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/linguaggio-inclusivo-in-italia-conquista-o-forzatu-testata.jpg"
+  },
+  {
+   "id": 29791,
+   "titolo": "Avocado: significato e origine di una parola che somiglia ad «avvocato»",
+   "link": "https://www.alloradillo.com/avocado-significato-e-origine/",
+   "data": "2026-12-15",
+   "categorie": [
+    35913
+   ],
+   "estratto": "Avocado viene dal nahuatl, la lingua degli Aztechi; in spagnolo fu piegato verso la parola per «avvocato». In italiano dal 1955. La storia del nome.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/avocado-significato-e-origine-di-una-parola-che-so-testata.jpg"
+  },
+  {
+   "id": 29616,
+   "titolo": "Chi ha inventato la parola robot? Non Karel Čapek, ma il fratello Josef",
+   "link": "https://www.alloradillo.com/chi-ha-inventato-parola-robot-capek/",
+   "data": "2026-12-15",
+   "categorie": [
+    33556,
+    35630
+   ],
+   "estratto": "La parola robot non l’ha inventata Karel Čapek: l’ha detta il fratello Josef, pittore, con il pennello in bocca. Storia vera di una parola nata in ceco.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/chi-ha-inventato-la-parola-robot-non-karel-apek-ma-testata-3.jpg"
+  },
+  {
+   "id": 23896,
+   "titolo": "LA PRAGA DI RILKE: i luoghi del poeta nato nella città di Kafka",
+   "link": "https://www.alloradillo.com/praga-di-rilke-luoghi-itinerario/",
+   "data": "2026-12-14",
+   "categorie": [
+    33556,
+    9,
+    35630
+   ],
+   "estratto": "Un itinerario nella Praga di Rainer Maria Rilke: la casa natale, il busto di Na Příkopě, Larenopfer e il castello di Sidonie Nádherná.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/praga-di-rilke-ponte-carlo.jpg"
+  },
+  {
+   "id": 30438,
+   "titolo": "W. G. Sebald, venticinque anni dopo: lo scrittore che camminava nella memoria",
+   "link": "https://www.alloradillo.com/winfried-sebald-venticinque-anni-morte-memoria/",
+   "data": "2026-12-14",
+   "categorie": [
     35844
    ],
-   "estratto": "Frank Miller è morto il 6 dicembre a New York, a 69 anni: ha reinventato Daredevil e Batman, creato Sin City e 300. Da dove cominciare a leggerlo.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frank-miller-addio-card.jpg"
+   "estratto": "Il 14 dicembre 2001 moriva W. G. Sebald. Le foto senza didascalia, le lunghe camminate, le vite degli altri: perché i suoi libri parlano ancora.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/winfried-sebald-venticinque-anni-morte-memoria-2.jpg"
   },
   {
-   "id": 26577,
-   "titolo": "Grazia Deledda, «Canne al vento»",
-   "link": "https://www.alloradillo.com/grazia-deledda-canne-al-vento/",
-   "data": "2026-12-10",
-   "categorie": [
-    15
-   ],
-   "estratto": "«Canne al vento» di Grazia Deledda, unica italiana premio Nobel per la letteratura: Efix, le dame Pintor, Galte e la colpa che piega gli uomini come canne.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/grazia-deledda-nomellini.jpg"
-  },
-  {
-   "id": 29349,
-   "titolo": "La tua collezione merita una casa: come creare il sito della tua collezione d’arte",
-   "link": "https://www.alloradillo.com/sito-collezione-arte/",
-   "data": "2026-12-10",
-   "categorie": [
-    35905
-   ],
-   "estratto": "Una collezione d’arte privata può avere il suo sito: come catalogare le opere, che cosa pubblicare e che cosa no, e come farsi conoscere da artisti e archivi.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/sito-collezione-arte.jpg"
-  },
-  {
-   "id": 23757,
-   "titolo": "Gugging: vent’anni di Art brut alle porte di Vienna",
-   "link": "https://www.alloradillo.com/museum-gugging-20-anni-art-brut-vienna/",
-   "data": "2026-12-09",
-   "categorie": [
-    9
-   ],
-   "estratto": "Dall’ospedale psichiatrico alla casa degli artisti: il Museum Gugging festeggia vent’anni di Art brut con Walla e Hauser, a mezz’ora da Vienna, fino al 17/1.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/haus-der-kuenstler-gugging.jpg"
-  },
-  {
-   "id": 26575,
-   "titolo": "Perché Emily Dickinson pubblicò in vita solo una decina di poesie?",
-   "link": "https://www.alloradillo.com/emily-dickinson-perche-non-pubblico-poesie/",
-   "data": "2026-12-09",
-   "categorie": [
-    35630,
-    27
-   ],
-   "estratto": "Emily Dickinson scrisse quasi 1.800 poesie ma ne pubblicò in vita solo una decina: la scelta di non pubblicare, Higginson e la scoperta dei fascicoli.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/emily-dickinson-homestead-amherst.jpg"
-  },
-  {
-   "id": 26573,
-   "titolo": "«Film bianco» – Krzysztof Kieślowski: l’uguaglianza, l’amore e la Polonia che cambia",
-   "link": "https://www.alloradillo.com/film-bianco-kieslowski-tre-colori/",
-   "data": "2026-12-08",
-   "categorie": [
-    8
-   ],
-   "estratto": "«Film bianco» di Krzysztof Kieślowski, secondo capitolo di «Tre colori»: Karol, Dominique, la Polonia dopo il 1989 e l’uguaglianza come vendetta d’amore.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/film-bianco-locandina.jpg"
-  },
-  {
-   "id": 29344,
-   "titolo": "Scrivi? Fatti leggere: come aprire il tuo blog letterario in un pomeriggio",
-   "link": "https://www.alloradillo.com/come-aprire-blog-letterario/",
-   "data": "2026-12-08",
-   "categorie": [
-    35905,
-    20
-   ],
-   "estratto": "Poesie e racconti chiusi nel cassetto? Come aprire un blog letterario tutto tuo in un pomeriggio, senza saper programmare, e trovare i primi lettori.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/blog-letterario-fatti-leggere.jpg"
-  },
-  {
-   "id": 29334,
-   "titolo": "Un museo per Mario Sironi: riscoperta o celebrazione?",
-   "link": "https://www.alloradillo.com/museo-sironi-roma-pro-contro/",
-   "data": "2026-12-08",
-   "categorie": [
-    35689
-   ],
-   "estratto": "Roma avrà nel 2027 un museo dedicato a Mario Sironi, grande pittore e fascista convinto. Riscoperta doverosa o rischio di celebrazione? Le ragioni dei due lati.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/museo-sironi-di-la-tua-social.jpg"
-  },
-  {
-   "id": 29337,
-   "titolo": "Allora, di’ la tua! Qui non si tifa: si ragiona",
-   "link": "https://www.alloradillo.com/allora-di-la-tua-qui-non-si-tifa/",
-   "data": "2026-12-08",
-   "categorie": [
-    35689
-   ],
-   "estratto": "Oggi ogni notizia diventa una partita da stadio. La nuova rubrica di Alloradillo fa il contrario: i due lati di un fatto, il terreno comune, poi la tua idea.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/allora-di-la-tua-qui-non-si-tifa.jpg"
-  },
-  {
-   "id": 26686,
-   "titolo": "5 poesie di Dino Campana: La Chimera, L’invetriata, Giardino autunnale, La sera di fiera, Viaggio a Montevideo",
-   "link": "https://www.alloradillo.com/5-poesie-dino-campana-canti-orfici/",
-   "data": "2026-12-08",
+   "id": 29531,
+   "titolo": "I versi di protesta di Compiuta Donzella, prima poetessa d’Italia",
+   "link": "https://www.alloradillo.com/compiuta-donzella-poesie-prima-poetessa-italiana/",
+   "data": "2026-12-14",
    "categorie": [
     27
    ],
-   "estratto": "Cinque poesie di Dino Campana dai Canti orfici, con la storia del poeta di Marradi e del manoscritto perduto e riscritto a memoria.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/dino-campana-poeta.jpg"
+   "estratto": "Compiuta Donzella, prima poetessa in volgare toscano del Duecento, usa la lirica cortese per rifiutare il matrimonio imposto dal padre e la società.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/i-versi-di-protesta-di-compiuta-donzella-prima-poe-testata.jpg"
   },
   {
-   "id": 22616,
-   "titolo": "5 poesie di Guido Gozzano: La differenza, Il filo, Speranza",
-   "link": "https://www.alloradillo.com/poesie-guido-gozzano-la-differenza-il-filo-speranza/",
-   "data": "2026-12-07",
-   "categorie": [
-    27
-   ],
-   "estratto": "Cinque sonetti di Guido Gozzano da «La via del rifugio»: La differenza, Il filo, Ora di grazia, Speranza, L’inganno.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/villa-il-meleto-aglie-gozzano.jpg"
-  },
-  {
-   "id": 26569,
-   "titolo": "Santa Lucia è davvero il giorno più corto dell’anno? Il proverbio spiegato",
-   "link": "https://www.alloradillo.com/santa-lucia-giorno-piu-corto-proverbio/",
-   "data": "2026-12-07",
-   "categorie": [
-    3174,
-    35630
-   ],
-   "estratto": "Santa Lucia è il giorno più corto? No, ma il proverbio ha una ragione: il vecchio calendario giuliano, la riforma del 1582 e il tramonto più precoce.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/santa-lucia-francesco-del-cossa.jpg"
-  },
-  {
-   "id": 23855,
-   "titolo": "Simone Migliazza | Un posto per tutti",
-   "link": "https://www.alloradillo.com/simone-migliazza-un-posto-per-tutti/",
-   "data": "2026-12-06",
-   "categorie": [
-    27
-   ],
-   "estratto": "Una cena, una lezione, i discorsi intorno alla nostra natura spaventosa: le poesie di SIMONE MIGLIAZZA da «Un posto per tutti», a cura di Luigi Riccio.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/un-posto-per-tutti-migliazza-inverso.jpg"
-  },
-  {
-   "id": 23756,
-   "titolo": "Demeure du Chaos: l’apocalisse scolpita alle porte di Lione",
-   "link": "https://www.alloradillo.com/demeure-du-chaos-lione/",
-   "data": "2026-12-05",
-   "categorie": [
-    9
-   ],
-   "estratto": "Teschi d’acciaio, facciate nere, un parco che di sera si accende di rosa: la Demeure du Chaos di Thierry Ehrmann, vicino a Lione, apre il 10 dicembre.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/demeure-du-chaos-saint-romain-au-mont-dor.jpg"
-  },
-  {
-   "id": 26394,
-   "titolo": "JE T’ADORE À L’ÉGAL DE LA VOÛTE NOCTURNE (Ti adoro come la volta notturna) – Charles Baudelaire, I fiori del male: testo e traduzione",
-   "link": "https://www.alloradillo.com/je-t-adore-a-l-egal-de-la-voute-nocturne-baudelaire-testo-traduzione/",
-   "data": "2026-12-05",
-   "categorie": [
-    26
-   ],
-   "estratto": "«Je t’adore à l’égal de la voûte nocturne» di Charles Baudelaire: testo originale in francese e traduzione in italiano della poesia dei Fiori del male.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/charles-baudelaire-carjat.jpg"
-  },
-  {
-   "id": 23847,
-   "titolo": "Antonia Pozzi, «Parole»",
-   "link": "https://www.alloradillo.com/antonia-pozzi-parole/",
-   "data": "2026-12-05",
-   "categorie": [
-    15
-   ],
-   "estratto": "Nessuna poesia pubblicata in vita, un padre che corresse i suoi versi, due studiose che li restituirono: «Parole» di ANTONIA POZZI, un diario in versi.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/antonia-pozzi-parole.jpg"
-  },
-  {
-   "id": 23897,
-   "titolo": "Monet: cento anni fa moriva il pittore delle Ninfee, e Parigi lo celebra con «Dipingere il tempo»",
-   "link": "https://www.alloradillo.com/monet-centenario-ninfee-orangerie-dipingere-il-tempo/",
-   "data": "2026-12-05",
+   "id": 30343,
+   "titolo": "Perché Amundsen arrivò primo al Polo Sud e tornò vivo, e Scott no?",
+   "link": "https://www.alloradillo.com/amundsen-scott-polo-sud-1911/",
+   "data": "2026-12-14",
    "categorie": [
     35630
    ],
-   "estratto": "Cento anni fa moriva Claude Monet: la mostra «Dipingere il tempo» all’Orangerie, le Ninfee, la cataratta che cambiò i suoi colori e la promessa a Clemenceau.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/monet-ninfee-centenario.jpg"
+   "estratto": "Il 14 dicembre 1911 Amundsen piantò una tenda al Polo Sud; Scott la trovò cinque settimane dopo, con una lettera. Cani, sci e depositi spiegano gran parte del distacco.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/perch-amundsen-arriv-primo-al-polo-sud-e-torn-vivo-testata.jpg"
   },
   {
-   "id": 23845,
-   "titolo": "«Film blu» – Krzysztof Kieślowski: la libertà di chi non ha più niente da perdere",
-   "link": "https://www.alloradillo.com/film-blu-kieslowski/",
-   "data": "2026-12-04",
+   "id": 29789,
+   "titolo": "Puntiglio: significato e origine di una parola nata dall’onore spagnolo",
+   "link": "https://www.alloradillo.com/puntiglio-significato-e-origine/",
+   "data": "2026-12-14",
    "categorie": [
-    8
+    35913
    ],
-   "estratto": "Una zolletta di zucchero che si scioglie, una piscina di notte, una musica che torna: «Film blu» di KRZYSZTOF KIEŚLOWSKI, Leone d’oro con Juliette Binoche.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/film-blu-locandina.jpg"
+   "estratto": "Puntiglio viene dallo spagnolo puntillo, il «puntino» del punto d’onore. In italiano da prima del 1556, oggi indica ostinazione per orgoglio ma anche tenacia.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/puntiglio-significato-e-origine-di-una-parola-nata-testata.jpg"
+  },
+  {
+   "id": 26593,
+   "titolo": "Giorgio Cesarano | La lama e lo specchio",
+   "link": "https://www.alloradillo.com/giorgio-cesarano-la-lama-e-lo-specchio/",
+   "data": "2026-12-13",
+   "categorie": [
+    27
+   ],
+   "estratto": "Giorgio Cesarano tra poesia e critica radicale: dal saggio di Massimiliano Cappello (Quodlibet, 2026), una lettura di «Autodromo» e «Week-end», da Inverso.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/giorgio-cesarano-la-lama-e-lo-specchio-inverso-logo-2.jpg"
+  },
+  {
+   "id": 29838,
+   "titolo": "Frammenti di un mondo reale di Matteo Bormetti: il libro che dona tutto ai bambini di Rio",
+   "link": "https://www.alloradillo.com/frammenti-di-un-mondo-reale-bormetti/",
+   "data": "2026-12-13",
+   "categorie": [
+    35963
+   ],
+   "estratto": "In Brasile meno della metà dei bambini piccoli va al nido. A Rio, Matteo Bormetti dona il ricavato del suo primo libro a Obra do Berço: la storia e come aiutare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frammenti-di-un-mondo-reale-bormetti-r001-foto-apertura.jpg"
   }
  ],
  "sempreverdi": [
+  {
+   "id": 30425,
+   "titolo": "Václav Havel: il drammaturgo diventato presidente che smontò la lingua del regime",
+   "link": "https://www.alloradillo.com/vaclav-havel-15-anni-dopo-drammaturgo-presidente/",
+   "data": "2026-12-18",
+   "categorie": [
+    13,
+    25,
+    33556,
+    36199
+   ],
+   "estratto": "Václav Havel, morto il 18 dicembre 2011, scrisse commedie sulle frasi fatte. Da presidente, il primo gennaio 1990, smentì quella di regime.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/v-clav-havel-il-drammaturgo-diventato-presidente-c-testata-1.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 29616,
+   "titolo": "Chi ha inventato la parola robot? Non Karel Čapek, ma il fratello Josef",
+   "link": "https://www.alloradillo.com/chi-ha-inventato-parola-robot-capek/",
+   "data": "2026-12-15",
+   "categorie": [
+    33556,
+    35630
+   ],
+   "estratto": "La parola robot non l’ha inventata Karel Čapek: l’ha detta il fratello Josef, pittore, con il pennello in bocca. Storia vera di una parola nata in ceco.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/chi-ha-inventato-la-parola-robot-non-karel-apek-ma-testata-3.jpg",
+   "tema": "Praga"
+  },
+  {
+   "id": 23896,
+   "titolo": "LA PRAGA DI RILKE: i luoghi del poeta nato nella città di Kafka",
+   "link": "https://www.alloradillo.com/praga-di-rilke-luoghi-itinerario/",
+   "data": "2026-12-14",
+   "categorie": [
+    33556,
+    9,
+    35630
+   ],
+   "estratto": "Un itinerario nella Praga di Rainer Maria Rilke: la casa natale, il busto di Na Příkopě, Larenopfer e il castello di Sidonie Nádherná.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/praga-di-rilke-ponte-carlo.jpg",
+   "tema": "Praga"
+  },
   {
    "id": 23013,
    "titolo": "Libri di poesia da regalare: otto proposte per chi ama i versi",
@@ -559,42 +610,6 @@
    "tema": "Praga"
   },
   {
-   "id": 18353,
-   "titolo": "SULLA PAZIENZA, Rainer Maria Rilke #POESIA",
-   "link": "https://www.alloradillo.com/sulla-pazienza-rainer-maria-rilke-poesia/",
-   "data": "2020-11-27",
-   "categorie": [
-    27
-   ],
-   "estratto": "Bisogna, alle cose, lasciare la propria quieta…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/11/donna-sola-pazienza-aspettare-amore.jpg",
-   "tema": "Praga"
-  },
-  {
-   "id": 18198,
-   "titolo": "Nejkrásnejsí vek (La più bella età) – Jaroslav Papousek, Milos Forman (1969) #FILM",
-   "link": "https://www.alloradillo.com/nejkrasnejsi-vek-la-piu-bella-eta-jaroslav-papousek-milos-forman-1969-film/",
-   "data": "2020-09-11",
-   "categorie": [
-    8
-   ],
-   "estratto": "L'intreccio delle vicende e delle vite, di tre modelli e degli studenti in scultura all'Accademia d'arte Un…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/09/Nejkrásnejsí-vek-La-più-bella-età.jpg",
-   "tema": "Praga"
-  },
-  {
-   "id": 14118,
-   "titolo": "NIKOLA TESLA – Biografia",
-   "link": "https://www.alloradillo.com/nikola-tesla-biografia/",
-   "data": "2018-07-12",
-   "categorie": [
-    25
-   ],
-   "estratto": "Nikola Tesla (in serbo Никола Тесла?; Smiljan, 10 luglio 1856 – New York, 7 gennaio 1943) è stato un inventore, fisico e ingegnere elettrico, nato da famiglia serba, con cittadinanza austro-ungarica e naturalizzato statunitense. Nato da famiglia serba nell’attuale territorio della Croazia durante il",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2018/07/800px-Tesla_Sarony.jpg",
-   "tema": "Praga"
-  },
-  {
    "id": 21741,
    "titolo": "IMAGENA. Frantisek Halas in Italia #PoesiaCeca",
    "link": "https://www.alloradillo.com/imagena-frantisek-halas-in-italia-poesiaceca/",
@@ -669,16 +684,16 @@
    "tema": "Repubblica Ceca"
   },
   {
-   "id": 90,
-   "titolo": "Il valzer degli addii di Milan Kundera: trama, personaggi e finale",
-   "link": "https://www.alloradillo.com/il-valzer-degli-addii-di-milan-kundera/",
-   "data": "2012-10-17",
+   "id": 30926,
+   "titolo": "Caspar David Friedrich: perché il Viandante sul mare di nebbia è in dubbio",
+   "link": "https://www.alloradillo.com/viandante-sul-mare-di-nebbia-friedrich-attribuzione/",
+   "data": "2026-12-17",
    "categorie": [
-    15
+    35844
    ],
-   "estratto": "Il valzer degli addii di Milan Kundera: una città termale, cinque giorni, una gravidanza e una pastiglia di veleno. Trama, personaggi, finale e significato.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/il-valzer-degli-addii-di-milan-kundera-trama-perso-copertina.jpg",
-   "tema": "Repubblica Ceca"
+   "estratto": "I dubbi sull’attribuzione e la provenienza del «Viandante sul mare di nebbia»: cosa dicono le nuove indagini storiche sul capolavoro di Caspar David Friedrich.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/viandante-sul-mare-di-nebbia-friedrich-attribuzione.jpg",
+   "tema": "Boemia"
   },
   {
    "id": 19238,
@@ -765,6 +780,18 @@
    ],
    "estratto": "Schracthhh!!! I couldn't believe it really happened!",
    "immagine": "https://www.alloradillo.com/wp-content/uploads/2025/06/Brno-ghetto-zidenice-andrea-giramundo.jpg",
+   "tema": "Brno"
+  },
+  {
+   "id": 90,
+   "titolo": "Il valzer degli addii di Milan Kundera: trama, personaggi e finale",
+   "link": "https://www.alloradillo.com/il-valzer-degli-addii-di-milan-kundera/",
+   "data": "2012-10-17",
+   "categorie": [
+    15
+   ],
+   "estratto": "Il valzer degli addii di Milan Kundera: una città termale, cinque giorni, una gravidanza e una pastiglia di veleno. Trama, personaggi, finale e significato.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/il-valzer-degli-addii-di-milan-kundera-trama-perso-copertina.jpg",
    "tema": "Brno"
   },
   {
@@ -974,186 +1001,208 @@
    "tema": "Hrabal"
   },
   {
-   "id": 26589,
-   "titolo": "Gustave Flaubert, «Madame Bovary»",
-   "link": "https://www.alloradillo.com/gustave-flaubert-madame-bovary/",
-   "data": "2026-12-12",
+   "id": 30207,
+   "titolo": "La carne che resta: la poesia degli organi secondo Annachiara Atzei",
+   "link": "https://www.alloradillo.com/annachiara-atzei-organi-poesia/",
+   "data": "2026-12-19",
    "categorie": [
-    15
+    27
    ],
-   "estratto": "«Madame Bovary» di Gustave Flaubert: Emma, i sogni presi dai romanzi, il processo del 1857 per oltraggio alla morale e lo stile che inventò il romanzo moderno.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/gustave-flaubert-ritratto-scaled.jpg",
+   "estratto": "In Organi Annachiara Atzei affronta la donazione biologica e il lutto: la poesia scava nel confine medico ed etico dove la carne di chi muore fa vivere un altro.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/la-carne-che-resta-la-poesia-degli-organi-secondo-testata-2.jpg",
    "tema": "parola"
   },
   {
-   "id": 30230,
-   "titolo": "Jane Birkin: la carriera tra cinema, musica e il sodalizio con Serge Gainsbourg",
-   "link": "https://www.alloradillo.com/jane-birkin-ottant-anni-nascita-cinema-canzoni/",
-   "data": "2026-12-12",
-   "categorie": [
-    35844
-   ],
-   "estratto": "Ottant’anni dalla nascita di Jane Birkin: dall’esordio nella swinging London allo scandalo di Je t’aime… moi non plus, fino al cinema d’autore francese.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/jane-birkin-ottant-anni-nascita-cinema-canzoni.jpg",
-   "tema": "parola"
-  },
-  {
-   "id": 29785,
-   "titolo": "Cappuccino: significato e origine di una bevanda che si chiama come un frate",
-   "link": "https://www.alloradillo.com/cappuccino-significato-e-origine/",
-   "data": "2026-12-12",
-   "categorie": [
-    35913
-   ],
-   "estratto": "Cappuccino viene da cappuccio: prima il frate, poi il colore del saio, infine la bevanda «così detta per il suo colore». In inglese dal 1948. Ecco la storia.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/cappuccino-significato-e-origine.jpg",
-   "tema": "parola"
-  },
-  {
-   "id": 30208,
-   "titolo": "La parola del giorno: Chaplin",
-   "link": "https://www.alloradillo.com/la-parola-del-giorno-chaplin-41/",
-   "data": "2026-12-12",
+   "id": 31099,
+   "titolo": "La parola del giorno: Verdi",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-verdi-48/",
+   "data": "2026-12-19",
    "categorie": [
     35687
    ],
-   "estratto": "Ieri la parola del giorno era CHAPLIN. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-chaplin-2026-12-12.png",
+   "estratto": "Ieri la parola del giorno era VERDI. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-verdi-2026-12-19.png",
    "tema": "parola"
   },
   {
-   "id": 30149,
-   "titolo": "Perché sulla tomba di Yasujirō Ozu c’è scritto solo «nulla»?",
-   "link": "https://www.alloradillo.com/tomba-ozu-mu-nulla-kamakura/",
-   "data": "2026-12-12",
-   "categorie": [
-    8,
-    35630
-   ],
-   "estratto": "Sulla lapide del grande regista giapponese, a Kamakura, non c’è il nome: c’è solo l’ideogramma 無, mu, il nulla. Ecco che cosa significa e perché.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/tomba-yasujiro-ozu-engaku-ji-kamakura-mu.jpg",
-   "tema": "parola"
-  },
-  {
-   "id": 29365,
-   "titolo": "Foto nei musei: una libertà da difendere o una distrazione? Allora, di’ la tua!",
-   "link": "https://www.alloradillo.com/foto-nei-musei-pro-contro/",
-   "data": "2026-12-11",
+   "id": 30858,
+   "titolo": "Restaurare un capolavoro: riportare i colori o rispettare il tempo? Allora, di’ la tua!",
+   "link": "https://www.alloradillo.com/restauro-patina-colori-pro-contro/",
+   "data": "2026-12-18",
    "categorie": [
     35689
    ],
-   "estratto": "Dal 2014 nei musei statali si può fotografare liberamente. Una conquista per tutti o un modo di guardare le opere senza vederle davvero?",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/foto-nei-musei-pro-contro.jpg",
+   "estratto": "Il restauro della Cappella Sistina restituì colori che nessuno ricordava, e fece discutere il mondo. Fino a dove deve spingersi chi restaura?",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/restauro-patina-colori-pro-contro.jpg",
    "tema": "parola"
   },
   {
-   "id": 30100,
-   "titolo": "Intelligenza artificiale generativa: funzionamento e applicazioni",
-   "link": "https://www.alloradillo.com/intelligenza-artificiale-diritto-autore-proprieta-opere/",
-   "data": "2026-12-11",
+   "id": 30349,
+   "titolo": "Babbo Natale è vestito di rosso per colpa della Coca-Cola?",
+   "link": "https://www.alloradillo.com/babbo-natale-rosso-coca-cola/",
+   "data": "2026-12-18",
    "categorie": [
-    35844
+    35630
    ],
-   "estratto": "Chi possiede un’immagine o un testo creato dall’IA? Tra vuoti normativi e diritti morali, ecco come la legge tutela l’ingegno umano contro gli algoritmi.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/intelligenza-artificiale-diritto-autore-proprieta-opere.jpg",
+   "estratto": "Si ripete che il costume rosso di Babbo Natale sia un’invenzione della Coca-Cola. Riviste, cartoline e pubblicità di molto prima raccontano un’altra storia.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/babbo-natale-vestito-di-rosso-per-colpa-della-coca-testata-2.jpg",
    "tema": "parola"
   },
   {
-   "id": 29783,
-   "titolo": "Canoa: significato e origine di una parola scritta da Colombo nel 1492",
-   "link": "https://www.alloradillo.com/canoa-significato-e-origine/",
-   "data": "2026-12-11",
+   "id": 29703,
+   "titolo": "Soprano: significato e origine della voce che sta più in alto",
+   "link": "https://www.alloradillo.com/soprano-significato-e-origine/",
+   "data": "2026-12-18",
    "categorie": [
     35913
    ],
-   "estratto": "Canoa è in italiano dal 1504: arriva dallo spagnolo, che l’aveva presa da una voce dei Caraibi, canaua. Significato, origine e differenza con il kayak.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/canoa-significato-e-origine.jpg",
+   "estratto": "Soprano viene da un aggettivo che vuol dire «che sta sopra»: è la voce più alta. In italiano dal 1477, in inglese dal 1730. Il soprano o la soprano?",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/soprano-significato-e-origine-della-voce-che-sta-p-testata-2.jpg",
    "tema": "parola"
   },
   {
-   "id": 30089,
-   "titolo": "La parola del giorno: Carmen",
-   "link": "https://www.alloradillo.com/la-parola-del-giorno-carmen-40/",
-   "data": "2026-12-11",
+   "id": 31067,
+   "titolo": "La parola del giorno: Pascoli",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-pascoli-47/",
+   "data": "2026-12-18",
    "categorie": [
     35687
    ],
-   "estratto": "Ieri la parola del giorno era CARMEN. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-carmen-2026-12-11.png",
+   "estratto": "Ieri la parola del giorno era PASCOLI. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-pascoli-2026-12-18.png",
    "tema": "parola"
   },
   {
-   "id": 29536,
-   "titolo": "Addio a Frank Miller, il fumettista che ha reinventato Daredevil e Batman",
-   "link": "https://www.alloradillo.com/frank-miller-opere-fondamentali-da-dove-iniziare/",
-   "data": "2026-12-10",
+   "id": 30428,
+   "titolo": "La furia e lo specchio nelle Rime di Vittorio Alfieri",
+   "link": "https://www.alloradillo.com/vittorio-alfieri-rime-analisi/",
+   "data": "2026-12-17",
    "categorie": [
-    13,
-    35844
+    27
    ],
-   "estratto": "Frank Miller è morto il 6 dicembre a New York, a 69 anni: ha reinventato Daredevil e Batman, creato Sin City e 300. Da dove cominciare a leggerlo.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frank-miller-addio-card.jpg",
+   "estratto": "Nelle Rime di Vittorio Alfieri la furia tragica cede il passo a una confessione scarna: l’isolamento tra i boschi e lo specchio impietoso dell’autoritratto.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/la-furia-e-lo-specchio-nelle-rime-di-vittorio-alfi-testata-2.jpg",
    "tema": "parola"
   },
   {
-   "id": 29532,
-   "titolo": "La parola del giorno: David",
-   "link": "https://www.alloradillo.com/la-parola-del-giorno-david-39/",
-   "data": "2026-12-10",
+   "id": 29667,
+   "titolo": "Ne me quitte pas di Jacques Brel: significato, storia e traduzione del titolo",
+   "link": "https://www.alloradillo.com/ne-me-quitte-pas-jacques-brel-significato-storia/",
+   "data": "2026-12-17",
+   "categorie": [
+    7
+   ],
+   "estratto": "La canzone d’amore più famosa in francese, che Brel definiva «un inno alla viltà degli uomini»: la storia, Zizou, le versioni (anche quella italiana) e 5 espressioni da capire.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/ne-me-quitte-pas-di-jacques-brel-significato-stori-testata.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 30347,
+   "titolo": "Quanto durò il primo volo dei fratelli Wright?",
+   "link": "https://www.alloradillo.com/primo-volo-fratelli-wright-kitty-hawk/",
+   "data": "2026-12-17",
+   "categorie": [
+    35630
+   ],
+   "estratto": "Il 17 dicembre 1903 a Kitty Hawk i fratelli Wright volarono quattro volte: il primo volo durò 12 secondi, ma per anni quasi nessuno ci credette.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/quanto-dur-il-primo-volo-dei-fratelli-wright-testata-2.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 29529,
+   "titolo": "Scrittrici con nome maschile: le storie dietro gli pseudonimi più famosi",
+   "link": "https://www.alloradillo.com/scrittrici-con-nome-maschile-le-storie-dietro-gli-pseudonimi-piu/",
+   "data": "2026-12-17",
+   "categorie": [
+    35819
+   ],
+   "estratto": "Dalle sorelle Brontë ad Alice Sheldon: storie e dibattiti sulle scrittrici che scelsero pseudonimi maschili per affermare la propria libertà letteraria.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/scrittrici-con-nome-maschile-le-storie-dietro-gli-testata-2.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 30330,
+   "titolo": "Mais: significato e origine di una parola venuta dai Caraibi",
+   "link": "https://www.alloradillo.com/mais-significato-e-origine/",
+   "data": "2026-12-17",
+   "categorie": [
+    35913
+   ],
+   "estratto": "Mais viene dallo spagnolo maiz e da una voce dei popoli dei Caraibi. In italiano dal 1519. Perché si dice anche granoturco, e che cos’è il tutolo.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/mais-significato-e-origine-di-una-parola-venuta-da-testata.jpg",
+   "tema": "parola"
+  },
+  {
+   "id": 30935,
+   "titolo": "La parola del giorno: Dali",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-dali-46/",
+   "data": "2026-12-17",
    "categorie": [
     35687
    ],
-   "estratto": "Ieri la parola del giorno era DAVID. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-david-2026-12-10.png",
+   "estratto": "Ieri la parola del giorno era DALI. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-dali-2026-12-17.png",
    "tema": "parola"
   },
   {
-   "id": 23757,
-   "titolo": "Gugging: vent’anni di Art brut alle porte di Vienna",
-   "link": "https://www.alloradillo.com/museum-gugging-20-anni-art-brut-vienna/",
-   "data": "2026-12-09",
+   "id": 29492,
+   "titolo": "BERNINI PITTORE: il ritratto nascosto nei depositi di Vienna ora in mostra",
+   "link": "https://www.alloradillo.com/bernini-pittore-vienna-palais-lobkowitz-itinerario/",
+   "data": "2026-12-16",
    "categorie": [
     9
    ],
-   "estratto": "Dall’ospedale psichiatrico alla casa degli artisti: il Museum Gugging festeggia vent’anni di Art brut con Walla e Hauser, a mezz’ora da Vienna, fino al 17/1.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/haus-der-kuenstler-gugging.jpg",
+   "estratto": "A Vienna riapre Palais Lobkowitz con la mostra «Bernini pittore»: un ritratto ritrovato nei depositi del Kunsthistorisches Museum svela il lato meno noto del maestro.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/bernini-pittore-il-ritratto-nascosto-nei-depositi-testata.jpg",
    "tema": "parola"
   },
   {
-   "id": 29498,
-   "titolo": "La parola del giorno: Renzo",
-   "link": "https://www.alloradillo.com/la-parola-del-giorno-renzo-38/",
-   "data": "2026-12-09",
+   "id": 30353,
+   "titolo": "Perché il Natale si festeggia il 25 dicembre?",
+   "link": "https://www.alloradillo.com/perche-natale-25-dicembre/",
+   "data": "2026-12-16",
    "categorie": [
-    35687
+    35630
    ],
-   "estratto": "Ieri la parola del giorno era RENZO. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-renzo-2026-12-09.png",
+   "estratto": "I Vangeli non dicono quando nacque Gesù. La data del 25 dicembre compare a Roma nel IV secolo, e sul perché gli storici discutono ancora.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/perch-il-natale-si-festeggia-il-25-dicembre-testata.jpg",
    "tema": "parola"
   },
   {
-   "id": 29337,
-   "titolo": "Allora, di’ la tua! Qui non si tifa: si ragiona",
-   "link": "https://www.alloradillo.com/allora-di-la-tua-qui-non-si-tifa/",
-   "data": "2026-12-08",
+   "id": 29686,
+   "titolo": "Vulcano: significato e origine di una parola che porta il nome di un dio",
+   "link": "https://www.alloradillo.com/vulcano-significato-e-origine/",
+   "data": "2026-12-16",
    "categorie": [
-    35689
+    35913
    ],
-   "estratto": "Oggi ogni notizia diventa una partita da stadio. La nuova rubrica di Alloradillo fa il contrario: i due lati di un fatto, il terreno comune, poi la tua idea.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/allora-di-la-tua-qui-non-si-tifa.jpg",
+   "estratto": "Vulcano viene dal latino Vulcanus, il dio romano del fuoco: in italiano dal 1555, è passato all’inglese volcano. Significato, origine e modi di dire.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/vulcano-significato-e-origine-di-una-parola-che-po-testata.jpg",
    "tema": "parola"
   },
   {
-   "id": 29109,
-   "titolo": "La parola del giorno: Vivaldi",
-   "link": "https://www.alloradillo.com/la-parola-del-giorno-vivaldi-37/",
-   "data": "2026-12-08",
+   "id": 29791,
+   "titolo": "Avocado: significato e origine di una parola che somiglia ad «avvocato»",
+   "link": "https://www.alloradillo.com/avocado-significato-e-origine/",
+   "data": "2026-12-15",
    "categorie": [
-    35687
+    35913
    ],
-   "estratto": "Ieri la parola del giorno era VIVALDI. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-vivaldi-2026-12-08.png",
-   "tema": "parola"
+   "estratto": "Avocado viene dal nahuatl, la lingua degli Aztechi; in spagnolo fu piegato verso la parola per «avvocato». In italiano dal 1955. La storia del nome.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/avocado-significato-e-origine-di-una-parola-che-so-testata.jpg",
+   "tema": "etimologia"
+  },
+  {
+   "id": 29689,
+   "titolo": "Lava: significato e origine di una parola che un tempo indicava l’acqua",
+   "link": "https://www.alloradillo.com/lava-significato-e-origine/",
+   "data": "2026-12-13",
+   "categorie": [
+    35913
+   ],
+   "estratto": "Lava è in italiano dal 1663. Un tempo era anche la piena di un torrente, poi la roccia fusa del Vesuvio. L’origine è discussa, tra labes e lavare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/lava-significato-e-origine-di-una-parola-che-un-te-testata.jpg",
+   "tema": "etimologia"
   },
   {
    "id": 18839,
@@ -1252,6 +1301,42 @@
    "tema": "etimologia"
   },
   {
+   "id": 30431,
+   "titolo": "La parola del giorno: Louvre",
+   "link": "https://www.alloradillo.com/la-parola-del-giorno-louvre-43/",
+   "data": "2026-12-14",
+   "categorie": [
+    35687
+   ],
+   "estratto": "Ieri la parola del giorno era LOUVRE. Lo sapevi? La curiosità e la parola di oggi da indovinare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/parola-del-giorno-louvre-2026-12-14.png",
+   "tema": "museo"
+  },
+  {
+   "id": 26589,
+   "titolo": "Gustave Flaubert, «Madame Bovary»",
+   "link": "https://www.alloradillo.com/gustave-flaubert-madame-bovary/",
+   "data": "2026-12-12",
+   "categorie": [
+    15
+   ],
+   "estratto": "«Madame Bovary» di Gustave Flaubert: Emma, i sogni presi dai romanzi, il processo del 1857 per oltraggio alla morale e lo stile che inventò il romanzo moderno.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/gustave-flaubert-ritratto-scaled.jpg",
+   "tema": "museo"
+  },
+  {
+   "id": 29365,
+   "titolo": "Foto nei musei: una libertà da difendere o una distrazione? Allora, di’ la tua!",
+   "link": "https://www.alloradillo.com/foto-nei-musei-pro-contro/",
+   "data": "2026-12-11",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Dal 2014 nei musei statali si può fotografare liberamente. Una conquista per tutti o un modo di guardare le opere senza vederle davvero?",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/foto-nei-musei-pro-contro.jpg",
+   "tema": "museo"
+  },
+  {
    "id": 26587,
    "titolo": "Perché esistono più versioni dell’Urlo di Munch?",
    "link": "https://www.alloradillo.com/urlo-munch-quante-versioni/",
@@ -1277,6 +1362,18 @@
    "tema": "museo"
   },
   {
+   "id": 23757,
+   "titolo": "Gugging: vent’anni di Art brut alle porte di Vienna",
+   "link": "https://www.alloradillo.com/museum-gugging-20-anni-art-brut-vienna/",
+   "data": "2026-12-09",
+   "categorie": [
+    9
+   ],
+   "estratto": "Dall’ospedale psichiatrico alla casa degli artisti: il Museum Gugging festeggia vent’anni di Art brut con Walla e Hauser, a mezz’ora da Vienna, fino al 17/1.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/haus-der-kuenstler-gugging.jpg",
+   "tema": "museo"
+  },
+  {
    "id": 29334,
    "titolo": "Un museo per Mario Sironi: riscoperta o celebrazione?",
    "link": "https://www.alloradillo.com/museo-sironi-roma-pro-contro/",
@@ -1289,14 +1386,27 @@
    "tema": "museo"
   },
   {
+   "id": 29337,
+   "titolo": "Allora, di’ la tua! Qui non si tifa: si ragiona",
+   "link": "https://www.alloradillo.com/allora-di-la-tua-qui-non-si-tifa/",
+   "data": "2026-12-08",
+   "categorie": [
+    35689
+   ],
+   "estratto": "Oggi ogni notizia diventa una partita da stadio. La nuova rubrica di Alloradillo fa il contrario: i due lati di un fatto, il terreno comune, poi la tua idea.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/allora-di-la-tua-qui-non-si-tifa.jpg",
+   "tema": "museo"
+  },
+  {
    "id": 23756,
    "titolo": "Demeure du Chaos: l’apocalisse scolpita alle porte di Lione",
    "link": "https://www.alloradillo.com/demeure-du-chaos-lione/",
    "data": "2026-12-05",
    "categorie": [
-    9
+    9,
+    36228
    ],
-   "estratto": "Teschi d’acciaio, facciate nere, un parco che di sera si accende di rosa: la Demeure du Chaos di Thierry Ehrmann, vicino a Lione, apre il 10 dicembre.",
+   "estratto": "Teschi d’acciaio, facciate nere, un parco che di sera si accende di rosa: la Demeure du Chaos di Thierry Ehrmann, vicino a Lione (la serata del 10 dicembre 2026 si è conclusa).",
    "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/demeure-du-chaos-saint-romain-au-mont-dor.jpg",
    "tema": "museo"
   },
@@ -1313,141 +1423,87 @@
    "tema": "museo"
   },
   {
-   "id": 23696,
-   "titolo": "CATTELAN: NIGHT, la notte di Berlino nella sala di vetro di Mies van der Rohe",
-   "link": "https://www.alloradillo.com/cattelan-night-berlino-mostra/",
-   "data": "2026-12-02",
+   "id": 30509,
+   "titolo": "Tiffany Falcinelli: le ferie in sala operatoria, in Uganda",
+   "link": "https://www.alloradillo.com/tiffany-falcinelli-ferie-sala-operatoria-uganda/",
+   "data": "2026-12-16",
    "categorie": [
-    9
+    35963
    ],
-   "estratto": "Berlino, Neue Nationalgalerie: Maurizio Cattelan con NIGHT fino al 7 marzo 2027, le opere in mostra, orari, biglietti e consigli per la visita",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/cattelan-night-neue-nationalgalerie.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 23877,
-   "titolo": "Nidhal Chamekh: «D’altronde, siamo di qui». Esilio, archivio e montaggio",
-   "link": "https://www.alloradillo.com/nidhal-chamekh-esilio-archivio-montaggio/",
-   "data": "2026-11-28",
-   "categorie": [
-    35172,
-    13,
-    25
-   ],
-   "estratto": "Nidhal Chamekh, artista tunisino fra Tunisi e Parigi, monta immagini d’archivio coloniale e di migrazione: esilio, diaspora e il suo «Sans titre #3» del 2021.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/Nidhal-Chamekh.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 23695,
-   "titolo": "WARHOL: l’ultimo ritratto è per Beethoven, in mostra nella sua casa natale a Bonn",
-   "link": "https://www.alloradillo.com/warhol-beethoven-bonn-mostra/",
-   "data": "2026-11-28",
-   "categorie": [
-    9
-   ],
-   "estratto": "Bonn, Beethoven-Haus: la mostra Beethoven by Warhol fino al 5 aprile 2027, la storia dell’ultima serie di Warhol, orari, biglietti e consigli di visita",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/beethoven-by-warhol-bonn-mostra.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 23660,
-   "titolo": "SALGADO: cinquant’anni di sguardo sul mondo, a Bassano del Grappa",
-   "link": "https://www.alloradillo.com/sebastiao-salgado-bassano-del-grappa-mostra-museo-civico/",
-   "data": "2026-11-25",
-   "categorie": [
-    9
-   ],
-   "estratto": "Sebastião Salgado a Bassano del Grappa: al Museo Civico oltre 160 fotografie dalla collezione MEP di Parigi, da Sahel a Genesis, fino al 4 aprile 2027",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/sebastiao-salgado-bassano-mostra-banner.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 23606,
-   "titolo": "VICENZA: da Canova a Kiefer, la Basilica Palladiana racconta il dialogo tra Italia e Germania",
-   "link": "https://www.alloradillo.com/vicenza-basilica-palladiana-italia-germania-da-canova-a-kiefer/",
-   "data": "2026-11-18",
-   "categorie": [
-    9
-   ],
-   "estratto": "Vicenza, Basilica Palladiana: la mostra Italia Germania da Canova a Kiefer, quasi 150 opere fino al 2 maggio 2027, orari, biglietti e consigli di visita",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/italia-germania-vicenza-basilica-palladiana-banner.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 23703,
-   "titolo": "KEISUKE SHIROTA: A Sense of Distance, dipingere il bordo della memoria",
-   "link": "https://www.alloradillo.com/keisuke-shirota-a-sense-of-distance/",
-   "data": "2026-11-15",
-   "categorie": [
-    35172,
-    13,
-    25
-   ],
-   "estratto": "Keisuke Shirota incolla una fotografia sulla tela e dipinge ciò che la macchina non ha mai visto: le lacune e i prolungamenti di una memoria che sbiadisce.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/keisuke-shirota.jpg",
-   "tema": "museo"
-  },
-  {
-   "id": 26584,
-   "titolo": "FILM ROSSO – Krzysztof Kieślowski: la fraternità, il caso e l’ultimo film del regista",
-   "link": "https://www.alloradillo.com/film-rosso-kieslowski-tre-colori/",
-   "data": "2026-12-11",
-   "categorie": [
-    8
-   ],
-   "estratto": "«Film rosso» di Krzysztof Kieślowski, ultimo capitolo di «Tre colori»: Valentine, il vecchio giudice, Ginevra e la fraternità tra sconosciuti.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/film-rosso-locandina.jpg",
+   "estratto": "Infermiera strumentista a Perugia, dal 2016 Tiffany Falcinelli usa le ferie per operare con Emergenza Sorrisi: a dicembre in Uganda. La sua storia e come aiutare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/tiffany-falcinelli-allora-si-puo-testata.jpg",
    "tema": "viaggio"
   },
   {
-   "id": 26686,
-   "titolo": "5 poesie di Dino Campana: La Chimera, L’invetriata, Giardino autunnale, La sera di fiera, Viaggio a Montevideo",
-   "link": "https://www.alloradillo.com/5-poesie-dino-campana-canti-orfici/",
-   "data": "2026-12-08",
+   "id": 29494,
+   "titolo": "Restare lontani dalla terra per capire il mondo nel capolavoro di Italo Calvino",
+   "link": "https://www.alloradillo.com/il-barone-rampante-italo-calvino-recensione/",
+   "data": "2026-12-15",
    "categorie": [
-    27
+    15
    ],
-   "estratto": "Cinque poesie di Dino Campana dai Canti orfici, con la storia del poeta di Marradi e del manoscritto perduto e riscritto a memoria.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/dino-campana-poeta.jpg",
+   "estratto": "Analisi letteraria del romanzo Il barone rampante di Italo Calvino, pubblicato nel 1957. Un viaggio nella geometria dei rami e della libertà.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/restare-lontani-dalla-terra-per-capire-il-mondo-ne-testata-1.jpg",
    "tema": "viaggio"
   },
   {
-   "id": 26569,
-   "titolo": "Santa Lucia è davvero il giorno più corto dell’anno? Il proverbio spiegato",
-   "link": "https://www.alloradillo.com/santa-lucia-giorno-piu-corto-proverbio/",
-   "data": "2026-12-07",
+   "id": 30374,
+   "titolo": "Frascati, sfratto per la libreria Grand Tour BookWineBar: la raccolta fondi",
+   "link": "https://www.alloradillo.com/grand-tour-bookwinebar-frascati-raccolta-fondi/",
+   "data": "2026-12-15",
    "categorie": [
-    3174,
+    35963
+   ],
+   "estratto": "A Frascati il Grand Tour BookWineBar, libreria indipendente aperta da quasi cinque anni, deve lasciare la sede per uno sfratto: com’è nata la raccolta e come sostenerla.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frascati-sfratto-per-la-libreria-grand-tour-bookwi-testata.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 30438,
+   "titolo": "W. G. Sebald, venticinque anni dopo: lo scrittore che camminava nella memoria",
+   "link": "https://www.alloradillo.com/winfried-sebald-venticinque-anni-morte-memoria/",
+   "data": "2026-12-14",
+   "categorie": [
+    35844
+   ],
+   "estratto": "Il 14 dicembre 2001 moriva W. G. Sebald. Le foto senza didascalia, le lunghe camminate, le vite degli altri: perché i suoi libri parlano ancora.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/winfried-sebald-venticinque-anni-morte-memoria-2.jpg",
+   "tema": "viaggio"
+  },
+  {
+   "id": 30343,
+   "titolo": "Perché Amundsen arrivò primo al Polo Sud e tornò vivo, e Scott no?",
+   "link": "https://www.alloradillo.com/amundsen-scott-polo-sud-1911/",
+   "data": "2026-12-14",
+   "categorie": [
     35630
    ],
-   "estratto": "Santa Lucia è il giorno più corto? No, ma il proverbio ha una ragione: il vecchio calendario giuliano, la riforma del 1582 e il tramonto più precoce.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/santa-lucia-francesco-del-cossa.jpg",
+   "estratto": "Il 14 dicembre 1911 Amundsen piantò una tenda al Polo Sud; Scott la trovò cinque settimane dopo, con una lettera. Cani, sci e depositi spiegano gran parte del distacco.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/perch-amundsen-arriv-primo-al-polo-sud-e-torn-vivo-testata.jpg",
    "tema": "viaggio"
   },
   {
-   "id": 25534,
-   "titolo": "«I fiori del male» di Baudelaire: guida completa alle poesie, ai temi e alle traduzioni",
-   "link": "https://www.alloradillo.com/i-fiori-del-male-baudelaire-guida-poesie/",
-   "data": "2026-12-04",
+   "id": 29789,
+   "titolo": "Puntiglio: significato e origine di una parola nata dall’onore spagnolo",
+   "link": "https://www.alloradillo.com/puntiglio-significato-e-origine/",
+   "data": "2026-12-14",
    "categorie": [
-    26,
-    35630
+    35913
    ],
-   "estratto": "Guida ai Fiori del male di Charles Baudelaire: cos’è, il processo del 1857, le sezioni, i temi e tutte le poesie con traduzione in italiano su Alloradillo.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/charles-baudelaire-carjat.jpg",
+   "estratto": "Puntiglio viene dallo spagnolo puntillo, il «puntino» del punto d’onore. In italiano da prima del 1556, oggi indica ostinazione per orgoglio ma anche tenacia.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/puntiglio-significato-e-origine-di-una-parola-nata-testata.jpg",
    "tema": "viaggio"
   },
   {
-   "id": 23740,
-   "titolo": "Krzysztof Muszynski | Postwstyd / Postvergogna",
-   "link": "https://www.alloradillo.com/krzysztof-muszynski-postwstyd-postvergogna/",
-   "data": "2026-11-29",
+   "id": 29838,
+   "titolo": "Frammenti di un mondo reale di Matteo Bormetti: il libro che dona tutto ai bambini di Rio",
+   "link": "https://www.alloradillo.com/frammenti-di-un-mondo-reale-bormetti/",
+   "data": "2026-12-13",
    "categorie": [
-    27
+    35963
    ],
-   "estratto": "Migranti, schermi e vergogna del presente: le poesie di KRZYSZTOF MUSZYNSKI da «Leggeri nascono i pianeti», con il testo polacco a fronte.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/11/krzysztof-muszynski-postvergogna-inverso-scaled.jpg",
+   "estratto": "In Brasile meno della metà dei bambini piccoli va al nido. A Rio, Matteo Bormetti dona il ricavato del suo primo libro a Obra do Berço: la storia e come aiutare.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/frammenti-di-un-mondo-reale-bormetti-r001-foto-apertura.jpg",
    "tema": "viaggio"
   }
  ],
@@ -1465,6 +1521,18 @@
    "anni_fa": 1
   },
   {
+   "id": 21651,
+   "titolo": "5 Poesie di ANDREA LORENZONI (da “parlo dentro”)",
+   "link": "https://www.alloradillo.com/5-poesie-di-andrea-lorenzoni-da-parlo-dentro/",
+   "data": "2024-12-23",
+   "categorie": [
+    27
+   ],
+   "estratto": "non dimenticare luna e mare dimenticali invece se ti senti felice…",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2024/12/140220890_2813343462212901_7718789716656246036_n.jpg",
+   "anni_fa": 2
+  },
+  {
    "id": 21645,
    "titolo": "Un Racconto di MATTIA GRIGOLO dalla raccolta TEMEVO DICESSI L’AMORE",
    "link": "https://www.alloradillo.com/un-racconto-di-mattia-grigolo-dalla-raccolta-temevo-dicessi-lamore/",
@@ -1477,30 +1545,16 @@
    "anni_fa": 2
   },
   {
-   "id": 21636,
-   "titolo": "Un racconto di Grace Paley da «Più tardi nel pomeriggio»",
-   "link": "https://www.alloradillo.com/un-racconto-di-grace-paley-da-piu-tardi-nel-pomeriggio/",
-   "data": "2024-12-12",
+   "id": 19180,
+   "titolo": "3 Poesie di GIORGIO VIGOLO (da I FANTASMI DI PIETRA)",
+   "link": "https://www.alloradillo.com/3-poesie-di-giorgio-vigolo-da-i-fantasmi-di-pietra/",
+   "data": "2021-12-25",
    "categorie": [
-    19,
-    33760,
-    2852
+    27
    ],
-   "estratto": "La nonna sedeva sulla sua seggiola.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2024/08/gracepaley.jpg",
-   "anni_fa": 2
-  },
-  {
-   "id": 19751,
-   "titolo": "CHIESA NATIVA AMERICANA E PEYOTISMO",
-   "link": "https://www.alloradillo.com/chiesa-nativa-americana-e-peyotismo/",
-   "data": "2022-12-14",
-   "categorie": [
-    29582
-   ],
-   "estratto": "La Chiesa nativa americana e il peyotismo: origini, riti, uso del peyote e diritti religiosi dei nativi negli Stati Uniti, in Canada e in Messico.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/peyote-lophophora-williamsii.jpg",
-   "anni_fa": 4
+   "estratto": "che in mille divieti ci lega.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2016/06/milano-colonne-s.lorenzo-andrea-giramundo-io-.jpg",
+   "anni_fa": 5
   },
   {
    "id": 19176,
@@ -1515,52 +1569,64 @@
    "anni_fa": 5
   },
   {
-   "id": 19168,
-   "titolo": "Caro compatriota, sono anche i tuoi soldi. (Da CRONORIFUGIO di Georgi Gospodinov)",
-   "link": "https://www.alloradillo.com/caro-patriota-sono-anche-i-tuoi-soldi-da-cronorifugio-di-georgi-gospodinov/",
-   "data": "2021-12-17",
+   "id": 18437,
+   "titolo": "L’ECCEZIONE E LA REGOLA – Bertolt Brecht #TEATRO",
+   "link": "https://www.alloradillo.com/leccezione-e-la-regola-bertolt-brecht-teatro/",
+   "data": "2020-12-27",
+   "categorie": [
+    15
+   ],
+   "estratto": "L'eccezione e la regola (Die Ausnahme und die Regel) è un'opera teatrale del drammaturgo tedesco Bertolt Brecht…",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/12/leccezione-e-la-regola-Brecht.jpg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18432,
+   "titolo": "I FIGLI DI BABBO NATALE – Italo Calvino",
+   "link": "https://www.alloradillo.com/i-figli-di-babbo-natale-italo-calvino/",
+   "data": "2020-12-26",
+   "categorie": [
+    3174
+   ],
+   "estratto": "Non c'è epoca dell'anno più gentile e buona, per il mondo dell'industria e del commercio…",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2017/10/o-PALLONCINI-570.jpg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18428,
+   "titolo": "Dopo tutto sarà facile capire – Nelo Risi (da Dentro la sostanza) #Poesia",
+   "link": "https://www.alloradillo.com/dopo-tutto-sara-facile-capire-nelo-risi-da-dentro-la-sostanza-poesia/",
+   "data": "2020-12-24",
+   "categorie": [
+    27
+   ],
+   "estratto": "Dopotutto sarà più facile capire che la poesia in sé non conta molto (ne posso fare tranquillamente…",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/12/edith-bruck-nelo-risi.jpeg",
+   "anni_fa": 6
+  },
+  {
+   "id": 18425,
+   "titolo": "Se tutto durasse in eterno, non ci sarebbe nulla di prezioso. GEORGI GOSPODINOV (da Fisica della malinconia)",
+   "link": "https://www.alloradillo.com/se-tutto-durasse-in-eterno-eternamente-non-ci-sarebbe-nulla-di-prezioso-georgi-gospodinov-da-fisica-della-malinconia/",
+   "data": "2020-12-23",
    "categorie": [
     2852
    ],
-   "estratto": "Guarda un po' dove va il mondo, disse una mattina Gaustin…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/gospodinov-giramundo-cronorifugio.jpg",
-   "anni_fa": 5
+   "estratto": "Il mondo è fatto in un certo modo da sembrare così evidente e indiscutibile.",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/06/fisica-della-malinconia.jpg",
+   "anni_fa": 6
   },
   {
-   "id": 19160,
-   "titolo": "E noi come #stronzi rimanemmo a guardare – PIF #CinemaItaliano",
-   "link": "https://www.alloradillo.com/e-noi-come-stronzi-rimanemmo-a-guardare-pif-cinemaitaliano/",
-   "data": "2021-12-12",
+   "id": 18421,
+   "titolo": "FOOD FOREST : l’Agricoltura naturale deve soppiantare quella chimica e fossile. Paolo Ermani",
+   "link": "https://www.alloradillo.com/food-forest-lagricoltura-naturale-deve-soppiantare-quella-chimica-e-fossile-paolo-ermani/",
+   "data": "2020-12-22",
    "categorie": [
-    8
+    29583
    ],
-   "estratto": "E noi come #stronzi rimanemmo a guardare è #CinemaItaliano #2021 diretto da #Pif e interpretato dalla bravissima…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/e-noi-come-stronzi-rimanemmo-a-guardare_pif_fabio-de-luigi_es5-e1635203884366.jpg",
-   "anni_fa": 5
-  },
-  {
-   "id": 19150,
-   "titolo": "Economia Circolare: un’opportunità da 100 miliardi di euro. Matteo Cavallito",
-   "link": "https://www.alloradillo.com/economia-circolare-unopportunita-da-100-miliardi-di-euro-matteo-cavallito/",
-   "data": "2021-12-12",
-   "categorie": [
-    19
-   ],
-   "estratto": "L’adozione di strategie manageriali per l’economia circolare può generare entro il 2030 un potenziale economico annuo da…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/fragonard-giovane-che-legge.jpg",
-   "anni_fa": 5
-  },
-  {
-   "id": 19147,
-   "titolo": "Ma ad un tratto si alzò Paolo e si fece un improvviso silenzio. MAKSIM GORKJI (da La Madre)",
-   "link": "https://www.alloradillo.com/ma-ad-un-tratto-si-alzo-paolo-e-si-fece-un-improvviso-silenzio-maksim-gorkji-da-la-madre/",
-   "data": "2021-12-12",
-   "categorie": [
-    2852
-   ],
-   "estratto": "Ma ad un tratto si alzò Paolo e si fece un improvviso silenzio.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2021/12/la-madre-massimo-gorkji.jpg",
-   "anni_fa": 5
+   "estratto": "I vari metodi e tecniche di agricoltura naturale che sono spuntati come funghi nel corso degli anni, tutti interessanti ed efficaci, rendono i sistemi di agricoltura chimica e fossile qualcosa di ancora più assurdo e anacronistico. Uno dei metodi più efficaci di agricoltura naturale in particolare, ",
+   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/12/food-forest.jpg",
+   "anni_fa": 6
   },
   {
    "id": 18418,
@@ -1585,78 +1651,6 @@
    "estratto": "Georgi Gospodinov è uno scrittore, poeta e drammaturgo con sede a Sofia, in Bulgaria.",
    "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/12/Georgi-Gospodinov.jpg",
    "anni_fa": 6
-  },
-  {
-   "id": 18413,
-   "titolo": "Sull’Amore – Kahlil Gibran",
-   "link": "https://www.alloradillo.com/sullamore-kahlil-gibran/",
-   "data": "2020-12-15",
-   "categorie": [
-    3124
-   ],
-   "estratto": "“Quando l'amore vi chiama, seguitelo.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2026/12/1380515_10152335544939148_1142433236_n-nc.jpg",
-   "anni_fa": 6
-  },
-  {
-   "id": 18410,
-   "titolo": "Lentamente, il poeta costruisce un cammino – André Frénaud",
-   "link": "https://www.alloradillo.com/lentamente-il-poeta-costruisce-un-cammino-andre-frenaud/",
-   "data": "2020-12-14",
-   "categorie": [
-    19
-   ],
-   "estratto": "Lentamente, e a volte febbrilmente e precipitandosi…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2015/06/11696750_10207429843124712_1515503963_n.jpg",
-   "anni_fa": 6
-  },
-  {
-   "id": 18407,
-   "titolo": "LETTERA – Poesia di Elsa Morante (da Alibi)",
-   "link": "https://www.alloradillo.com/lettera-poesia-di-elsa-morante-da-alibi/",
-   "data": "2020-12-14",
-   "categorie": [
-    27
-   ],
-   "estratto": "Tutto quel che t'appartiene, o che da te proviene, è ricco d'una grazia favolosa…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2020/09/elsa-morante.jpeg",
-   "anni_fa": 6
-  },
-  {
-   "id": 17519,
-   "titolo": "TRILOGIA DELLA CITTÀ DI K. – Agota Kristof #LIBRO",
-   "link": "https://www.alloradillo.com/trilogia-della-citta-di-k-agota-kristof-libro/",
-   "data": "2019-12-17",
-   "categorie": [
-    15
-   ],
-   "estratto": "Una donna e due bambini trascinano valigie di cartone lungo le strade di una Piccola Città…",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/12/cover-la-trilogia-della-città-di-k-1170x658.png",
-   "anni_fa": 7
-  },
-  {
-   "id": 17511,
-   "titolo": "OSTIA (Dedicata a Pier Paolo Pasolini) – Ottavio Fatica #Poesia",
-   "link": "https://www.alloradillo.com/ostia-dedicata-a-pier-paolo-pasolini-ottavio-fatica-poesia/",
-   "data": "2019-12-14",
-   "categorie": [
-    27
-   ],
-   "estratto": "OSTIA – Dedicata a Pier Paolo Pasolini La Trinità nel nome?",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2019/12/Pasolini-roma.png",
-   "anni_fa": 7
-  },
-  {
-   "id": 17502,
-   "titolo": "CRESCERE – Rossella Tempesta #Poesia",
-   "link": "https://www.alloradillo.com/crescere-rossella-tempesta-poesia/",
-   "data": "2019-12-12",
-   "categorie": [
-    27
-   ],
-   "estratto": "In «Crescere» Rossella Tempesta mette accanto la crescita di un figlio e quella di chi lo guarda, tra dolore e bellezza.",
-   "immagine": "https://www.alloradillo.com/wp-content/uploads/2017/08/bambino-piedi-nudi-orfano-guerra-povero-bimbo.jpg",
-   "anni_fa": 7
   }
  ],
  "video": [
