@@ -1,0 +1,56 @@
+[
+ {
+  "riga": 0,
+  "testo": "Un quadretto rubato. Tre clienti. Nessuno mente.",
+  "inizio": 0.0,
+  "fine": 4.309
+ },
+ {
+  "riga": 2,
+  "testo": "Alle dieci e cinque, sparito dal banco di Ciro. È uno dei tre.",
+  "inizio": 5.061,
+  "fine": 9.375
+ },
+ {
+  "riga": 4,
+  "testo": "Il ladro era al banco. Il bar è a dieci passi.",
+  "inizio": 10.063,
+  "fine": 14.708
+ },
+ {
+  "riga": 6,
+  "testo": "Aldo: alle dieci in punto ero al bar.",
+  "inizio": 15.519,
+  "fine": 18.471
+ },
+ {
+  "riga": 8,
+  "testo": "Bea: dalle dieci alle dieci e un quarto sono rimasta seduta al bar.",
+  "inizio": 19.181,
+  "fine": 23.194
+ },
+ {
+  "riga": 10,
+  "testo": "Elio: alle dieci e cinque ero al bar a pagare il caffè.",
+  "inizio": 23.956,
+  "fine": 29.305
+ },
+ {
+  "riga": 12,
+  "testo": "Bea ed Elio, alle dieci e cinque, erano al bar.",
+  "inizio": 33.557,
+  "fine": 36.694
+ },
+ {
+  "riga": 13,
+  "testo": "Aldo parla solo delle dieci: bastano dieci passi. Solo lui può essere al banco.",
+  "inizio": 36.694,
+  "fine": 41.658
+ },
+ {
+  "riga": 15,
+  "testo": "Ne hai altri cinquantanove, tra Roma, Firenze e Venezia. Seguici e prova a battere Tobia.",
+  "inizio": 42.631,
+  "fine": 49.41
+ }
+]
