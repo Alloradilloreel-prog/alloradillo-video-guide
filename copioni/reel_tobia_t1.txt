@@ -1,0 +1,18 @@
+# Reel Tobia T1 «Chi ha rubato il quadretto?» – v10 20/12/2026 (Fabbrica video). Una riga = una scena.
+# Q-01 e controllo automatico: rubriche/fabbrica_video/reel_tobia_v10.md (agenti-gemini).
+Un quadretto rubato. Tre clienti. Nessuno mente.
+[pausa 0.4]
+Alle dieci e cinque, sparito dal banco di Ciro. È uno dei tre.
+[pausa 0.4]
+Il ladro era al banco. Il bar è a dieci passi.
+[pausa 0.5]
+Aldo: alle dieci in punto ero al bar.
+[pausa 0.4]
+Bea: dalle dieci alle dieci e un quarto sono rimasta seduta al bar.
+[pausa 0.4]
+Elio: alle dieci e cinque ero al bar a pagare il caffè.
+[pausa 4.0]
+Bea ed Elio, alle dieci e cinque, erano al bar.
+Aldo parla solo delle dieci: bastano dieci passi. Solo lui può essere al banco.
+[pausa 0.6]
+Ne hai altri cinquantanove, tra Roma, Firenze e Venezia. Seguici e prova a battere Tobia.
