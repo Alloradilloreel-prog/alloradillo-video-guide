@@ -1,8 +1,8 @@
 {
- "secondi_caricamento": 7,
- "secondi_generazione": 105,
- "secondi_audio": 8.9,
- "rapporto_calcolo_audio": 11.41,
+ "secondi_caricamento": 8,
+ "secondi_generazione": 41,
+ "secondi_audio": 7.3,
+ "rapporto_calcolo_audio": 5.47,
  "riferimento": "voce/rif2_R3.wav",
  "esagerazione": 0.65,
  "cfg": 0.35,
@@ -11,8 +11,8 @@
  "blocco": 260,
  "seme": 42,
  "candidati": 1,
- "blocchi_riusati": 0,
- "blocchi_totali": 4,
+ "blocchi_riusati": 1,
+ "blocchi_totali": 2,
  "rifinitura": true,
  "voti": []
 }

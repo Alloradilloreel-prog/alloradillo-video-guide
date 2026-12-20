@@ -1,26 +1,14 @@
 [
  {
   "riga": 0,
-  "testo": "La soluzione?",
+  "testo": "La soluzione? Eh no, non te la dico io!",
   "inizio": 0.0,
-  "fine": 1.104
+  "fine": 4.823
  },
  {
   "riga": 2,
-  "testo": "Eh no, non te la dico io!",
-  "inizio": 1.868,
-  "fine": 3.759
- },
- {
-  "riga": 4,
   "testo": "È nel libro...",
-  "inizio": 4.383,
-  "fine": 6.116
- },
- {
-  "riga": 6,
-  "testo": "insieme ad altri cinquantanove casi.",
-  "inizio": 6.829,
-  "fine": 8.938
+  "inizio": 5.519,
+  "fine": 7.251
  }
 ]
