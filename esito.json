@@ -1,0 +1,17 @@
+[
+ {
+  "id": "n7_ig",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "n7_yt",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "elio",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ }
+]
