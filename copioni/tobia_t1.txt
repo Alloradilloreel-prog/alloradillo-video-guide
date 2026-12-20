@@ -1,9 +1,6 @@
 # Reel Tobia T1 – battuta di Tobia con la voce del canale (Andrea 20/12: «a Tobia usa la mia con giusta intonazione»)
-# Tono: complice, furbo, sorride; domanda vera, «Eh no» ridendo, pausa ai puntini.
-La soluzione?
-[pausa 0.35]
-Eh no, non te la dico io!
+# v2 (Andrea 20/12 22:55): «La soluzione?» usciva ovattata da sola: ora è generata nello stesso blocco della frase dopo.
+# Tobia si ferma a «È nel libro…» (Andrea: «altri 59» solo in grafica).
+La soluzione? Eh no, non te la dico io!
 [pausa 0.3]
 È nel libro...
-[pausa 0.4]
-insieme ad altri cinquantanove casi.

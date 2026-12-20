@@ -1,0 +1,37 @@
+"""Voci recitate con Gemini TTS (chiave GRATUITA GEMINI_API_KEY) – Fabbrica video 20/12/2026.
+Andrea 20/12: pause giuste secondo la punteggiatura, testimoni che si giustificano (uno arrabbiato, uno impaurito).
+copione.json: {"pezzi":[{"id":"aldo","voce":"Charon","stile":"arrabbiato, offeso","testo":"..."}]}
+Mai la chiave a schermo o nei file. Uscite: id.wav (24 kHz mono) + esito.json."""
+import base64, json, os, sys, time, urllib.request, urllib.error, wave
+
+KEY = os.environ["GEMINI_API_KEY"]
+MODELLI = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
+cop = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+esito = []
+for p in cop["pezzi"]:
+    prompt = f"Leggi in italiano, {p['stile']}. Rispetta le pause della punteggiatura (virgole brevi, puntini lunghi). Testo: {p['testo']}"
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}
+    ok = False
+    for m in MODELLI:
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
+        for tentativo in range(3):
+            try:
+                r = json.load(urllib.request.urlopen(req, timeout=120))
+                b = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                with wave.open(f"{out}/{p['id']}.wav", "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b)
+                esito.append({"id": p["id"], "modello": m, "ok": True}); ok = True; break
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode()[:300]
+                esito.append({"id": p["id"], "modello": m, "errore": e.code, "msg": msg})
+                if e.code == 429: time.sleep(25); continue
+                break
+            except Exception as e:
+                esito.append({"id": p["id"], "modello": m, "errore": str(e)[:200]}); break
+        if ok: break
+    print(p["id"], "ok" if ok else "NO")
+    time.sleep(7)
+json.dump(esito, open(f"{out}/esito.json", "w"), ensure_ascii=False, indent=1)
