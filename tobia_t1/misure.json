@@ -1,0 +1,18 @@
+{
+ "secondi_caricamento": 7,
+ "secondi_generazione": 105,
+ "secondi_audio": 8.9,
+ "rapporto_calcolo_audio": 11.41,
+ "riferimento": "voce/rif2_R3.wav",
+ "esagerazione": 0.65,
+ "cfg": 0.35,
+ "temperatura": 0.8,
+ "velocita": 1.03,
+ "blocco": 260,
+ "seme": 42,
+ "candidati": 1,
+ "blocchi_riusati": 0,
+ "blocchi_totali": 4,
+ "rifinitura": true,
+ "voti": []
+}
