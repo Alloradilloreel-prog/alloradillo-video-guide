@@ -2,24 +2,28 @@
 import sys,os,glob; sys.path.insert(0,'/home/claude/alloradillo-video-guide/monta/motore_short'); from base import *; import cv2
 Q=sys.argv[1]; W,H=1080,1920; R=np.random.default_rng(9)
 if Q=='a':
-    DUR=19.6; NOME='russa'; SAT=.55
+    DUR=19.8; NOME='russa'; SAT=.55
     TAG=[(0,'CAM 04  SALA 7')]; ORA0=3*3600+12*60+7; DATA='SAB 19-12-2026'; VERO='ANIMAZIONE'
-    CAP=[(0,1.8,'Guarda gli occhi…'),(1.8,5.8,'Il custode russa'),(6.9,10.2,'Ecco perché fa così!'),(11.0,13.5,'«Chi è là?»'),(14.4,16.3,'In realtà non urla'),(16.3,18.6,'Sente l\'urlo della natura')]
-    ZOOM=[(0,1.8),(6.0,10.4),(12.4,13.6),(14.4,18.6)]; TG=[]
+    Z='L\'URLO'; U='IL CUSTODE'
+    CAP=[(0,1.8,'Non mi fa dormire…',Z),(1.8,3.9,'Tutte le notti. Tutte.',Z),(3.9,5.95,'E lo pagano pure.',Z),(6.0,7.7,'Basta. Non lo reggo più!',Z),(7.7,10.3,'Aaah… silenzio.',Z),(10.9,12.3,'«Chi è là?!»',U),(12.4,14.3,'Fermo immobile. Sono solo un quadro.',Z),(14.4,16.5,'Da 130 anni dite che urlo.',Z),(16.5,18.6,'Io? Mi tappo le orecchie!',Z),(18.6,19.8,'Ecco. Ricomincia.',Z)]
+    ZOOM=[(0,1.8),(6.0,10.4),(12.4,13.6),(14.4,18.6)]; TG=[6.38]
     PP=list(range(84,103)); PP=PP+PP[::-1]
     def MAP(n): 
         if n<18: return n+26
         if n<44: return n-18
         if 144<=n<186: return PP[(n-144)%len(PP)]
         return min(n+(0 if n<186 else 2),199)
-    RONF=[(2.1,.6),(4.3,.75),(5.05,.9)]
+    RONF=[(1.95,.7),(4.05,.8),(5.15,.95),(18.7,.8)]
 else:
-    DUR=27.4; NOME='furto1911'; SAT=.45; X=.5
+    DUR=30.2; NOME='furto1911'; SAT=.45; X=.5; W_=lambda t:t+.6 if t>8.3 else t
     TAG=[(0,'CAM 01  SALA DELLA GIOCONDA'),(6.4-X,'CAM 02  SCALETTA'),(18.6-X,'CAM 01  SALA DELLA GIOCONDA')]; ORA0=7*3600+21*60; DATA='LUN 21-08-1911'; VERO='RICOSTRUZIONE ANIMATA'
-    CAP=[(a-X if a else 0,b-X,c) for a,b,c in [(0,2.4,'1911: il ladro della Gioconda'),(2.4,4.4,'Il museo è chiuso'),(4.4,6.4,'Nessuno lo ferma'),(6.4,8.0,'Lascia lì vetro e cornice'),(8.0,9.5,'Il quadro? Sotto il camice, si dice'),(9.5,11.8,'Ma la porta è chiusa'),(11.8,14.2,'Smonta il pomello. Niente'),(14.2,16.3,'Arriva l\'idraulico del museo…'),(16.3,18.6,'…e gli apre la porta!'),(18.6,20.9,'Martedì: il muro è vuoto'),(20.9,23.3,'Il custode: «Sarà dal fotografo»'),(23.3,25.5,'Se ne accorsero dopo più di 24 ore'),(25.5,27.9,'Ritrovata a Firenze nel 1913')]]
-    ZOOM=[]; TG=[6.4-X,8.05-X,8.86-X,18.6-X,25.5-X]; RONF=[]
+    Z='LA GIOCONDA'; U='IL CUSTODE'
+    CAP=[(0,1.8,'Lunedì. Finalmente sola.',Z),(1.8,3.7,'Ehi! Giù le mani!',Z),(3.7,5.9,'Mi porta via… e nessuno dice niente?',Z),(5.9,7.5,'Addio, cornice mia.',Z),(7.5,9.0,'Sotto il camice?! Almeno è pulito?',Z),(9.0,11.3,'Ah! La porta è chiusa. Ben ti sta.',Z),(11.3,13.6,'Ha smontato il pomello. Un genio.',Z),(13.6,15.8,'Arriva qualcuno! Sono salva!',Z),(15.9,18.1,'…Gli ha aperto. Grazie tante, eh.',Z),(18.1,20.1,'Martedì. Se ne saranno accorti?',Z),(20.2,22.5,'«Tranquillo, sarà dal fotografo.»',U),(22.6,24.9,'DAL FOTOGRAFO?!',Z),(25.0,27.2,'Mi hanno ritrovata dopo due anni.',Z),(27.2,29.6,'E ancora mi chiedete perché sorrido.',Z)]
+    CAP=[(W_(a),W_(b),c,d) for a,b,c,d in CAP]; TAG=[(W_(a),b) for a,b in TAG]
+    ZOOM=[]; TG=[5.9,7.38,W_(8.36),W_(18.1),W_(25.0)]; RONF=[]
     def MAP(n):
         if n<12: return 8+n*9//12
+        if n>=83: n=83 if n<89 else n-6
         n+=5
         if 80<=n<85: return 85
         if n>=255: return 0
@@ -39,6 +43,13 @@ def quadro(n):
     a=cv2.LUT(a,b.T.reshape(1,256,3) if 0 else np.dstack([b[0],b[1],b[2]]).reshape(1,256,3))
     a=cv2.remap(a,MX,MY,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     a=cv2.multiply(a,VIG,scale=1/255.); a=cv2.multiply(a,RIGHE,scale=1/255.); _c[n]=a; return a
+def bil(c,s,z,mw,ff):
+    L=wrap(c,s,z,mw,ff); n=len(L)
+    while n>1 and mw>300:
+        mw-=20; M=wrap(c,s,z,mw,ff)
+        if len(M)>n: break
+        L=M
+    return L
 def draw(c,t,W_,H_):
     n=int(t*10+1e-6); a=quadro(n); i=int(t*30)
     g=GR[(i*7)%12]; a=cv2.addWeighted(a,1,cv2.merge([g,g,g]),1,-128)
@@ -51,8 +62,8 @@ def draw(c,t,W_,H_):
     b=np.dstack([a,np.full((H,W),255,np.uint8)]); sf=C.ImageSurface.create_for_data(bytearray(b.tobytes()),C.FORMAT_RGB24,W,H); c.set_source_surface(sf,0,0); c.paint()
     M='DejaVu Sans Mono'; tg=[x for x in TAG if x[0]<=t][-1][1]; o=int(ORA0+t*(1 if Q=='a' else 1)); da=DATA
     if Q=='b':
-        if t>=25.0: da='GENNAIO 1914'; o=None
-        elif t>=18.1: da='MAR 22-08-1911'; o=int(9*3600+4*60+t-18.1)
+        if t>=25.6: da='GENNAIO 1914'; o=None
+        elif t>=18.7: da='MAR 22-08-1911'; o=int(9*3600+4*60+t-18.7)
         elif t>=5.9: o=int(7*3600+29*60+t)
     f=lambda s,x,y,z,al='l',h='#ffffff':txt(c,s,x,y,z,h,f=M,al=al,st='#101010',sw=5)
     f(tg,60,196,34); f(da+('' if o is None else '  %02d:%02d:%02d'%(o//3600,o//60%60,o%60)),60,244,34)
@@ -60,16 +71,18 @@ def draw(c,t,W_,H_):
     f('REC',928,196,34)
     if any(x<=t<y for x,y in ZOOM): f('ZOOM x4',60,292,34)
     f(VERO,60,1490,28); firma(c,W,60,86)
-    if Q=='a' and 14.4<=t<18.6: f('British Museum, 2019',540,560,34,'c')
     for x,g_ in RONF:
-        if x<=t<x+1.15:
+        if x<=t<x+1.15 and not 5.98<=t<18:
             u=(t-x)/1.15; c.save(); c.translate(330+70*u,900-120*u); c.rotate(-.12+.06*math.sin(t*9)); txt(c,'RONF',0,0,62+34*g_*min(1,u*3),'#ffffff',st='#14161f',sw=16,a=min(1,(1-u)*4)); c.restore()
-    for x,y,s in CAP:
+    for x,y,s,chi in CAP:
         if x<=t<y:
-            z=76; L=wrap(c,s,z,900); p=.9+.1*back((t-x)/.14); c.save(); c.translate(540,400); c.scale(p,p)
-            for j,l in enumerate(L):
-                font(c,'Inter ExtraBold',z); w=wid(c,l); yb=(j-(len(L)-1)/2)*98; rr(c,-w/2-26,yb-50,w+52,99,16); col(c,'#ffffff'); c.fill()
-            for j,l in enumerate(L): txt(c,l,0,(j-(len(L)-1)/2)*98+27,z,'#14161f')
+            z=78; urlo=s.isupper(); z=104 if urlo else z; ff='Fraunces'; L=bil(c,s,z,880,ff); lh=z*1.2; h=len(L)*lh+52; w=max(wid(c,l) for l in L)+84 if font(c,ff,z) is None else 0
+            p=.86+.14*back((t-x)/.16); sh=9*math.sin(t*70)*max(0,1-(t-x)/.7) if urlo else 0
+            scuro=chi==U; bg,fg='#1f2430' if scuro else '#fff3d9','#ffffff' if scuro else '#2a1a12'
+            c.save(); c.translate(540+sh,345); c.scale(p,p); rr(c,-w/2,0,w,h,34); col(c,bg); c.fill()
+            k=-1 if scuro and Q=='a' else 1; c.move_to(70*k,h-4); c.line_to(130*k,h+42); c.line_to(140*k,h-4); c.close_path(); col(c,bg); c.fill()
+            font(c,'Inter ExtraBold',32); tw=wid(c,chi)+40; rr(c,-w/2+26,-34,tw,56,28); col(c,'#c8402f' if not scuro else '#6b7488'); c.fill(); txt(c,chi,-w/2+46,6,32,'#ffffff',al='l')
+            for j,l in enumerate(L): txt(c,l,0,26+lh*(j+.76),z,fg,f=ff)
             c.restore()
 # ---- suoni
 N=int(DUR*SR); A=np.zeros(N,np.float32); rn=R
@@ -89,28 +102,30 @@ def metal(f=1900): t=np.arange(int(.5*SR))/SR; return (sum(np.sin(2*np.pi*f*q*t)
 def cigolio(d): t=np.arange(int(d*SR))/SR; f=310+120*np.sin(t*5)+25*np.sin(t*47); p=np.cumsum(f)/SR; return (np.sign(np.sin(2*np.pi*p))*.25*np.sin(np.pi*t/d)**.7*(.6+.4*np.sin(2*np.pi*23*t))).astype(np.float32)
 def bip(): t=np.arange(int(.09*SR))/SR; return (.25*np.sin(2*np.pi*1250*t)).astype(np.float32)
 def fruscio(d): x=bp(rum(d),700,5000); return x/np.abs(x).max()*np.sin(np.linspace(0,np.pi,len(x)))**1.5
-A+=lp(rum(DUR),180)*.05+rum(DUR)*.0025+.006*np.sin(2*np.pi*50*np.arange(N)/SR).astype(np.float32); metti(.0,bip(),.6)
+def ronfa(f):
+    d=1.0; t=np.arange(int(d*SR))/SR; fr=62+14*np.sin(np.pi*t/d); ph=np.cumsum(fr)/SR; x=sum(np.sin(2*np.pi*ph*k)/k**.8 for k in range(1,9)); am=.55+.45*np.sin(2*np.pi*np.cumsum(21+4*np.sin(t*4))/SR); x=lp((x*am).astype(np.float32),650); x/=np.abs(x).max(); return (x*np.sin(np.pi*t/d)**1.3*f).astype(np.float32)
+def nota(f0,d=.5,g=.3): t=np.arange(int(d*SR))/SR; return (g*(np.sin(2*np.pi*f0*t)+.4*np.sin(4*np.pi*f0*t))*np.exp(-t*7)).astype(np.float32)
+PAUSE=[]
 if Q=='a':
-    for t0,f in ((.25,.7),(2.1,.6),(4.3,.75),(6.9,1.),(9.0,1.),(14.0,.7),(16.2,.7),(18.3,.6)): metti(t0,russata(f),.95); metti(t0+1.15 if t0!=4.3 else 5.6,fischio(f),.6)
-    metti(5.05,russata(.95),.95)
-    for t0 in(1.8,6.0,10.4,12.4,13.6,14.4,18.6): metti(t0,bip(),.7)
-    metti(6.5,sfx('whoosh'),1.4); metti(6.85,legno(240),.35); metti(10.75,legno(130),.6); metti(11.15,metal(2600)[:4000],.5); metti(18.9,sfx('whoosh'),.8)
+    for t0,g in ((.35,.6),(1.95,.75),(4.15,.85),(5.2,.95),(6.25,1.),(18.65,.85)): metti(t0,ronfa(g),.8)
+    metti(6.85,sfx('pop'),1.); metti(10.75,sfx('pop'),.8); PAUSE=[(10.45,12.35)]; metti(12.45,nota(880,.6),.5)
 else:
-    _m=metti
-    def metti(t,x,g=1.): _m(max(0,t-.5),x,g)
-    def passi(a,b,p=.42,g=.5):
-        while a<b: metti(a,passo(),g*(.85+.3*rn.random())); a+=p
-    passi(.05,1.7); metti(2.5,legno(210),.35); metti(2.95,metal(900),.12); metti(3.1,legno(150),.5); passi(4.1,6.3,.38); metti(6.4,bip(),.7)
-    metti(7.35,legno(120),.6); metti(7.4,metal(3100),.10); metti(8.5,fruscio(.7),.22)
-    for x in(9.8,9.95,10.1,10.3,10.45,10.6,10.8): metti(x,legno(140),.5); metti(x,metal(1500),.08)
-    for x in(11.1,11.35,11.6,11.85): metti(x,metal(2300)[:5000],.10)
-    metti(12.0,sfx('pop'),.9); metti(12.1,metal(1700),.28)
-    passi(14.0,15.5,.44,.6)
-    for x in(16.0,16.2,16.35,16.5): metti(x,metal(2100)[:6000],.12)
-    metti(16.6,legno(190),.5); metti(16.65,cigolio(.75),.32); metti(17.6,sfx('ding'),1.0); passi(17.35,18.5,.3,.55); metti(18.6,bip(),.7); passi(18.7,20.4,.42); metti(21.0,sfx('pop'),.7); metti(22.0,fruscio(.35),.12); metti(23.3,sfx('thud'),.7); metti(25.5,sfx('ding'),1.1); metti(8.05,bip(),.6); metti(8.86,bip(),.6)
+    metti(2.4,sfx('pop'),.8); metti(12.05,sfx('pop'),1.); metti(16.7,sfx('thud'),.6); metti(17.7,sfx('ding'),1.2); PAUSE=[(16.35,17.6),(22.95,23.9)]; metti(23.2,sfx('thud'),1.1); metti(25.6,sfx('ding'),1.)
+def musica(path,ss,out):
+    r=subprocess.run(['ffmpeg','-v','error','-stream_loop','-1','-ss',str(ss),'-t',str(DUR),'-i',path,'-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True,check=True)
+    m=np.frombuffer(r.stdout,np.float32).reshape(-1,2)[:N].copy(); m=np.pad(m,((0,N-len(m)),(0,0))); m*=.11/np.sqrt(np.mean(m**2)); g=np.ones(N,np.float32); f=int(.12*SR)
+    for a_,b_ in PAUSE: i,j=int(a_*SR),int(b_*SR); g[i:j]=0; g[i-f:i]=np.linspace(1,0,f); g[j:j+f//3]=np.linspace(0,1,f//3)
+    env=np.abs(A); k=int(.12*SR); cs=np.cumsum(np.pad(env,(k,0))); env=(cs[k:]-cs[:-k])/k; g*=1-.45*np.clip(env/.06,0,1)
+    f=int(.35*SR); g[-f:]*=np.linspace(1,.2,f); y=m*g[:,None]+A[:,None]*.75; y.astype(np.float32).tofile('t.raw')
+    subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','2','-i','t.raw','-af','loudnorm=I=-14:TP=-2:LRA=7,alimiter=limit=.75:level=false','-ar','48000',out],check=True)
+RY='/home/claude/reel-alloradillo/brani_yt/'; RM='/home/claude/reel-alloradillo/brani/'
+YT,ME=((RY+'Candy Apple Town.mp3',0),(RM+'sitcom.m4a',16.5)) if Q=='a' else ((RY+'Evil Bodega.mp3',7.5),(RM+'quirky_bossa_vocals.m4a',0))
 if sys.argv[2]=='s': stills(draw,[float(x) for x in sys.argv[3:]],W,H,'p.jpg',.3)
 else:
-    A.tofile(NOME+'.raw'); subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','1','-i',NOME+'.raw','-af','acompressor=threshold=-22dB:ratio=3:attack=5:release=120,loudnorm=I=-13:TP=-1.5:LRA=7,volume=2.5dB,alimiter=limit=.84:level=false','-ar','48000','-ac','2',NOME+'.wav'],check=True)
+    A.astype(np.float32).tofile('t.raw'); subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','1','-i','t.raw','-ac','2',NOME+'_effetti.wav'],check=True)
+    musica(*YT,NOME+'.wav'); musica(*ME,NOME+'_meta.wav')
     _P=subprocess.Popen
     def P(a,**k): return _P([('27' if x=='19' else x) for x in a[:-1]]+(['-maxrate','9M','-bufsize','14M'] if 'rawvideo' in a else [])+a[-1:],**k)
     subprocess.Popen=P; render(draw,DUR,W,H,NOME+'_v.mp4',NOME+'.wav')
+
+    for k in('_meta','_effetti'): subprocess.run(['ffmpeg','-v','error','-y','-i',NOME+'_v.mp4','-i',NOME+k+'.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-ar','44100' if k=='_meta' else '48000','-b:a','192k','-shortest','-movflags','+faststart',NOME+k+'.mp4'],check=True)
