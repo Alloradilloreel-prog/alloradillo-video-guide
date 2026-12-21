@@ -4,7 +4,7 @@ def cl(x,a=0.,b=1.): return max(a,min(b,x))
 def ease(x): x=cl(x); return x*x*(3-2*x)
 def out(x): x=cl(x); return 1-(1-x)**3
 def back(x):
-    x=cl(x); c=1.9; return 1+(c+1)*(x-1)**3+c*(x-1)**2
+    x=cl(x); c=1.9; return max(.02,1+(c+1)*(x-1)**3+c*(x-1)**2)
 def lerp(a,b,t): return a+(b-a)*t
 def rgb(h): h=h.lstrip('#'); return tuple(int(h[i:i+2],16)/255 for i in (0,2,4))
 def col(c,h,a=1.): c.set_source_rgba(*(rgb(h) if isinstance(h,str) else h),a)
