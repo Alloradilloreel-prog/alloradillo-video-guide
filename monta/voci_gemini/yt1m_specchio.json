@@ -1,0 +1,29 @@
+{
+ "nota": "Short YouTube 21/12/2026 – Il ladro nello specchio (enigma originale nostro)",
+ "pezzi": [
+  {
+   "id": "narr",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da video breve, attacco deciso già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo; tono da giallo, misterioso ma giocoso",
+   "testo": "Il quadro rubato è già in questa immagine. Lo vedi?\nTre sospettati, una stanza. Nessuno è uscito.\nHai cinque secondi. E non guardare le facce.\nGuarda lo specchio!\nIl cameriere lo tiene dietro la schiena. Dal primo secondo.\nMa in questa stanza c'è un'altra cosa che non torna. E questa, non te la dico."
+  },
+  {
+   "id": "contessa",
+   "voce": "Leda",
+   "stile": "contessa anziana e teatrale, offesa e indignata",
+   "testo": "Io? Io ero al pianoforte!"
+  },
+  {
+   "id": "cameriere",
+   "voce": "Puck",
+   "stile": "giovane cameriere nervoso, troppo gentile, che nasconde qualcosa",
+   "testo": "Io, ehm... avevo le mani occupate."
+  },
+  {
+   "id": "collezionista",
+   "voce": "Charon",
+   "stile": "collezionista ricco, annoiato e sprezzante",
+   "testo": "Un furto? Che cattivo gusto."
+  }
+ ]
+}
