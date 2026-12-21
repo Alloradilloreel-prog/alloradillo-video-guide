@@ -1,0 +1,53 @@
+{
+ "nota": "Fabbrica reel società 20/12/2026: voce del reel Da non crederci Liechtenstein (OK voce di Andrea in chat 20/12 23:2x)",
+ "pezzi": [
+  {
+   "id": "s0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce",
+   "testo": "La Svizzera invase per sbaglio il Liechtenstein... Che non se ne accorse."
+  },
+  {
+   "id": "s1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, atmosfera notturna",
+   "testo": "Notte, pioggia, marzo 2007: centosettanta soldati svizzeri in esercitazione sbagliano strada."
+  },
+  {
+   "id": "s2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Lì il confine non è segnato da niente."
+  },
+  {
+   "id": "s3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, sorpresa trattenuta",
+   "testo": "Se ne accorgono dopo più di un chilometro e mezzo. E tornano indietro."
+  },
+  {
+   "id": "s4a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "A Vaduz nessuno li aveva visti. La portavoce del governo:"
+  },
+  {
+   "id": "s4b",
+   "voce": "Leda",
+   "stile": "donna adulta, portavoce di governo, tono calmo e un po' imbarazzato, quasi divertita, con una breve esitazione",
+   "testo": "Nessuno se n'era davvero accorto."
+  },
+  {
+   "id": "s5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, spiegazione chiara e divertita",
+   "testo": "Il motivo di tanta calma: il Liechtenstein non ha un esercito dal 1868."
+  },
+  {
+   "id": "s6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, colpo di scena finale, sorniona",
+   "testo": "E nel 1992 era già successo: reclute svizzere mandate a montare un posto di osservazione a Triesenberg... Che è nel Liechtenstein."
+  }
+ ]
+}
