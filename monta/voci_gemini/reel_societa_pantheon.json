@@ -1,0 +1,53 @@
+{
+ "nota": "Fabbrica reel società 21/12/2026 giro 12: voce del reel Fuori norma Pantheon (P14, fatti da magazzino Fuori norma verificato)",
+ "pezzi": [
+  {
+   "id": "s0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce, un filo di mistero",
+   "testo": "Questa cupola ha un record che nessuno, in diciannove secoli, è riuscito a toglierle."
+  },
+  {
+   "id": "s1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, tono da guida appassionata",
+   "testo": "Il Pantheon di Roma, rifatto sotto l'imperatore Adriano tra il centodiciotto e il centoventicinque dopo Cristo."
+  },
+  {
+   "id": "s2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, scandisce i numeri con gusto",
+   "testo": "La sala è larga quarantatré metri e trenta. E alta altrettanto."
+  },
+  {
+   "id": "s3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, stupore sorridente",
+   "testo": "Dentro ci starebbe una palla perfetta."
+  },
+  {
+   "id": "s4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, rivela il record con orgoglio, poi spiega semplice",
+   "testo": "Il record: è la cupola in calcestruzzo non armato più grande del mondo. Cioè senza ferro dentro."
+  },
+  {
+   "id": "s5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, complice, svela un trucco",
+   "testo": "Il trucco dei Romani: salendo, materiali sempre più leggeri. In cima, la pomice."
+  },
+  {
+   "id": "s6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, sottovoce, meravigliata",
+   "testo": "Attorno all'oculo, il buco in cima, il guscio è spesso solo un metro e venti."
+  },
+  {
+   "id": "s7",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica e meravigliata, ritmo vivace ma chiaro, da racconto di un primato incredibile ma vero; pause brevi alle virgole e lunghe ai punti, chiusura forte, fiera e sorniona",
+   "testo": "Per più di mille anni è stata la cupola più grande del mondo. E ancora oggi nessuna cupola senza ferro dentro è più grande."
+  }
+ ]
+}
