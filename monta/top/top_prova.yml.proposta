@@ -1,0 +1,46 @@
+name: Livello TOP – prova (LivePortrait + camera 3D)
+# Fabbrica video 21/12/2026 (decisione di Andrea 20/12, avviso Regia 20/12 23:19 punto 4): livello TOP gratis nel repo pubblico.
+# Prova piccola: (1) camera 3D con Depth Anything V2 sulla vignetta R02; (2) Tobia che si muove/parla con LivePortrait (CPU).
+# Parte quando cambia monta/top/prova.txt; i risultati vanno sul ramo top-prova (non su main).
+on:
+  push:
+    branches: [main]
+    paths: ['monta/top/prova.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  top:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - name: Strumenti
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers<4.50" opencv-python-headless pillow numpy huggingface_hub
+          mkdir -p /tmp/o
+      - name: Camera 3D (vignetta R02)
+        continue-on-error: true
+        run: |
+          python3 monta/top/profondita.py monta/top/ingressi/vignetta_R02.jpg /tmp/o/profondita_R02.png
+          python3 monta/top/parallasse.py monta/top/ingressi/vignetta_R02.jpg /tmp/o/profondita_R02.png /tmp/o/camera3d_R02.mp4 4 entrambi
+      - name: LivePortrait (Tobia)
+        continue-on-error: true
+        run: |
+          git clone -q --depth 1 https://github.com/KwaiVGI/LivePortrait /tmp/lp
+          cd /tmp/lp
+          grep -v -i -E "^torch|onnxruntime-gpu|^gradio" requirements_base.txt > /tmp/req.txt || true
+          pip install -q -r /tmp/req.txt onnxruntime 2>&1 | tail -3
+          huggingface-cli download KwaiVGI/LivePortrait --local-dir pretrained_weights --exclude "*.git*" "README.md" "docs" >/dev/null
+          python3 inference.py --help | grep -i -E "cpu|device" || true
+          python3 inference.py -s $GITHUB_WORKSPACE/monta/top/ingressi/tobia_volto.jpg -d assets/examples/driving/d0.mp4 -o /tmp/lpo --flag_force_cpu 2>&1 | tail -25
+          ls -la /tmp/lpo || true
+          cp /tmp/lpo/*.mp4 /tmp/o/ 2>/dev/null || true
+      - name: Salva sul ramo top-prova
+        if: always()
+        run: |
+          cd /tmp/o && ls -la && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "top: prova" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/top-prova
