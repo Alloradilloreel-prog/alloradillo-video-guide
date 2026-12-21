@@ -1,0 +1,9 @@
+# Motore Short (animazioni mute e parlate) – 21/12/2026
+Preparazione: `pip install --break-system-packages cairocffi`; font Inter e Fraunces, ffmpeg, numpy, opencv.
+Musica: SOLO `reel-alloradillo/brani_yt/` (Raccolta audio YouTube). Percorso con la variabile `BRANI=/percorso/brani_yt`.
+- `base.py`: disegno, testi, sottotitoli, effetti sonori, voce (classe Voce), mix a -14 LUFS, render, provini.
+- `personaggi.py`: l'omino (testa, corpo), rospo, diavolo, farfalla, nuvola.
+- `com.py`: sfondo, titolo, `fai(nome, draw, durata, effetti, brano, inizio_brano, istanti)`.
+- `esempi/`: i video del 21-22/12. Uso: `PYTHONPATH=.. python3 trova.py s` (provini) e `... r` (video finale NOME_v.mp4).
+Per i video parlati (specchio, baarle, te) servono i file voce del ramo `voci-NOME` di questo repo: i percorsi in testa ai file sono da adattare.
+Zone libere: niente testo sotto y 1540 né oltre x 950 (bolle e titoli lunghi); logo piccolo in alto a sinistra.
