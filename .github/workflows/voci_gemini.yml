@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       copione: { description: 'monta/voci_gemini/NOME.json', required: true }
+      solo_controllo: { description: 'si = riascolta le voci già fatte, senza rifarle', required: false, default: 'no' }
 permissions:
   contents: write
 jobs:
@@ -23,13 +24,17 @@ jobs:
           if [ -n "${{ github.event.inputs.copione }}" ]; then echo "l=${{ github.event.inputs.copione }}" >> $GITHUB_OUTPUT
           else echo "l=$(git diff --name-only HEAD~1 HEAD -- 'monta/voci_gemini/*.json' | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
       - name: Genera e salva
-        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', SOLO: '${{ github.event.inputs.solo_controllo }}' }
         run: |
+          pip install --quiet faster-whisper || true
           sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
           git config user.name "fabbrica-video"; git config user.email "actions@users.noreply.github.com"
           for c in ${{ steps.q.outputs.l }}; do
-            N=$(basename "$c" .json); python3 monta/voci_gemini/gemini_tts.py "$c" "/tmp/u/$N" || true
+            N=$(basename "$c" .json)
+            if [ "$SOLO" = "si" ]; then git clone -q --depth 1 -b "voci-$N" "https://github.com/${{ github.repository }}" "/tmp/u/$N" && rm -rf "/tmp/u/$N/.git"
+            else python3 monta/voci_gemini/gemini_tts.py "$c" "/tmp/u/$N" || true; fi
             for f in /tmp/u/$N/*.wav; do [ -e "$f" ] && ffmpeg -v error -y -i "$f" -c:a flac "${f%.wav}.flac" && rm "$f"; done
+            timeout 240 python3 monta/voci_gemini/controlla_voce.py "$c" "/tmp/u/$N" || true  # riascolto: frasi saltate in controllo.json
             mkdir -p /tmp/o/$N && cp /tmp/u/$N/* /tmp/o/$N/
             (cd /tmp/o/$N && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "voci: $N" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/voci-$N)
           done
