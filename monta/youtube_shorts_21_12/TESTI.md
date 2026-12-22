@@ -13,7 +13,7 @@ Questo è uno dei casi di Tobia. Nel libro «Il quadro della situazione – I ca
 
 📖 Il libro sul sito: https://www.alloradillo.com/il-quadro-della-situazione/?da=youtube
 🛒 Cartaceo su Amazon: https://www.amazon.it/dp/B0HX1K4YLT
-📱 Ebook su Amazon: https://www.amazon.it/dp/B0HWNKVZZJ
+📱 Ebook: https://payhip.com/b/x7TEp
 🎲 Due casi da giocare gratis: https://www.alloradillo.com/gioco-tobia/?da=youtube
 
 Contenuto realizzato con il supporto dell'intelligenza artificiale. La redazione di Alloradillo
