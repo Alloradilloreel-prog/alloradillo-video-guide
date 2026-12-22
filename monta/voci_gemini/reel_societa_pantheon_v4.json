@@ -1,0 +1,35 @@
+{
+ "nota": "Fabbrica reel società giro 13 (22/12/2026): Pantheon v4 dopo pannello 6,15 (aggancio concreto, finale da raccontare). Fatti NUOVI da far verificare a Q-01 prima del montaggio: spessore alla base >6 m, pomice che galleggia, fori di scolo nel pavimento.",
+ "pezzi": [
+  {
+   "id": "a0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce",
+   "testo": "Questa cupola ha diciannove secoli. E in calcestruzzo senza ferro, nessuno ne ha mai fatta una più grande."
+  },
+  {
+   "id": "a1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, stupore sorridente sui numeri",
+   "testo": "Dentro ci starebbe una palla perfetta: quarantatré metri e trenta di larghezza... e altrettanti di altezza."
+  },
+  {
+   "id": "a2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, complice, svela un trucco",
+   "testo": "Il segreto dei Romani: salendo, materiali sempre più leggeri. In cima, la pomice... una pietra così leggera che galleggia."
+  },
+  {
+   "id": "a3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, sorpresa trattenuta",
+   "testo": "Alla base il guscio è spesso più di sei metri. Attorno all'oculo, solo uno e venti."
+  },
+  {
+   "id": "a4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, colpo di scena finale, sorniona",
+   "testo": "E quando piove, l'acqua entra dall'oculo. Nel pavimento ci sono ancora i fori per farla uscire."
+  }
+ ]
+}
