@@ -1,0 +1,23 @@
+{
+ "nota": "TikTok 22/12/2026: aperture dei quiz, voce modello Zephyr (Andrea)",
+ "pezzi": [
+  {
+   "id": "dickinson",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, voce calda e curiosa, NON ironica né divertita, pause appena più lunghe, attacco che incuriosisce",
+   "testo": "Di chi è... questa frase?"
+  },
+  {
+   "id": "klimt",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ritmo vivace; pause brevi alle virgole e lunghe ai punti, ironica e divertita, attacco deciso che incuriosisce",
+   "testo": "Quanto è stato pagato... questo quadro?"
+  },
+  {
+   "id": "gioconda",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ritmo vivace; pause brevi alle virgole e lunghe ai punti, ironica e divertita, attacco deciso, aria di sfida",
+   "testo": "Vero... o falso?"
+  }
+ ]
+}
