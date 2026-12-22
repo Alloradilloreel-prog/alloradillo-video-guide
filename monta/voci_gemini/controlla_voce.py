@@ -1,7 +1,8 @@
 """Riascolta le voci e le confronta col copione (22/12/2026, chat YouTube).
 Perché: il 22/12 Gemini TTS ha saltato una frase intera e l'esito diceva «ok». Gratis: faster-whisper sul runner pubblico.
 Uso: controlla_voce.py copione.json cartella_voci  -> cartella_voci/controllo.json (parole con i tempi, frasi mancanti)."""
-import json, os, re, sys
+import json, os, re, subprocess, sys
+import numpy as np
 from faster_whisper import WhisperModel
 
 def parole(t): return re.findall(r"[a-zàèéìòù]+", t.lower())
@@ -12,7 +13,9 @@ for p in cop["pezzi"]:
     f = next((f"{cart}/{p['id']}.{e}" for e in ("flac", "wav") if os.path.exists(f"{cart}/{p['id']}.{e}")), None)
     if not f:
         esito[p["id"]] = {"ok": False, "motivo": "file assente"}; continue
-    seg, _ = m.transcribe(f, language="it", word_timestamps=True)
+    # audio letto con ffmpeg: la lettura interna di faster-whisper si rompe con le versioni nuove di PyAV
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+    seg, _ = m.transcribe(x, language="it", word_timestamps=True)
     W = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in seg for w in s.words]
     dette = set(parole(" ".join(w[0] for w in W))); manca = []
     for riga in p["testo"].split("\n"):
