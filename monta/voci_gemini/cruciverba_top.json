@@ -1,0 +1,40 @@
+{
+ "pezzi": [
+  {
+   "id": "c1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; attacco deciso che incuriosisce, quasi un segreto",
+   "testo": "In questa colazione è nascosto un proverbio."
+  },
+  {
+   "id": "c2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; golosa, elenca con gusto, una parola alla volta",
+   "testo": "Cioccolata! Cappuccino. Burro. Marmellata…"
+  },
+  {
+   "id": "c3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; crescendo, sorpresa trattenuta",
+   "testo": "Trovi le diciotto parole, le cancelli… e le lettere che restano cominciano a parlare."
+  },
+  {
+   "id": "c4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; sfida complice al pubblico",
+   "testo": "Sei parole. Un proverbio che conosci da sempre. Qual è?"
+  },
+  {
+   "id": "c5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; sorniona, divertita, trattiene il segreto",
+   "testo": "Eh no, io non te lo dico. Scrivilo nei commenti!"
+  },
+  {
+   "id": "c6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto; pause brevi alle virgole e lunghe ai punti; calda, entusiasta, invito finale",
+   "testo": "Ottanta giochi stampati in grande, per chi ama le parole. Il libro è su Alloradillo!"
+  }
+ ]
+}
