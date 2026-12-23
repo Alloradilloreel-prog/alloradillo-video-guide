@@ -6,7 +6,7 @@ UA = {"User-Agent": "alloradillo-video-guide/1.0 (collezioneam.art@gmail.com)"}
 def get(url):
     return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
 p = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 40,
-     "gsrsearch": f"{q} filetype:audio", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata"}
+     "gsrsearch": f"{q} filemime:audio", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata"}
 r = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
 ris = []
 for pg in r.get("query", {}).get("pages", {}).values():
