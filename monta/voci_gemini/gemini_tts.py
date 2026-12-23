@@ -22,6 +22,8 @@ for p in cop["pezzi"]:
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}
     ok = False
     for m in [x for x in MODELLI if x not in FINITI]:
+        # 23/12/2026: i modelli 3.x leggono ad alta voce anche le istruzioni: a loro si dà SOLO il testo
+        body["contents"][0]["parts"][0]["text"] = prompt if "2.5" in m else p["testo"]
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
         for tentativo in range(3):
