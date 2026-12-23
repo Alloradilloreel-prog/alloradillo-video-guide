@@ -1,0 +1,58 @@
+{
+ "pezzi": [
+  {
+   "id": "l0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; attacco deciso, sfida il pubblico",
+   "testo": "Tre gialli da risolvere a mente. Quanti ne indovini, prima che finisca il tempo?"
+  },
+  {
+   "id": "g1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; racconta il mistero, curiosa",
+   "testo": "Caso numero uno. Roma, ciclofficina di Remo. Alle nove, sul banco, c'era un fanale d'ottone. Alle nove e mezza, non c'era più. Per smontarlo servono due mani, e la chiave piccola del banco: sparita anche lei."
+  },
+  {
+   "id": "g2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; presenta i sospettati uno alla volta, una pausa lunga fra l'uno e l'altro, poi la domanda",
+   "testo": "Gemma è rimasta in cortile dalle nove alle nove e quaranta: Remo la vedeva dalla vetrina. Lino ha il polso destro ingessato. Rocco guarda le bici antiche: ha due mani sane, e una borsa grande. Chi ha preso il fanale?"
+  },
+  {
+   "id": "g3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; rivela, trionfante",
+   "testo": "È stato Rocco! Gemma era in cortile, e Lino, con una mano sola, non smonta niente."
+  },
+  {
+   "id": "m1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; racconta, un po' misteriosa",
+   "testo": "Caso numero due. Firenze, una sartoria di costumi. Nel retro è sparito un ditale d'argento. Tre clienti: uno alle dieci, uno alle dieci e un quarto, uno alle dieci e mezza. E ognuno è andato in una stanza diversa: vetrina, retro, cassa."
+  },
+  {
+   "id": "m2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; scandisce gli indizi uno alla volta, con una pausa lunga dopo ogni punto",
+   "testo": "Ascolta bene. Ugo è arrivato prima di Fosca. Chi è andato alla cassa, è arrivato alle dieci e mezza. Fosca non è andata alla cassa. E chi è arrivato alle dieci, ha guardato la vetrina. Olga, Ugo o Fosca: chi è andato nel retro?"
+  },
+  {
+   "id": "m3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; spiega la soluzione con soddisfazione, chiara",
+   "testo": "Fosca! Non è andata alla cassa, quindi non è arrivata alle dieci e mezza. Ugo è arrivato prima di lei: lui alle dieci, in vetrina. Lei alle dieci e un quarto, nel retro."
+  },
+  {
+   "id": "n1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; abbassa la voce, complice",
+   "testo": "Caso numero tre. Qui, attenzione alle parole."
+  },
+  {
+   "id": "f1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; calda, entusiasta, invito finale",
+   "testo": "Sessanta gialli da risolvere a mente, tra Roma, Firenze e Venezia: è il libro dei casi di Tobia. E due casi li giochi gratis sul nostro sito. Il link è in descrizione!"
+  }
+ ]
+}
