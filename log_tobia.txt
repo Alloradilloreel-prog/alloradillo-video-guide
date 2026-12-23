@@ -1,0 +1,27 @@
+[11:25:27] Load appearance_feature_extractor from    live_portrait_wrapper.py:46
+           /tmp/lp/pretrained_weights/liveportrait/b                            
+           ase_models/appearance_feature_extractor.p                            
+           th done.                                                             
+           Load motion_extractor from                live_portrait_wrapper.py:49
+           /tmp/lp/pretrained_weights/liveportrait/b                            
+           ase_models/motion_extractor.pth done.                                
+[11:25:28] Load warping_module from                  live_portrait_wrapper.py:52
+           /tmp/lp/pretrained_weights/liveportrait/b                            
+           ase_models/warping_module.pth done.                                  
+           Load spade_generator from                 live_portrait_wrapper.py:55
+           /tmp/lp/pretrained_weights/liveportrait/b                            
+           ase_models/spade_generator.pth done.                                 
+           Load stitching_retargeting_module from    live_portrait_wrapper.py:59
+           /tmp/lp/pretrained_weights/liveportrait/r                            
+           etargeting_models/stitching_retargeting_m                            
+           odule.pth done.                                                      
+0 188 8 s
+20 188 172 s
+40 188 336 s
+60 188 500 s
+80 188 664 s
+100 188 828 s
+120 188 992 s
+140 188 1156 s
+160 188 1320 s
+180 188 1484 s
