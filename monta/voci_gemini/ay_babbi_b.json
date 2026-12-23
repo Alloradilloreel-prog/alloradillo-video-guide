@@ -1,0 +1,23 @@
+{
+ "nota": "Agente YouTube 23/12/2026 – enigma Babbi Natale, battute mancanti",
+ "pezzi": [
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Giurano tutti la stessa cosa: siamo appena arrivati dalla strada!\nMa uno mente. E la prova è già davanti a te. Hai sei secondi."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "È il numero tre! Guarda la neve: le sue impronte partono dalla porta del museo.\nE nel sacco... ecco il quadro."
+  },
+  {
+   "id": "d",
+   "voce": "Charon",
+   "stile": "uomo travestito da Babbo Natale appena scoperto: comincia allegro e sicuro, con voce profonda, poi si spegne e resta imbarazzato sull'ultima parola",
+   "testo": "Oh! Oh! Oh!... No."
+  }
+ ]
+}
