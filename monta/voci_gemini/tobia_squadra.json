@@ -1,0 +1,52 @@
+{
+ "pezzi": [
+  {
+   "id": "q1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; attacco deciso, come la voce di una serie d'avventura",
+   "testo": "Questa squadra risolve misteri. E le manca qualcuno."
+  },
+  {
+   "id": "q2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; presenta l'eroe con affetto, sorriso nella voce sull'ultima frase",
+   "testo": "Lui è Tobia. Nota tutto, conta tutto, e non sa dire le bugie. Le scarpe? Appena può, se le toglie."
+  },
+  {
+   "id": "q3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; complice, pausa furba prima dell'ultima parola",
+   "testo": "Mamma Ada: quarant'anni da guida turistica. Sembra svampita. Sembra."
+  },
+  {
+   "id": "q4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; veloce e divertita, poi misteriosa",
+   "testo": "Blanka raccoglie le chiavi che trova per strada. Prima o poi, una apre la porta giusta."
+  },
+  {
+   "id": "q5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; divertita",
+   "testo": "E Spacco, il cane: segue ogni pista. Soprattutto quelle che portano al pranzo."
+  },
+  {
+   "id": "q6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; incalzante, epica",
+   "testo": "Roma. Firenze. Venezia. Sessanta casi da risolvere!"
+  },
+  {
+   "id": "q7",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; abbassa la voce, complice",
+   "testo": "Ma c'è un posto vuoto. Serve qualcuno che veda quello che agli altri sfugge."
+  },
+  {
+   "id": "q8",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; calda, invito diretto, entusiasta",
+   "testo": "Il quinto sei tu. Il primo caso è gratis: ci stai?"
+  }
+ ]
+}
