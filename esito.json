@@ -1,0 +1,12 @@
+[
+ {
+  "id": "s1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "s2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ }
+]
