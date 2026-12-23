@@ -1,0 +1,35 @@
+name: Volti che parlano (LivePortrait, disegni del libro)
+# Chat Tobia 23/12/2026: ogni volto in 4 pezzi in parallelo. Mettere in monta/top/volti NOME.png (512x512) e NOME.wav, poi cambiare prova.txt.
+on:
+  push:
+    branches: [main]
+    paths: ['monta/top/volti/prova.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  volto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        nome: [aldo, bea, elio]
+        parte: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - name: Volto
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q opencv-python-headless pillow huggingface_hub
+          git clone -q --depth 1 https://github.com/KwaiVGI/LivePortrait /tmp/lp; cd /tmp/lp
+          pip install -q "numpy<2" pyyaml scipy tyro rich imageio imageio-ffmpeg scikit-image matplotlib tqdm pykalman onnx
+          python3 -c 'from huggingface_hub import snapshot_download as s; s("KwaiVGI/LivePortrait", local_dir="pretrained_weights", allow_patterns=["liveportrait/*"])'
+          cp $GITHUB_WORKSPACE/monta/top/parla.py .; G=$GITHUB_WORKSPACE/monta/top/volti; mkdir -p /tmp/o
+          export SOLO=$(python3 -c "import wave;w=wave.open('$G/${{ matrix.nome }}.wav');n=int(w.getnframes()/w.getframerate()*30);print(','.join(str(i) for i in range(n) if i%4==${{ matrix.parte }}))")
+          python3 parla.py $G/${{ matrix.nome }}.png $G/${{ matrix.nome }}.wav /tmp/o 30 2>&1 | tail -20
+      - name: Salva
+        run: |
+          cd /tmp/o && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "volto ${{ matrix.nome }}" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/volto-${{ matrix.nome }}-${{ matrix.parte }}
