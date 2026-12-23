@@ -1,0 +1,16 @@
+{
+ "pezzi": [
+  {
+   "id": "p5a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; sfida allegra, il nome Tobìa ben scandito",
+   "testo": "Tobìa le ha viste tutte. E tu? Se non ti fidi dei tuoi occhi... riguardalo."
+  },
+  {
+   "id": "p5b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; sfida allegra",
+   "testo": "Il nostro Tobia le ha viste tutte. E tu? Se non ti fidi dei tuoi occhi... riguardalo."
+  }
+ ]
+}
