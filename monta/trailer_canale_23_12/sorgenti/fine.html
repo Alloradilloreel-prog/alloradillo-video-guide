@@ -1,0 +1,39 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:F;src:url(F.ttf);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{width:2560px;height:1440px;overflow:hidden;position:relative;background:#24392C;font-family:F}
+.muro{position:absolute;inset:0;background:
+ radial-gradient(1500px 620px at 1280px 700px,rgba(191,224,198,.26),transparent 70%),
+ repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 40px,transparent 40px 80px),linear-gradient(#1b2d22,#2a4433 45%,#24392C)}
+.zocc{position:absolute;left:0;right:0;top:1262px;height:178px;background:linear-gradient(#16261D 0 14px,#304c3a 14px 24px,#1c3024 24px 60px,#7a4b27 60px,#5c361a);}
+.q{position:absolute;padding:15px;background:linear-gradient(135deg,#f0cf7d,#c98f2c 38%,#f4d98f 55%,#a97420);box-shadow:0 16px 26px rgba(0,0,0,.45),0 3px 5px rgba(0,0,0,.4),inset 0 0 0 2px rgba(80,48,8,.5)}
+.q>i{display:block;width:100%;height:100%;background-size:cover;background-position:center;background-repeat:no-repeat;box-shadow:0 0 0 4px #5b3c10,0 0 0 7px #e9c468,inset 0 5px 12px rgba(0,0,0,.35)}
+.n{background:linear-gradient(135deg,#3a2a1c,#20160e 50%,#4a3624)}.n>i{box-shadow:0 0 0 3px #caa04a,inset 0 5px 12px rgba(0,0,0,.35)}
+.t{position:absolute;font:600 21px F;color:#2b2110;background:linear-gradient(#f5dc97,#d9ac4c);padding:5px 16px;border-radius:3px;box-shadow:0 3px 5px rgba(0,0,0,.4);transform:translateX(-50%);white-space:nowrap}
+.logo{position:absolute;left:1280px;top:652px;transform:translateX(-50%);border:5px solid #E2381F;padding:0 34px 12px;font:600 124px/1.03 F;font-variation-settings:"opsz" 40;letter-spacing:-1px;color:#F6F4EE;background:#1f3327;white-space:nowrap;box-shadow:0 14px 26px rgba(0,0,0,.3)}
+.p{position:absolute;left:1280px;top:808px;transform:translateX(-50%);text-align:center;white-space:nowrap;font-variation-settings:"opsz" 30;font:italic 500 50px/1.15 F;color:#BFE0C6}
+.f{position:absolute;left:1280px;top:879px;transform:translateX(-50%);white-space:nowrap;font:600 25px F;letter-spacing:3px;color:#F4B82E;text-transform:uppercase}
+.cat{position:absolute;filter:drop-shadow(0 8px 8px rgba(0,0,0,.4))}
+.b{position:absolute;background:#F6F4EE;color:#16261D;font:700 44px F;padding:6px 22px 12px;border-radius:22px;box-shadow:0 6px 12px rgba(0,0,0,.35)}
+.b:after{content:"";position:absolute;left:34px;bottom:-20px;border:12px solid transparent;border-top-color:#F6F4EE;border-left-color:#F6F4EE}
+</style><body><div class=muro></div><div class=zocc></div>
+<script>
+const Q=(x,y,w,h,img,c='',pos='center',sz='cover',bg='')=>document.write(`<div class="q ${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><i style="background-image:url(${img});background-position:${pos};background-size:${sz};background-color:${bg}"></i></div>`);
+const T=(x,y,s)=>document.write(`<div class=t style="left:${x}px;top:${y}px">${s}</div>`);
+// fascia centrale (computer)
+Q(24,532,232,318,'nap.jpg','','60% 15%','185%');
+Q(290,530,232,240,'tobia.png','n','50% 115%','96%','#e9dfc8');
+Q(290,796,232,122,'spacco.png','n','50% 18%','64%','#BFE0C6');
+Q(556,540,262,330,'perla.jpg','','35% 40%','118%');
+Q(1744,548,296,232,'lisca.c.jpg'); T(1892,802,'Tre pesci');
+Q(2076,530,262,262,'casa.jpg');T(2207,812,'Belgio | Paesi Bassi');
+Q(2370,538,170,222,'urlo.jpg','','50% 85%','130%');
+Q(2370,786,170,132,'faro.jpg');
+// sopra (solo TV)
+Q(110,110,500,350,'cana.jpg');Q(700,150,250,290,'ada.png','n','50% 100%','98%','#f0c9b8');Q(1050,90,460,350,'isola.jpg');Q(1960,100,480,350,'sasso.jpg');Q(1620,150,240,280,'blanka.png','n','50% 100%','98%','#d8d2ec');
+</script>
+<div class=b style="left:752px;top:520px">Psst!</div>
+<img class=cat src=gattone.png style="height:176px;left:1476px;top:513px">
+<img class=cat src=guardia_t.png style="height:440px;left:1960px;top:950px"><div class=logo>Alloradillo</div>
+<div class=p>Storie vere che sembrano inventate</div>
+<div class=f>Arte · Confini assurdi · Parole · Gialli</div>
+<div style="position:absolute;left:1290px;top:1060px;transform:translateX(-50%);white-space:nowrap;color:#F6F4EE;font:600 74px/1.15 F;font-variation-settings:&quot;opsz&quot; 40;text-align:center">Iscriviti.<br><span style="color:#F4B82E">Il prossimo è già appeso.</span></div>

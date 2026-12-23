@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:F;src:url(F.ttf);font-weight:100 900}*{box-sizing:border-box;margin:0}
+body{width:9600px;height:1080px;position:relative;overflow:hidden;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 40px,transparent 40px 80px),linear-gradient(#1b2d22,#2f4b39 50%,#22382b);font-family:F}
+.l{position:absolute;top:0;width:1920px;height:1080px;background:radial-gradient(820px 620px at 50% 48%,rgba(191,224,198,.24),transparent 72%)}
+.q{position:absolute;padding:30px;background:linear-gradient(135deg,#f0cf7d,#c98f2c 38%,#f4d98f 55%,#a97420);box-shadow:0 26px 44px rgba(0,0,0,.5),inset 0 0 0 3px rgba(80,48,8,.5)}
+.q i{display:block;width:100%;height:100%;background:#000;box-shadow:0 0 0 6px #5b3c10}
+.x{position:absolute;left:930px;top:50%;transform:translateY(-50%);width:880px;color:#F6F4EE;font:600 108px/1.06 F;font-variation-settings:"opsz" 60;letter-spacing:-1px}
+.x b{color:#F4B82E;font-weight:600}
+</style><body><script>
+const S=[['Una casa,<br><b>due nazioni.</b>'],['Un’isola<br>che trasloca<br><b>ogni sei mesi.</b>'],['Quadri che<br>ne hanno<br><b>abbastanza.</b>'],['Gatti senza <b>supervisione.</b>']];
+S.forEach((s,k)=>document.write(`<div class=l style="left:${k*1920}px"><div class=q style="left:260px;top:56px;width:574px;height:968px"><i></i></div><div class=x>${s[0]}</div></div>`));
+document.write(`<div class=l style="left:7680px"><div class=q style="left:330px;top:40px;width:1260px;height:735px"><i></i></div><div class=x style="left:0;width:1920px;top:910px;text-align:center;font-size:92px">E gialli da risolvere: <b>il detective sei tu.</b></div></div>`);
+</script>
