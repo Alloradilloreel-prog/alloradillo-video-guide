@@ -6,3 +6,5 @@ Regole imparate dai 4 giudici (7 → 7,5 → 7,5 → 8): la foto deve dire quell
 hicks_strada: Marathon_Hicks1904.jpg · carvajal: Carvajal1904.jpg · partenza: 1904 Olympics- Runners lined up at start of Marathon Race… · uscita_auto: First runners leaving the stadium… (Mellor and Spring in front of referees' automobile) · pista: Runners circling the stadium track for the first time… · hicks_auto: … Hicks… resting in a car after the finish (Jessie Tarbox Beals) · lorz: Frederick_Lorz_1904_olympics.jpg
 Scaricare: miniature 960/1280 px, una ogni 20-30 secondi (altrimenti errore 429).
 Fatti: Olympedia, Smithsonian Magazine, CIO.
+
+Video finiti in video/ (mai in una cartella «uscite»: .gitignore la esclude e il caricamento su YouTube fallisce).
