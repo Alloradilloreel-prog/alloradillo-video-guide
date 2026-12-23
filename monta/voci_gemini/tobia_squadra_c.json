@@ -1,0 +1,22 @@
+{
+ "pezzi": [
+  {
+   "id": "q5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; divertita",
+   "testo": "E Spacco, il cane: segue ogni pista. Soprattutto quelle che portano al pranzo."
+  },
+  {
+   "id": "q6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; incalzante, epica",
+   "testo": "Roma. Firenze. Venezia. Sessanta casi da risolvere!"
+  },
+  {
+   "id": "q8",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; calda, invito diretto, entusiasta",
+   "testo": "Il quinto sei tu. Il primo caso è gratis: ci stai?"
+  }
+ ]
+}

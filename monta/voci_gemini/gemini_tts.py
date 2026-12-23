@@ -6,6 +6,13 @@ import base64, json, os, sys, time, urllib.request, urllib.error, wave
 
 KEY = os.environ["GEMINI_API_KEY"]
 MODELLI = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-preview-tts"]
+try:  # 23/12/2026: ogni modello ha il suo limite gratuito al giorno: aggiunge da solo gli altri modelli voce della chiave
+    _l = json.load(urllib.request.urlopen(urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": KEY}), timeout=60))
+    _n = [x["name"].split("/")[-1] for x in _l["models"] if "tts" in x["name"]]
+    print("modelli voce:", _n)
+    MODELLI = [m for m in MODELLI if m in _n] + sorted((m for m in _n if m not in MODELLI), reverse=True)
+except Exception as e: print("elenco modelli non letto", type(e).__name__)
+FINITI = set()
 cop = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 esito = []
 for p in cop["pezzi"]:
@@ -14,7 +21,7 @@ for p in cop["pezzi"]:
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}
     ok = False
-    for m in MODELLI:
+    for m in [x for x in MODELLI if x not in FINITI]:
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
         for tentativo in range(3):
@@ -25,7 +32,9 @@ for p in cop["pezzi"]:
                     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b)
                 esito.append({"id": p["id"], "modello": m, "ok": True}); ok = True; break
             except urllib.error.HTTPError as e:
-                msg = e.read().decode()[:300]
+                tutto = e.read().decode(); msg = tutto[:300]
+                if e.code == 429 and "PerDay" in tutto:
+                    FINITI.add(m); esito.append({"id": p["id"], "modello": m, "errore": "limite del giorno"}); break
                 esito.append({"id": p["id"], "modello": m, "errore": e.code, "msg": msg})
                 if e.code == 429: time.sleep(25); continue
                 break
