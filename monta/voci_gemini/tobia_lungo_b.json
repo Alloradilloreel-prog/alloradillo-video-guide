@@ -1,0 +1,16 @@
+{
+ "pezzi": [
+  {
+   "id": "s1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; complice, sfida il pubblico",
+   "testo": "Hai il nome del colpevole? Scrivilo nei commenti. E per sapere se hai ragione, gioca il caso gratis sul nostro sito."
+  },
+  {
+   "id": "s2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di un mistero; pause brevi alle virgole e lunghe ai punti; divertita, stuzzica il pubblico",
+   "testo": "Tempo scaduto! Anche questa soluzione ti aspetta sul sito, gratis."
+  }
+ ]
+}
