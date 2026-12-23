@@ -1,0 +1,152 @@
+[
+ {
+  "id": "s00",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "s00",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "s00",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "s01",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n10a",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n10b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n09a",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n09b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n08a",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n08b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n07a",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "n07b",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n07b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n06a",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n06b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n05a",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n05b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n05c",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n04a",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n04b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n03a",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n03b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n02a",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true
+ },
+ {
+  "id": "n02b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n02b",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ },
+ {
+  "id": "n02c",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ },
+ {
+  "id": "n01a",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ },
+ {
+  "id": "n01b",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ },
+ {
+  "id": "n01c",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ },
+ {
+  "id": "s99",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true
+ }
+]
