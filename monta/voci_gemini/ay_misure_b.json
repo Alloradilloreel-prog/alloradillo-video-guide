@@ -1,0 +1,23 @@
+{
+ "nota": "Agente YouTube 24/12/2026 – quanto sono grandi davvero i quadri (Louvre, Rijksmuseum, Visitmuve, Museum Panorama Mesdag) – righe mancanti",
+ "pezzi": [
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "E l'ultimo quadro di questo video è più lungo di un campo da calcio!\nLa Ronda di notte, di Rembrandt: alta quasi quattro metri. Ed era più grande! L'hanno tagliata... per farla stare tra due porte."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Le Nozze di Cana, al Louvre: quasi dieci metri. Due automobili in fila.\nIl Paradiso di Tintoretto, a Venezia: più di ventiquattro metri. Due autobus!"
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "E poi c'è lui. In Olanda, una spiaggia dipinta... lunga centoventi metri! Gira tutta in tondo: tu stai in mezzo, e intorno hai il mare.\nE la fila, dov'è? Davanti alla più piccola."
+  }
+ ]
+}
