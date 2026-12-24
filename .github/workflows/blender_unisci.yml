@@ -1,0 +1,27 @@
+name: Blender gratis (unisce i fotogrammi)
+# 24/12/2026: unisce i pezzi resi da blender.yml in un video quasi senza perdita e lo mette sul ramo resa-libro-popup.
+on:
+  push:
+    branches: [main]
+    paths: ['monta/libro_popup_blender/unisci.txt']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  unisci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "id=$(tr -dc 0-9 < monta/libro_popup_blender/unisci.txt)" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: { run-id: '${{ steps.r.outputs.id }}', github-token: '${{ github.token }}', path: /tmp/f, merge-multiple: true }
+      - run: |
+          ls /tmp/f | wc -l
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir /tmp/o && ls /tmp/f > /tmp/o/elenco.txt
+          ffmpeg -v error -framerate 30 -i /tmp/f/%05d.jpg -c:v libx264 -preset slow -crf 9 -pix_fmt yuv420p -movflags +faststart /tmp/o/resa.mp4
+          ls -la /tmp/o; cd /tmp/o; git init -q; git add -A
+          git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa libro pop-up"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/resa-libro-popup
