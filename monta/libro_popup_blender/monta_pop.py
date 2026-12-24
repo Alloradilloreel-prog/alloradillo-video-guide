@@ -30,15 +30,32 @@ for k in IN:
         if x[-1] in '.?!' or i==len(w)-1:RIGHE.append([IN[k]+tm[c[0]]-.05,IN[k]+(tm[i+1] if i<len(w)-1 else ct[-1][2]+.45)-.05,' '.join(w[q] for q in c),[IN[k]+tm[q] for q in c]]);c=[]
 par=lambda k,p:next(t for a,z,s,q in RIGHE for x,t in zip(s.split(),q) if nz(x)==p and IN[k]<=t)
 QU,TU=par('p4','quattro'),par('p5b','e')
+mix_=lambda a,b,k:a+(b-a)*k
+@lru_cache(400)
+def sotto(t,n,s,wmax):
+    # frase intera subito visibile, parola detta in giallo: niente riquadri mezzi vuoti (giudici 24/12)
+    f=F(SB,s);R=[];c=[]
+    for p in t.split():
+        if c and mis.textlength(' '.join(c+[p]),font=f)>wmax:R.append(c);c=[]
+        c.append(p)
+    R.append(c);lh=int(s*1.24);im=Image.new('RGBA',(W,lh*len(R)+44),(0,0,0,0));d=ImageDraw.Draw(im);w=max(mis.textlength(' '.join(q),font=f) for q in R);d.rounded_rectangle([W/2-w/2-30,0,W/2+w/2+30,lh*len(R)+43],26,fill=(8,8,10,205));k=0
+    for i,q in enumerate(R):
+        x=W/2-mis.textlength(' '.join(q),font=f)/2
+        for p in q:
+            k+=1;d.text((x,22+i*lh+lh/2),p,font=f,fill=G if k==n else C if k<n else (190,186,178,255),anchor='lm');x+=mis.textlength(p+' ',font=f)
+    return np.asarray(im)
 def scritte(b,t):
     for a,z,s,q in RIGHE:
-        if a<=t<z:metti(b,karaoke(s,max(1,sum(t>=x-.05 for x in q)),54,820),W/2,1600,min(1,(t-a)/.08))
+        if a<=t<z:metti(b,sotto(s,max(1,sum(t>=x-.05 for x in q)),52,760),W/2,mix_(mix_(1640,872,es((t-1.2)/.8)),1420,es((t-12.98)/.01)*(t<14.6)),min(1,(t-a)/.08))
     r=VIA-t;a0=VIA-10
     if 1.75<=t<VIA:
         n=min(10,int(np.ceil(r)));fr=1-(r%1);R=92;d=np.zeros((240,240,4),np.uint8);cv2.circle(d,(120,120),R,(14,12,12,225),-1,cv2.LINE_AA);cv2.ellipse(d,(120,120),(R,R),-90,0,360*max(0,min(1,r/10)),(255,204,0,255),13,cv2.LINE_AA)
         k=min(1,(t-1.75)/.15);metti(b,d,W/2,335,k);metti(b,titolo((str(n),),104,C if n>3 else G),W/2,331,k,1+.22*(1-es(fr/.25)) if t>2 else 1)
-    if QU<=t<TU-.1:entra(b,titolo(("4 COSE CAMBIATE",),122,G),335,t-QU+.02)
-    if TU<=t<T_['chiudi']:entra(b,titolo(("QUANTE NE VEDI?",),128,G),335,t-TU+.02)
+    if t<1.7:metti(b,titolo(("HAI 10 SECONDI","MEMORIZZA TUTTO"),118,G),W/2,250,min(1,(1.7-t)/.12))
+    if QU<=t<TU-.1:entra(b,titolo(("4 COSE CAMBIATE",),104,G),335,t-QU+.02)
+    if TU<=t<T_['chiudi']:entra(b,titolo(("LE TROVI TUTTE?",),104,G),335,t-TU+.02)
+    q=t-T_['chiudi']-.75
+    if q>0:metti(b,pillola("60 gialli da giocare: cerca Alloradillo",40),W/2,1740,min(1,q/.12)*min(1,(FINE-t)/.1))
 rms=lambda x:np.sqrt(np.mean(x**2)+1e-12)
 def corda(f,d=1.1,v=.3,sm=.5):
     N=int(SR/f);u=rg.uniform(-1,1,N);u=np.convolve(u,np.ones(9)/9,'same');o=np.empty(int(d*SR));

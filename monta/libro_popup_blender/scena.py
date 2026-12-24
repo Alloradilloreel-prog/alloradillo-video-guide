@@ -134,8 +134,7 @@ def stato(t):
     chi.rotation_euler=(0,math.radians(2.2)*math.sin(t*2.3),0)
     g=1.0
     if B0<=t<B1:g=.0
-    elif B1<=t<B1+.22:g=.35 if int((t-B1)*FPS)%4<2 else 1
-    if B0-.32<t<B0:g=.45 if int((t-B0)*FPS)%5<2 else 1
+    # niente tremolio della luce: più di 3 lampi al secondo sono un rischio per chi è fotosensibile
     key.data.energy=2600*g;fill.data.energy=620*g;contro.data.energy=900*g+50;luna.data.energy=0 if g>0 else 46;wb.inputs[1].default_value=.17*g+.012
     for e,f in bk:e.inputs['Emission Strength'].default_value=f*(1 if g>0 else .16)
     u=(t-B0)/(B1-B0)
