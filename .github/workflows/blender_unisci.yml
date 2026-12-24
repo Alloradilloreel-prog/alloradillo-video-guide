@@ -21,6 +21,8 @@ jobs:
           ls /tmp/f | wc -l
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           mkdir /tmp/o && ls /tmp/f > /tmp/o/elenco.txt
+          # i fotogrammi mancanti si coprono per ora col precedente (elenco.txt dice quali rifare)
+          python3 -c "import os,shutil;D='/tmp/f/';[shutil.copy(D+'%05d.jpg'%(n-1),D+'%05d.jpg'%n) for n in range(1,837) if not os.path.exists(D+'%05d.jpg'%n)]"
           ffmpeg -v error -framerate 30 -i /tmp/f/%05d.jpg -c:v libx264 -preset slow -crf 9 -pix_fmt yuv420p -movflags +faststart /tmp/o/resa.mp4
           ls -la /tmp/o; cd /tmp/o; git init -q; git add -A
           git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa libro pop-up"
