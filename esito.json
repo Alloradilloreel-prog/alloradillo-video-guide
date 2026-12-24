@@ -1,0 +1,117 @@
+[
+ {
+  "id": "a1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "b3",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "b3",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ }
+]
