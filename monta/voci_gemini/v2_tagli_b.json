@@ -1,0 +1,17 @@
+{
+ "nota": "Fabbrica video giro 17 (24/12): 3 tagli brevi del V2 approvato da Andrea 24/12 (a tilacino, b marshmallow, c frase per l'IA). Copione v2 dopo V-03. Rifatte b1-b2 per avere tutto il taglio b con lo stesso modello voce (3.8).",
+ "pezzi": [
+  {
+   "id": "b1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce subito",
+   "testo": "Quasi mezzo milione di sterline appeso a una domanda: i marshmallow si mangiano con le dita?"
+  },
+  {
+   "id": "b2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Nel Regno Unito i dolci che si mangiano con le dita pagano l'IVA. Gli altri alimenti no."
+  }
+ ]
+}
