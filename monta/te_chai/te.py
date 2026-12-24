@@ -1,10 +1,12 @@
 from base import *
 import json, cv2
-exec(open('te_k.py').read())
-vo=Voce(PZ,coda=.45); S=vo.seg; G=vo.gruppi()
+from te_k import RIGHE
+from serie import Racconto
+import os
+vo=Racconto(RIGHE,v=1.10,gap=.20,coda=1.1); S=vo.seg; G=vo.gruppi()
 SEA,LAND,BORD,TE,CH,INK='#10213f','#33486e','#10213f','#f28c3a','#35b98a','#0b1426'
 # ---- mappa (Robinson semplificata -> equirettangolare compressa)
-A=json.load(open('../atl/package/countries-50m.json')); sx,sy=A['transform']['scale']; tx,ty=A['transform']['translate']; ARC=[]
+A=json.load(open(os.environ['ATLANTE'])); sx,sy=A['transform']['scale']; tx,ty=A['transform']['translate']; ARC=[]
 for a in A['arcs']:
     x=y=0; r=[]
     for d in a: x+=d[0]; y+=d[1]; r.append((x*sx+tx,y*sy+ty))
@@ -20,10 +22,12 @@ PA={}
 for g in A['objects']['countries']['geometries']:
     n=g['properties']['name']; P=g['arcs'] if g['type']=='MultiPolygon' else [g['arcs']]
     for poly in P:
-        r=ring(poly[0]); pts=[pr(*p) for p in r]; xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
+        r=ring(poly[0])
+        if n=='Russia': r=[(x+360 if x<-100 else x,y) for x,y in r]      # oltre l'antimeridiano: senza questo la Russia spariva
+        pts=[pr(*p) for p in r]; xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
         if max(xs)-min(xs)>300: continue
         ar=(max(xs)-min(xs))*(max(ys)-min(ys))
-        if ar<.12 or n=='Antarctica': continue
+        if ar<.12 or n=='Antarctica' or (n!='Greenland' and min(p[1] for p in r)>70.4): continue
         o=[pts[0]]; tol=.05 if ar<900 else .1
         for p in pts[1:]:
             if abs(p[0]-o[-1][0])+abs(p[1]-o[-1][1])>tol: o.append(p)
@@ -31,7 +35,7 @@ for g in A['objects']['countries']['geometries']:
         if n=='France' and lon<-20: nn='Fr'
         PA.setdefault(nn,[]).append((o,min(xs),min(ys),max(xs),max(ys)))
 te="Italy France Spain Germany Netherlands Belgium Luxembourg Switzerland Austria|United Kingdom|Ireland Denmark Sweden Norway Finland Iceland Hungary Estonia Latvia|United States of America|Canada Mexico Guatemala Honduras Nicaragua|Costa Rica|Panama Cuba|Dominican Rep.|El Salvador|Puerto Rico|Jamaica Colombia Venezuela Ecuador Peru Bolivia Chile Argentina Paraguay Uruguay Guyana Suriname Australia|New Zealand|South Africa|Indonesia Malaysia|Sri Lanka|Israel Armenia Greenland"
-ch="Portugal Brazil China Russia Ukraine Turkey Iran Iraq Syria Jordan|Saudi Arabia|Yemen Oman|United Arab Emirates|Egypt Libya Sudan Qatar Kuwait Lebanon Afghanistan Pakistan India Nepal Bhutan Bangladesh Kazakhstan Uzbekistan Turkmenistan Kyrgyzstan Tajikistan Mongolia Japan|South Korea|North Korea|Vietnam Thailand Laos Cambodia Greece Albania Macedonia Bulgaria Romania Moldova Serbia Kosovo Montenegro|Bosnia and Herz.|Croatia Slovenia Slovakia Czechia Georgia Azerbaijan Ethiopia Eritrea Somalia Somaliland Kenya Tanzania Taiwan"
+ch="Portugal Brazil China Russia Ukraine Turkey Iran Iraq Syria Jordan|Saudi Arabia|Yemen Oman|United Arab Emirates|Egypt Libya Sudan Qatar Kuwait Lebanon Afghanistan Pakistan India Nepal Bhutan Bangladesh Kazakhstan Uzbekistan Turkmenistan Kyrgyzstan Tajikistan Mongolia Japan|South Korea|North Korea|Vietnam Thailand Laos Greece Albania Macedonia Bulgaria Romania Moldova Serbia Kosovo Montenegro|Bosnia and Herz.|Croatia Slovenia Slovakia Czechia Georgia Azerbaijan Ethiopia Eritrea Somalia Somaliland Kenya Tanzania Taiwan Philippines"
 def li(s):
     r=[]
     for k in s.split('|'): r+= [k] if k in PA else k.split(' ')
@@ -61,7 +65,7 @@ def acceso(k,t):
     if not g: return 0
     x,y=CEN[k]; i=max(j for j,s in enumerate(S) if t>=s[0]); e=t-S[i][0]; d=(S[i+1][0] if i<len(S)-1 else vo.dur)-S[i][0]
     r=math.hypot(x-CT[0],y-CT[1])
-    if i==0: return ease((e+.55-r/190)/.35)            # parte già in movimento dal primo fotogramma
+    if i==0: return 1
     if i==1: return 1
     if i==2: return 1-ease(e/.4) if k!='China' else 1
     if i==3:
@@ -74,22 +78,22 @@ def acceso(k,t):
         ord={'Netherlands':.70,'Belgium':.74,'United Kingdom':.76,'France':.79,'Germany':.80,'Spain':.86,'Switzerland':.88,'Italy':.9}
         if k in('Indonesia','Malaysia'): return ease((e-d*.38)/.3)
         return ease((e-d*ord.get(k,.93))/.25)
-    if i==5: return ease((e-d*.12)/.25)*(.6+.4*abs(math.sin(e*5)) if e<d*.45 else 1) if k in('Portugal','Brazil') else 1
+    if i==5: return ease((e-d*.47)/.25) if k in('Portugal','Brazil') else 1
     return 1
 def camera(t,H_):
     i=max(j for j,s in enumerate(S) if t>=s[0]); e=t-S[i][0]; d=(S[i+1][0] if i<len(S)-1 else vo.dur)-S[i][0]
-    M=(48,-30,9.0*KZ) ; EU=(70,-40,10.5*KZ)
+    M=(48,-30,9.0*KZ) ; EU=(60,-37,9.3*KZ)
     CI=(107,-34,24*KZ); FU=(116,-24,38*KZ); NL_=(8,-49,27*KZ); IB=(-2,-41,34*KZ); MO=(28,-8,5.6*KZ)
     def L(a,b,q): q=ease(q); z=math.exp(lerp(math.log(a[2]),math.log(b[2]),q)); return lerp(a[0],b[0],q),lerp(a[1],b[1],q),z
     if i==0: return L(MO,(35,-22,6.8*KZ),e/d)
     if i==1: return L((35,-22,6.8*KZ),EU,e/d)
     if i==2: return L(EU,CI,e/.9)
-    if i==3: return L(CI,(72,-43,11.5*KZ),(e-d*.38)/(d*.3))
+    if i==3: return L(CI,(64,-43,11.0*KZ),(e-d*.38)/(d*.3))
     if i==4:
-        if e<d*.36: return L((72,-43,11.5*KZ),FU,e/.7)
-        return L(FU,(55,-12,7.2*KZ),(e-d*.36)/.7) if e<d*.62 else L((55,-12,7.2*KZ),NL_,(e-d*.62)/.7)
-    if i==5: return L(NL_,IB,e/.6) if e<d*.55 else L(IB,(55,-10,6.8*KZ),(e-d*.55)/.7) 
-    if i==6: return L((55,-10,6.8*KZ),(50,-18,6.6*KZ),e/d)
+        if e<d*.36: return L((64,-43,11.0*KZ),FU,e/.7)
+        return L(FU,(44,-12,7.0*KZ),(e-d*.36)/.7) if e<d*.62 else L((44,-12,7.0*KZ),NL_,(e-d*.62)/.7)
+    if i==5: return L(NL_,IB,e/.6) if e<d*.70 else L(IB,(44,-10,6.8*KZ),(e-d*.70)/.7) 
+    if i==6: return L((44,-10,6.8*KZ),(50,-18,6.6*KZ),e/d)
     return L((50,-18,6.6*KZ),MO,e/d)
 KZ=1.
 def draw(c,t,W,H):
@@ -126,7 +130,7 @@ def draw(c,t,W,H):
         elif nave=='c': cammello(c,x,y,k,t)
     if i==3: rotta(TERRA1,(e-d*.42)/(d*.3),CH,'c' if e<d*.72 else None); rotta(TERRA2,(e-d*.72)/(d*.15),CH,'c' if e>=d*.72 else None); rotta(TERRA3,(e-d*.55)/(d*.35),CH,'c')
     if i==4: rotta(MARE,(e-d*.36)/(d*.34),TE,'n')
-    if i==5 and e>d*.5: rotta(PORT[::-1] if 0 else PORT,(e-d*.5)/(d*.35),CH,'n')
+    if i==5 and e>d*.76: rotta(PORT,(e-d*.76)/(d*.2),CH,'n')
     if i==6:
         rotta(TERRA1,e/(d*.4),CH); rotta(TERRA2,(e-d*.3)/(d*.15),CH); rotta(TERRA3,e/(d*.45),CH,'c'); rotta(MARE,(e-d*.5)/(d*.4),TE,'n')
     def carta(x,y,s,k,p=1.,sz=60,sub=None):
@@ -135,34 +139,58 @@ def draw(c,t,W,H):
         col(c,'#ffffff'); rr(c,-w/2,-sz*.75,w,sz*1.4,sz*.35); c.fill_preserve(); col(c,k); c.set_line_width(sz*.13); c.stroke(); txt(c,s,0,sz*.32,sz,k); c.restore()
     ux,uy=(540,0) if not wide else (1500,40)
     if i==0:
-        txt(c,'COME CHIAMI',ux,210+uy,92 if not wide else 74,st=INK,sw=24); txt(c,'IL TÈ?',ux,335+uy,140 if not wide else 110,'#ffd98a',st=INK,sw=30)
+        tazza(c,540,1190,t)
+        txt(c,'COME CHIAMI',ux,190+uy,92 if not wide else 74,st=INK,sw=24); txt(c,'IL TÈ?',ux,345+uy,140 if not wide else 110,'#ffd98a',st=INK,sw=30)
     elif not wide: firma(c,W,60,180)
     else: firma(c,W,60,40)
     if i==1:
         N=[((12,43),'tè',TE),((-2,53),'tea',TE),((2,46),'thé',TE),((10,51),'Tee',TE),((37,56),'чай',CH),((33,39),'çay',CH),((54,33),'chāy',CH),((104,34),'chá',CH),((78,22),'chāy',CH),((117,-2),'teh',TE)]
         vis=[0,4,5,6,7,8,9] if 1 else range(10)
-        for n,j in enumerate(vis): q=N[j]; x,y=X(pr(*q[0])); carta(cl(x,90,W-90),y,q[1],q[2],back((e-.25-n*.17)/.25),56)
+        for n,j in enumerate(vis): q=N[j]; x,y=X(pr(*q[0])); carta(cl(x,90,W-215),y,q[1],q[2],back((e-.25-n*.17)/.25),56)
     if i==2:
         p=back((e-.55)/.35)
         if p>0:
             x,y=(540,820) if not wide else (720,540); c.save(); c.translate(x,y); c.scale(p,p); col(c,'#fff7e6'); rr(c,-210,-230,420,440,40); c.fill_preserve(); col(c,'#c8313e'); c.set_line_width(16); c.stroke(); font(c,'Noto Serif CJK SC',330); w=wid(c,'茶'); txt(c,'茶',0,115,330,'#c8313e',f='Noto Serif CJK SC'); c.restore()
     if i==3 and e<d*.45: x,y=X(CT); carta(x,y-40,'chá',CH,back((e-.1)/.3),96)
     if i==3 and e>d*.42:
-        for (lo,la,s,q) in((52,32,'Persia: chāy',.70),(33,39,'Turchia: çay',.83),(40,60,'Russia: чай',.90)):
+        for (lo,la,s,q) in((58,27,'Persia: chāy',.70),(36,47,'Turchia: çay',.83),(50,66,'Russia: чай',.90)):
             x,y=X(pr(lo,la)); carta(cl(x,250,W-250),y-(6 if 'P' in s else 0),s,CH,back((e-d*q)/.25),46)
-    if i==4 and e<d*.40: x,y=X(XM); carta(x,y-90,'tê',TE,back((e-.5)/.3),96); c.arc(x,y,16+6*math.sin(t*9),0,7); col(c,'#ffffff'); c.fill_preserve(); col(c,TE); c.set_line_width(8); c.stroke(); txt(c,'Fujian',x-40,y+80,44,al='r',st=INK,sw=12)
+    if i==4 and e<d*.36: x,y=X(XM); carta(x,y-90,'tê',TE,back((e-.5)/.3),96); c.arc(x,y,16+6*math.sin(t*9),0,7); col(c,'#ffffff'); c.fill_preserve(); col(c,TE); c.set_line_width(8); c.stroke(); (txt(c,'Fujian',x,y+88,50,st=INK,sw=14) if e>.6 else None)
     if i==4 and e>d*.66:
-        for (lo,la,s,q) in((5.5,53.6,'thee',.70),(2,47,'thé',.79),(12.5,42.5,'tè',.9)): x,y=X(pr(lo,la)); carta(x,y,s,TE,back((e-d*q)/.22),68)
+        for (lo,la,s,q) in((9.5,56.6,'thee',.70),(2,47,'thé',.79),(12.5,42.5,'tè',.9)): x,y=X(pr(lo,la)); carta(x,y,s,TE,back((e-d*q)/.22),68)
     if i==5:
-        if e<d*.55: x,y=X(pr(-8.2,39.5)); carta(x+0,y,'chá',CH,back((e-d*.1)/.3),92)
-        elif e>d*.62: x,y=X(MA); carta(cl(x,200,W-200),y-80,'Macao: chá',CH,back((e-d*.62)/.3),54)
+        if e<d*.70: x,y=X(pr(-8.2,39.5)); carta(x-190,y,'?',INK,back((e-d*.18)/.3),92) if e<d*.47 else carta(x-190,y,'chá',CH,back((e-d*.47)/.25),92); (c.save(),c.translate(x,y),c.scale(1,1.45),c.arc(0,0,92+5*math.sin(t*8),0,7),c.restore(),col(c,'#ffffff'),c.set_line_width(12),c.stroke())
+        elif e>d*.84: x,y=X(MA); carta(cl(x,200,750),y-80,'Macao: chá',CH,back((e-d*.86)/.25),54)
     if i==6:
-        x,y=X(pr(75,56)); carta(cl(x,200,W-200),y,'A PIEDI = CHAI',CH,back((e-.2)/.3),54); x,y=X(pr(55,-30)); carta(x,y+30,'IN NAVE = TÈ',TE,back((e-d*.5)/.3),54)
+        x,y=X(pr(85,62)); carta(700,y-40,'A PIEDI = CHAI',CH,back((e-.2)/.3),54); x,y=X(pr(55,-30)); carta(x,y+125,'IN NAVE = TÈ',TE,back((e-d*.5)/.3),54); (carta(x,y+225,'(Portogallo a parte!)',CH,back((e-d*.72)/.3),36), titolo2(c,back((e-d*.80)/.25)) if e>d*.80 else None)
     if i==7:
         carta(300 if not wide else 480,1260 if not wide else 960,'tè',TE,back(e/.25),84); carta(760 if not wide else 920,1260 if not wide else 960,'chai',CH,back((e-.15)/.25),84)
-    if 0<i<7: txt(c,'lingua più diffusa per Paese; in grigio altre parole o dati misti',W/2 if not wide else 720,1400 if not wide else 1050,24,'#c9d4ea',f='Inter',b=False)
+    if i==1: txt(c,'lingua più diffusa per Paese · in blu: altre parole o dati misti',520,1345,28,'#e6edfb',f='Inter',st=INK,sw=8)
     if wide: g=C.LinearGradient(1150,0,1400,0); g.add_color_stop_rgba(0,.04,.08,.15,0); g.add_color_stop_rgba(1,.04,.08,.15,.0); 
     captions(c,G,t,520 if not wide else 1540,1500 if not wide else 760,76 if not wide else 70,900 if not wide else 640,'#ffd98a',{'tè','chai','chá','cina','portogallo','macao','nave','piedi','fujian','olandesi'})
+def titolo2(c,p):
+    c.save(); c.translate(520,325); c.scale(p,p); txt(c,'E TU COME LO CHIAMI?',0,0,78,'#ffd98a',st=INK,sw=24); c.restore()
+def tazza(c,x,y,t):
+    """tazza grande: dal vapore escono i nomi del tè"""
+    e2=ease((t-2.86)/.24); c.save(); c.translate(x,y+900*e2); s=1.18+.03*math.sin(t*3); 
+    N=[('tè',TE,-235,-330),('chai',CH,235,-350),('tea',TE,-20,-500),('çay',CH,-300,-540),('Tee',TE,300,-570)]
+    for q in(-1,0,1):
+        c.move_to(q*95,-150)
+        for k in range(1,15): c.line_to(q*95+34*math.sin(t*4+k*.62+q*2)*(k/14),-150-k*20)
+        c.set_line_cap(C.LINE_CAP_ROUND); col(c,'#ffffff',.55); c.set_line_width(24); c.stroke()
+    for n,(w,k,dx,dy) in enumerate(N):
+        p=1 if n<2 else back((t-.35-(n-2)*.45)/.28)
+        if p<=.03: continue
+        c.save(); c.translate(dx,dy+12*math.sin(t*3+n)); c.rotate(.06*math.sin(t*2+n)); c.scale(p,p); font(c,'Inter ExtraBold',92); ww=wid(c,w)+76
+        col(c,'#ffffff'); rr(c,-ww/2,-72,ww,136,34); c.fill_preserve(); col(c,k); c.set_line_width(13); c.stroke(); txt(c,w,0,30,92,k); c.restore()
+    c.scale(s,s)
+    c.save(); c.translate(0,150); c.scale(1,.2); c.arc(0,0,290,0,7); c.restore(); col(c,'#f4ead6'); c.fill_preserve(); col(c,INK); c.set_line_width(12); c.stroke()
+    c.arc(205,-20,72,-1.5,1.7); col(c,INK); c.set_line_width(54); c.stroke(); c.arc(205,-20,72,-1.5,1.7); col(c,'#fff7e6'); c.set_line_width(30); c.stroke()
+    c.move_to(-215,-120); c.curve_to(-205,40,-130,150,-70,155); c.line_to(70,155); c.curve_to(130,150,205,40,215,-120); c.close_path()
+    g=C.LinearGradient(-215,0,215,0); g.add_color_stop_rgb(0,1,.98,.93); g.add_color_stop_rgb(.6,1,.95,.86); g.add_color_stop_rgb(1,.86,.77,.64); c.set_source(g); c.fill_preserve(); col(c,INK); c.set_line_width(13); c.stroke()
+    txt(c,'茶',0,86,170,'#c8313e',f='Noto Serif CJK SC')
+    c.save(); c.translate(0,-120); c.scale(1,.24); c.arc(0,0,215,0,7); c.restore(); col(c,'#fff7e6'); c.fill_preserve(); col(c,INK); c.set_line_width(12); c.stroke()
+    c.save(); c.translate(0,-114); c.scale(1,.21); c.arc(0,0,186,0,7); c.restore(); col(c,'#b5602a'); c.fill(); c.restore()
 def barca(c,x,y,k,t):
     c.save(); c.translate(x,y+math.sin(t*6)*4); c.scale(1.25,1.25); c.move_to(-46,4); c.line_to(46,4); c.line_to(30,30); c.line_to(-32,30); c.close_path(); col(c,'#7a4a2b'); c.fill_preserve(); col(c,INK); c.set_line_width(5); c.stroke()
     c.move_to(0,2); c.line_to(0,-62); c.stroke(); c.move_to(5,-58); c.curve_to(48,-40,46,-18,5,-8); c.close_path(); col(c,'#fff7e6'); c.fill_preserve(); col(c,INK); c.stroke(); c.move_to(-5,-52); c.curve_to(-36,-36,-34,-18,-5,-10); c.close_path(); col(c,k); c.fill_preserve(); col(c,INK); c.stroke(); c.restore()
@@ -174,11 +202,13 @@ def cammello(c,x,y,k,t):
         s=math.sin(t*11+j*1.7)*7; c.move_to(lx,4); c.line_to(lx+s,36); col(c,INK); c.set_line_width(13); c.stroke_preserve(); col(c,'#e0b063'); c.set_line_width(7); c.stroke()
     via(); col(c,'#e0b063'); c.fill_preserve(); col(c,INK); c.set_line_width(5); c.stroke(); col(c,k); rr(c,-9,-24,18,24,4); c.fill_preserve(); col(c,INK); c.set_line_width(4); c.stroke(); c.restore()
 Q=lambda j,x:S[j][0]+x*((S[j+1][0] if j<len(S)-1 else vo.dur)-S[j][0])
-eff=[(0,'thud'),(S[1][0],'whoosh')]+[(S[1][0]+.25+n*.17,'pop') for n in range(7)]+[(S[2][0],'whoosh'),(S[2][0]+.55,'ding'),(Q(3,.4),'whoosh'),(Q(3,.7),'pop'),(Q(3,.83),'pop'),(Q(3,.9),'pop'),(S[4][0],'whoosh'),(Q(4,.36),'whoosh'),(Q(4,.62),'whoosh'),(Q(4,.7),'pop'),(Q(4,.79),'pop'),(Q(4,.9),'pop'),(S[5][0],'whoosh'),(Q(5,.1),'thud'),(Q(5,.55),'whoosh'),(S[6][0],'pop'),(Q(6,.5),'pop'),(S[7][0],'whoosh')]
+eff=[(0,'thud'),(S[1][0],'whoosh')]+[(S[1][0]+.25+n*.17,'pop') for n in range(7)]+[(S[2][0],'whoosh'),(S[2][0]+.55,'ding'),(Q(3,.4),'whoosh'),(Q(3,.7),'pop'),(Q(3,.83),'pop'),(Q(3,.9),'pop'),(S[4][0],'whoosh'),(Q(4,.36),'whoosh'),(Q(4,.62),'whoosh'),(Q(4,.7),'pop'),(Q(4,.79),'pop'),(Q(4,.9),'pop'),(S[5][0],'whoosh'),(Q(5,.1),'thud'),(Q(5,.70),'whoosh'),(S[6][0],'pop'),(Q(6,.5),'pop')]
 BR=('/home/claude/reel-alloradillo/brani_yt/Running Errands.mp3',8)
 if __name__=='__main__':
     print(vo.dur,[round(s[0],1) for s in S])
     if sys.argv[1]=='s':
-        stills(draw,[.0,.8,Q(1,.7),Q(2,.7),Q(3,.3),Q(3,.97)],1080,1920,'t1.jpg',.3); stills(draw,[Q(4,.25),Q(4,.58),Q(4,.97),Q(5,.35),Q(5,.8),Q(6,.9),Q(7,.6)],1080,1920,'t2.jpg',.27); stills(draw,[Q(3,.97),Q(6,.9)],1920,1080,'t3.jpg',.4)
+        T=[float(x) for x in sys.argv[2:]] or [.0,.8,Q(1,.7),Q(2,.8),Q(3,.3),Q(3,.97),Q(4,.25),Q(4,.58),Q(4,.97),Q(5,.35),Q(5,.9),Q(6,.95)]
+        for n in range(0,len(T),6): stills(draw,T[n:n+6],1080,1920,f'te_{n//6}.jpg',.3)
     else:
-        mix(vo,eff,*BR,'te.wav'); render(draw,vo.dur,1080,1920,'te_v.mp4','te.wav'); render(draw,vo.dur,1920,1080,'te_o.mp4','te.wav')
+        mix(vo,eff,*BR,'te.wav'); render(draw,vo.dur,1080,1920,'te_v.mp4','te.wav'); mix(vo,eff,*BR,'te_sm.wav',0.)
+        subprocess.run(['ffmpeg','-v','error','-y','-i','te_v.mp4','-i','te_sm.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest','te_senza_musica.mp4'],check=True)
