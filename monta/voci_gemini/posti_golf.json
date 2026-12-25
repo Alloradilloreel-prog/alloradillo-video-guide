@@ -1,0 +1,29 @@
+{
+ "nota": "Agente YouTube 25/12/2026 – posti impossibili: il campo da golf fra Svezia e Finlandia",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Tira la pallina a mezzogiorno... e la pallina atterra all'una!\nNon è un colpo da record. È che questo campo da golf sta in due nazioni."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Undici buche in Svezia, sette in Finlandia. E di là, l'orologio è un'ora avanti.\nQuindi tiri in Svezia, e atterri in Finlandia. Pochi secondi in aria... ma per l'orologio, un'ora intera."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "E se tiri al contrario? Parte all'una... e arriva a mezzogiorno.\nIn pratica, è atterrata prima di partire!"
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "D'estate, poi, lassù il sole non tramonta mai: si gioca anche a mezzanotte.\nMa se ti dicono: ci vediamo all'una... tu chiedi sempre: di qua, o di là?"
+  }
+ ]
+}
