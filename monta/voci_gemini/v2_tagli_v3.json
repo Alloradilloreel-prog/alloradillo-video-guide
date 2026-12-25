@@ -1,0 +1,71 @@
+{
+ "nota": "Fabbrica video giro 18 (25/12): tagli A e B v3 (a1 resta dal ramo voci-v2_tagli). b7 = a7.",
+ "pezzi": [
+  {
+   "id": "a2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Un collezionista di curiosità guarda bene la bocca. E conta i denti."
+  },
+  {
+   "id": "a3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "In alto ha due incisivi di troppo, per una volpe."
+  },
+  {
+   "id": "a4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "È un tilacino, la tigre della Tasmania. L'ultimo esemplare conosciuto è morto quasi un secolo fa."
+  },
+  {
+   "id": "a5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "E chi se la aggiudica? Proprio quel collezionista. Per cinquantamila sterline."
+  },
+  {
+   "id": "a7",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Le notizie più assurde dell'anno: tutte su alloradillo punto com."
+  },
+  {
+   "id": "b1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce subito",
+   "testo": "Quasi mezzo milione di sterline in gioco. E tutto dipende da una domanda: i marshmallow si mangiano con le dita?"
+  },
+  {
+   "id": "b2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Non è uno scherzo. Nel Regno Unito i dolci che si mangiano con le dita pagano l'IVA. Gli altri alimenti no."
+  },
+  {
+   "id": "b3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Il fisco li chiedeva a un importatore di marshmallow giganti."
+  },
+  {
+   "id": "b4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "La lite arriva fino alla Corte d'appello. Che rimanda indietro il caso con una domanda sola: si mangiano con le dita, sì o no?"
+  },
+  {
+   "id": "b5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Il tribunale passa in rassegna i modi di mangiarli: con le mani, oppure infilzati su uno spiedino e arrostiti sul fuoco. Verdetto: di solito, non con le dita."
+  },
+  {
+   "id": "b6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti",
+   "testo": "Niente IVA. E il fisco rinuncia all'appello."
+  }
+ ]
+}
