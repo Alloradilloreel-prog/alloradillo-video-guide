@@ -1,0 +1,35 @@
+{
+ "nota": "Agente YouTube 26/12/2026 – posti impossibili: isola di Hans, la guerra delle bottiglie",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Pianta la bandiera... e lascia una bottiglia in regalo al rivale!\nÈ l'isola di Hans, uno scoglio fra il Canada e la Groenlandia danese. Per quasi cinquant'anni l'hanno voluta in due."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, tono complice e divertito; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Arrivano i canadesi: su la bandiera, e una bottiglia di whisky.\nPoi arrivano i danesi: via quella bandiera, su la loro... e una bottiglia di acquavite."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, tono complice, sorpresa trattenuta; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "E un biglietto: benvenuti sull'isola danese!\nAvanti così per anni. Spari: zero. Feriti: zero. Bottiglie: parecchie."
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, colpo di scena finale, sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Nel duemilaventidue fanno pace: l'isola si divide a metà, lungo una crepa nella roccia.\nE alla firma, indovina? Si scambiano le bottiglie."
+  },
+  {
+   "id": "e",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, promessa che incuriosisce, sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Domani: il campo da golf dove tiri a mezzogiorno...\ne la pallina atterra all'una."
+  }
+ ]
+}

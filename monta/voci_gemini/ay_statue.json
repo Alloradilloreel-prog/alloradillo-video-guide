@@ -1,0 +1,29 @@
+{
+ "nota": "Agente YouTube 26/12/2026 – enigma: il ladro travestito da statua, i piccioni",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Una di queste cinque statue non è una statua: è un ladro!\nHa rubato un quadro, e si è messo in posa. Qual è?"
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, tono complice da gioco; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Sono tutte ferme, tutte grigie, tutte serissime.\nMa una cosa lo tradisce. Hai sei secondi."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, soddisfatta, da soluzione svelata; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "È la numero quattro!\nGuarda i piccioni: si posano sulle statue vere. Su di lui, nemmeno uno."
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, sussurrata e trattenuta, poi starnuto comico improvviso; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Fermo... non ti muovere...\nEtciù!"
+  }
+ ]
+}
