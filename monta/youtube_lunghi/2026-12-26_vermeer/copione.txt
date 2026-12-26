@@ -1,0 +1,70 @@
+#A1
+N Guardate questo muro. Non c'è niente, vero?
+C Scusate? Io sono qui.
+N Per più di duecento anni non l'ha visto nessuno. Eppure in questo quadro di Vermeer, sotto il colore, c'era un Cupido con l'arco in mano, grande quasi quanto la ragazza che legge.
+N Chi l'ha murato? E perché, da quando è tornato, la lettera che lei tiene in mano racconta un'altra storia?
+R Era ora che lo chiedeste.
+#A2
+N Cominciamo da lei. Siamo in Olanda, intorno al milleseicentocinquantasette. Una ragazza, sola, davanti a una finestra aperta. Il foglio è tutto arricciato, e lei lo tiene stretto con due mani.
+N Chi è? Non si sa. Chi le scrive? Non si sa nemmeno questo.
+N Però Vermeer ci lascia degli indizi. Il primo è nel vetro. Lo vedete? È il suo viso, riflesso. Nella stanza lei sembra tranquilla. Nel vetro è un'ombra, quasi un fantasma: come una seconda ragazza, che sa qualcosa in più.
+R E infatti la so. Ma nessuno me la chiede.
+#A3
+N Il secondo indizio è la tenda verde. Sembra appesa nella sua stanza. E invece no. Seguite l'asta, in alto: passa davanti a tutto, anche davanti alla finestra. Vermeer l'ha dipinta come se coprisse il quadro, dalla nostra parte. Viene voglia di allungare la mano e tirarla.
+N Un pittore greco, si racconta, ci cascò in pieno. Durante una gara disse al rivale: avanti, tira quella tenda, fammi vedere il tuo quadro.
+N Ma la tenda... era il quadro.
+N Vermeer fa lo stesso gioco. È come se dicesse: qui c'è qualcosa di nascosto. E c'era davvero. Solo che stava da un'altra parte.
+C Un po' più a sinistra. Ecco. Fuochino.
+#B1
+N Nel millesettecentoquarantadue il quadro viene comprato a Parigi, per il principe di Sassonia, e parte per Dresda. È un gran colpo: un Rembrandt!
+N Peccato che non sia un Rembrandt.
+C E il povero Vermeer? Niente. Nemmeno un grazie.
+N Il quadro cambia nome più volte, finché, nell'Ottocento inoltrato, qualcuno ci arriva: è Vermeer. Per più di un secolo, questa ragazza ha portato il cognome di un altro.
+N Arriva la guerra. Il quadro viene nascosto, e si salva dalle bombe che distruggono Dresda. Nel millenovecentoquarantacinque l'Armata Rossa lo porta in Unione Sovietica. Torna a casa solo dieci anni dopo.
+N Ne ha viste di tutti i colori, questa ragazza. E in tutto quel tempo, tutti a guardare lei. Nessuno che si chiedesse niente del muro.
+#B2
+N Fino al millenovecentosettantanove. Quell'anno il quadro finisce sotto i raggi X. Proprio come dal dottore: i raggi attraversano il colore, e fanno vedere quello che c'è sotto.
+N Sulla lastra c'è la ragazza. C'è la finestra. E lì, sul muro vuoto... c'è un altro quadro. Con la sua cornice. E dentro, un Cupido, in piedi, con l'arco.
+C Finalmente. Una foto mia.
+N Ed è una faccia nota. Vermeer lo ha dipinto anche altrove: dietro una signora che suona, oggi a Londra. In una lezione di musica interrotta, a New York. E in un terzo quadro, dove si vedono soltanto una gamba e una maschera.
+N Non basta. Quando Vermeer muore, si fa l'elenco delle cose di casa sua. E in quell'elenco c'è scritto: un Cupido. Quel quadro, quasi di sicuro, esisteva davvero. Ce l'aveva in casa. Poi se ne sono perse le tracce.
+C E nessuno mi ha avvertito. Io qui, al buio, e l'altro in giro.
+#B3
+N Restava da capire perché l'avesse coperto. E la risposta sembrava facile: ci ha ripensato. Succede, ai pittori. Vermeer dipinge il Cupido, fa un passo indietro, lo trova di troppo, e lo cancella. Meglio un muro vuoto. Meglio il silenzio.
+N Era una spiegazione così elegante, che è rimasta in piedi per quasi quarant'anni.
+R Elegante, sì. Sbagliata, ma elegante.
+N Duemiladiciassette. Comincia il restauro. Se ne occupa Christoph Schölzel. Deve togliere le vernici vecchie, diventate scure col tempo. Un lavoro lungo, ma normale.
+N Solo che, arrivato al muro, qualcosa non torna. Lì la vernice reagisce in modo diverso dal resto del quadro. Come se quel pezzo di muro avesse un'altra storia.
+#C1
+N Allora lo studiano strato per strato, e chiedono aiuto anche al grande museo di Amsterdam. Immaginate una fetta di torta. In basso la tela. Sopra, il Cupido. Sopra il Cupido, una mano di vernice trasparente. E in cima a tutto, il muro vuoto.
+N Ma fra la vernice e il muro c'è un'altra cosa. Sottilissima. Una cosa che non doveva esserci.
+N Sporco.
+N Se Vermeer avesse cambiato idea, avrebbe coperto il Cupido mentre lavorava. Pulito. Ma lo sporco ci mette anni, a posarsi. E allora per anni il quadro è stato così: finito, appeso da qualche parte, con il Cupido bene in vista.
+N Vermeer muore nel milleseicentosettantacinque. Il muro, dice il museo, arriva dopo. Almeno qualche decennio dopo il quadro, quando lui era morto da un pezzo. Quindi... non può essere stato lui.
+N Quel bel silenzio, che piaceva a tutti, non era suo. Era la toppa di uno sconosciuto.
+#C2
+N E adesso? Adesso bisogna decidere una cosa da far tremare le mani: togliere il muro, oppure lasciarlo lì. Toglierlo vuol dire grattare via un pezzo di un quadro famosissimo, che tutti conoscono così. E se ci si sbaglia, indietro non si torna.
+N Duemiladiciotto. Decidono: si fa.
+N Niente solventi: potrebbero rovinare quello che c'è sotto. Si usa un bisturi. Schölzel guarda dentro un microscopio, e con la punta della lama porta via il muro, un centimetro dopo l'altro.
+C Piano... piano... soffro il solletico.
+N Prima appare una striscia, larga un dito. Poi un pezzetto. Poi un altro. Ci vuole più di un anno, così. E sotto, dopo tutto quel tempo, il colore di Vermeer è ancora lì.
+C Ah. C'è più luce di come ricordavo.
+#C3
+N Settembre duemilaventuno. Il museo lo mostra al mondo. E non è tornato solo lui. Guardate la finestra: sotto le vernici scure sembrava quasi nera. È blu. E quella luce color miele, che pareva un tramonto... era vernice invecchiata. Fuori, da Vermeer, è giorno pieno.
+N E adesso riguardate lei. La ragazza è la stessa. Il foglio è lo stesso. Ma prima lei era sola, davanti a un muro, e quel foglio poteva essere qualunque cosa. Una notizia. Un addio. Un conto da pagare.
+N Ora, sopra la sua testa, c'è il dio dell'amore. E di colpo, quella è una lettera d'amore.
+R Io ve l'avrei anche detto. Ma avevo un muro alle spalle.
+N E non un amore qualsiasi. Guardate per terra, ai piedi di Cupido. Sono maschere. E lui ci cammina sopra. La maschera è la finzione, l'inganno. Per il museo di Dresda il messaggio è questo: l'amore sincero vince sulla bugia.
+N Chi ha coperto il Cupido, insomma, ha cancellato l'indizio più grande di tutti.
+R Ve l'avevo detto, che sapevo qualcosa.
+N E chi le scrive?
+R Ah, no. Quello non ve lo dico.
+#D1
+N E allora, chi è stato? Nessuno lo sa. Non c'è un nome, e non c'è una data precisa. Restano le ipotesi.
+N Forse un Cupido così grande non andava più di moda. Forse al padrone di casa dava fastidio. O forse qualcuno ha pensato che, senza, il quadro sembrasse di più... un Rembrandt.
+C Dava fastidio. Io. Con questi riccioli.
+N Torniamo all'inizio. Guardate questo muro. Non c'è niente, vero?
+N Ecco. Adesso non ci crede più nessuno.
+N E voi? Quel muro vuoto era piaciuto a tutti, per due secoli. L'avreste tolto, o l'avreste lasciato com'era? Scrivetelo qui sotto.
+C Pensateci bene. Io ho l'arco.
+R E una pessima mira.
