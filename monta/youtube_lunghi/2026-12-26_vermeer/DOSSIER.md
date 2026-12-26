@@ -1,6 +1,8 @@
 # Video lungo 1: il Cupido murato di Vermeer (Andrea 26/12/2026 02:02: «fallo e pubblicalo»)
 SOSTITUISCE il Veronese: sta alle Gallerie dell'Accademia e per un uso che porta guadagni serve l'autorizzazione del Ministero (Codice beni culturali 107-108; LEZIONI_COMUNI 14/12 19:25). Vermeer sta a Dresda, opera di pubblico dominio.
 
+**PRODOTTO il 26/12/2026 alle 04:48** (8:41, giudici separati 8 → 8,5 → 8,5). Correzioni ai fatti: «250 anni» non regge (ridipintura del tardo Settecento secondo Koja): nel video si dice «più di duecento anni». Fonti e citazioni in fatti.md; come rifarlo in sorgenti/LEGGIMI.md.
+
 ## Immagini (qui accanto, già scaricate; NON serve internet)
 - `prima.jpg` 1920x2511: il quadro com'era fino al 2017, con la parete vuota.
 - `dopo.jpg` 1920x2478: com'è dal 2021, col Cupido. Le due vanno ALLINEATE (omografia su finestra, ragazza, tenda; escludere la parete) prima di ogni dissolvenza.

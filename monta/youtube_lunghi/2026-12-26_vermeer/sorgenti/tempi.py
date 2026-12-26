@@ -1,0 +1,105 @@
+"""Taglia le voci riga per riga, le mette in fila e scrive tempi.json + voce.wav (48k mono)."""
+import json,re,os,subprocess,difflib,unicodedata,numpy as np,soundfile as sf
+R=48000
+S=[];k=None
+for l in open('copione.txt').read().splitlines():
+    if l.startswith('#'): k=l[1:]
+    elif l: S.append(dict(sez=k,chi=l[0],testo=l[2:]))
+for s in {x['sez'] for x in S}:
+    for i,x in enumerate([x for x in S if x['sez']==s]): x['id']=f'{s}.{i}'
+nz=lambda t:[w for w in re.findall(r"[a-z0-9]+",unicodedata.normalize('NFD',t.lower().replace("'",' ')).encode('ascii','ignore').decode())]
+src={}
+for d in ('v1','v2','v3','v4','v5'):
+    if os.path.exists(d+'/controllo.json'):
+        c=json.load(open(d+'/controllo.json'))
+        for key,v in c.items():
+            if 'parole' in v and key!='n_C2': src[key]=(f'{d}/{key}.flac',v['parole'])
+def leggi(f):
+    b=subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ar',str(R),'-ac','1','-f','f32le','-'],capture_output=True).stdout
+    return np.frombuffer(b,np.float32).copy()
+def silenzi(x,soglia=-42,minimo=.22):
+    h=R//100;n=len(x)//h;e=20*np.log10(np.sqrt((x[:n*h].reshape(n,h)**2).mean(1))+1e-9)
+    ref=np.percentile(e,90);q=e<ref+soglia+18;out=[];i=0
+    while i<n:
+        if q[i]:
+            j=i
+            while j<n and q[j]:j+=1
+            if (j-i)*.01>=minimo: out.append((i*.01,j*.01))
+            i=j
+        else:i+=1
+    return out
+righe={}
+for key in ['n_'+s for s in dict.fromkeys(x['sez'] for x in S)]+['n_C2a','n_C2b','cupido','cupido_c','ragazza']:
+    L=[x for x in S if (x['chi']=='N' and 'n_'+x['sez']==key) or (key=='n_C2a' and x['id'] in('C2.0','C2.1')) or (key=='n_C2b' and x['id'] in('C2.2','C2.4')) or (key=='cupido' and x['chi']=='C' and x['id']!='C2.5') or (key=='cupido_c' and x['id'] in ('C2.5',)) or (key=='ragazza' and x['chi']=='R')]
+    if key not in src:
+        for x in L: righe.setdefault(x['id'],None)
+        continue
+    f,W=src[key];x0=leggi(f);x0=x0/np.sqrt((x0[np.abs(x0)>.02]**2).mean())*.12
+    sil=silenzi(x0);dur=len(x0)/R
+    a=[];ia=[]   # parole del copione
+    for li,x in enumerate(L):
+        for w in nz(x['testo']): a.append(w);ia.append(li)
+    b=[];ib=[]
+    for wi,(w,s,e) in enumerate(W):
+        for t in nz(w): b.append(t);ib.append(wi)
+    pos=[None]*len(a)
+    for m in difflib.SequenceMatcher(None,a,b,autojunk=False).get_matching_blocks():
+        for q in range(m.size): pos[m.a+q]=ib[m.b+q]
+    taglio=[0.]
+    for li in range(1,len(L)):
+        i0=ia.index(li)
+        pre=max([W[pos[j]][2] for j in range(i0) if pos[j] is not None and j>=i0-3] or [0])
+        post=next((W[pos[j]][1] for j in range(i0,min(len(a),i0+4)) if pos[j] is not None),pre)
+        c=(pre+post)/2
+        cand=[(min(e,post+.6)-max(s,pre-.6),s,e) for s,e in sil if e>pre-.6 and s<post+.6]
+        if cand: _,s,e=max(cand);c=(s+e)/2
+        else: print('ATTENZIONE taglio senza pausa',L[li]['id'],pre,post)
+        taglio.append(c)
+    taglio.append(dur)
+    for li,x in enumerate(L):
+        s0,e0=taglio[li],taglio[li+1]
+        # bordi: togli silenzio
+        for s,e in sil:
+            if s<=s0+.05<e or (li==0 and s<.05): s0=max(s0,e-.06)
+            if s<e0-.02<=e+.06: e0=min(e0,s+.16)
+        seg=x0[int(s0*R):int(e0*R)].copy()
+        # pause interne troppo lunghe
+        tagli=[(s-s0+.45,e-s0-.45) for s,e in sil if s>s0+.1 and e<e0-.1 and e-s>.95]
+        par=[];pezzi=[];p=0;tolto=[]
+        for s,e in tagli: pezzi.append(seg[int(p*R):int(s*R)]);p=e;tolto.append((e,e-s))
+        pezzi.append(seg[int(p*R):]);seg=np.concatenate(pezzi)
+        n=int(.012*R)
+        if len(seg)<4*n:righe[x['id']]=None;print(x['id'],'MANCA');continue
+        seg[:n]*=np.linspace(0,1,n);seg[-n*3:]*=np.linspace(1,0,n*3)
+        idx=[j for j in range(len(a)) if ia[j]==li]
+        if not any(pos[j] is not None for j in idx) or len(seg)<R*.2:righe[x['id']]=None;print(x['id'],'MANCA');continue
+        for n_,j in enumerate(idx):
+            if pos[j] is None:
+                pr_=next((W[pos[q]][2] for q in reversed(idx[:n_]) if pos[q] is not None),s0+.05);po_=next((W[pos[q]][1] for q in idx[n_:] if pos[q] is not None),e0-.2)
+                t=(pr_+max(pr_,po_)*0)-s0;t-=sum(d for q,d in tolto if t>=q-.3);par.append([a[j],round(max(0,t),2)])
+            else:
+                t=W[pos[j]][1]-s0;t-=sum(d for q,d in tolto if t>=q-.3);par.append([a[j],round(max(0,t),2)])
+        righe[x['id']]=(seg,par)
+        mancano=[a[j] for j in idx if pos[j] is None]
+        print(x['id'],x['chi'],f'{len(seg)/R:.1f}s',f'{len(idx)/max(.1,len(seg)/R):.1f} par/s','non riconosciute:' if mancano else '',' '.join(mancano))
+# silenzi speciali: (prima, dopo)
+EXTRA=dict(json.load(open('pause.json'))) if os.path.exists('pause.json') else {}
+t=0.;out=[];tr=[];pr=None
+for x in S:
+    g=.42
+    if pr is None: g=.35
+    else:
+        if pr['sez']!=x['sez']: g=1.15
+        elif x['chi']!=pr['chi']: g=.5
+        elif x['chi']=='N': g=.5
+    g+=EXTRA.get(x['id'],0);t+=g
+    r=righe[x['id']]
+    if r is None:
+        d=len(x['testo'].split())/2.5+.4;ws=nz(x['testo']);r=(np.zeros(int(d*R),np.float32),[[w,round(i*d/len(ws),2)] for i,w in enumerate(ws)]);x['finta']=True
+    x['t0']=round(t,3);x['t1']=round(t+len(r[0])/R,3);x['parole']=[[w,round(t+s,2)] for w,s in r[1]]
+    out.append((t,r[0]));t+=len(r[0])/R;pr=x
+FINE=t+9
+v=np.zeros(int(FINE*R),np.float32)
+for s,q in out: v[int(s*R):int(s*R)+len(q)]+=q
+sf.write('voce.wav',v,R);json.dump(dict(fine=round(FINE,2),righe=S),open('tempi.json','w'),ensure_ascii=False,indent=0)
+print('durata',int(FINE//60),round(FINE%60,1),'finte:',sum(1 for x in S if x.get('finta')))
