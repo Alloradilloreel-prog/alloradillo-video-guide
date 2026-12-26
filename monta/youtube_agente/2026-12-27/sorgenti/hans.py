@@ -96,7 +96,7 @@ def mappa(c,t,e):
     p=back((e-.05)/.3); c.save(); c.translate(545,900); c.scale(max(.02,p),max(.02,p)); c.move_to(-58,10); c.curve_to(-70,-50,-10,-62,20,-40); c.curve_to(66,-30,70,30,34,46); c.curve_to(8,56,4,24,-18,38); c.curve_to(-40,50,-56,34,-58,10); c.close_path(); col(c,'#a7998b'); c.fill_preserve(); st(c,9); c.restore()
     c.save(); c.translate(545,900); q=(t*1.1)%1; c.arc(0,0,70+80*q,0,7); st(c,10,'#ffd23c') if q<.85 else c.new_path(); c.restore()
     if p>0: c.save(); c.translate(545,700); c.scale(max(.02,p),max(.02,p)); rr(c,-165,-70,330,140,28); col(c,INK); c.fill_preserve(); st(c,8,Yl); txt(c,'HANS',0,-2,72,Yl); txt(c,'1,2 km²',0,48,42); c.restore()
-    for x,k,nm,t0 in((205,'ca','CANADA',T(1,1,.25)),(775,'dk','GROENLANDIA',T(1,1,.45))):
+    for x,k,nm,t0 in((205,'ca','CANADA',T(1,1,.25)),(757,'dk','GROENLANDIA',T(1,1,.45))):
         q=back((t-t0)/.25) if t>t0 else 0
         if q>.02: c.save(); c.translate(x,1130); c.scale(q,q); bandiera(c,-95,-64,190,126,k,t); txt(c,nm,0,108,52 if k=='ca' else 40,st=INK,sw=17); c.restore()
 def draw(c,t):
@@ -179,7 +179,7 @@ def draw(c,t):
         for x,h,m in((255,0,'12:00'),(795,1,'13:00')):
             if h and u<.85: continue
             c.save(); c.translate(x,560); p=back((e-.1)/.25) if not h else 1; c.scale(p,p); rr(c,-165,-66,330,132,26); col(c,INK); c.fill_preserve(); st(c,8,Yl); txt(c,m,0,36,104,Yl); c.restore()
-        tit(c,['DOMANI'],320,150,-1,t,['#ffffff'])
+        tit(c,['DOMANI: GOLF!'],320,120,-1,t,['#ffffff'])
 eff=[(0.02,'thud'),(T(0,1,.35)+.1,'pop'),(S[1][0],'whoosh'),(T(1,1,.25),'pop'),(T(1,1,.45),'pop'),(S[2][0],'pop')]+[(S[2][0]+.2+k*.2,'tick') for k in range(9)]+[(S[3][0],'whoosh'),(T(3,1)+.3,'thud'),(T(3,2,.1),'ding'),(S[4][0],'whoosh'),(T(4,1),'boing'),(T(4,2)+.3,'thud'),(T(4,3,.05),'ding'),(S[5][0],'pop')]+[(S[6][0]+k*.27,'tick') for k in range(5)]+[(T(6,1),'pop'),(T(6,2),'pop')]+[(T(6,3)+k*.11,'tick') for k in range(8)]+[(T(6,4),'ding'),(S[7][0],'pop'),(T(7,1),'thud'),(T(7,2),'tick'),(S[8][0],'whoosh'),(T(8,1),'pop'),(T(8,2)+.1,'whoosh'),(T(8,2)+.6,'ding'),(S[9][0],'whoosh'),(S[9][0]+.6,'thud'),(S[9][1]-.15,'ding')]
 _v=base.sfx
 def boing(): t=np.arange(int(.5*SR))/SR; return (.22*np.sin(2*np.pi*(190*t+22*np.sin(2*np.pi*11*t)*np.exp(-t*4)/11*3))*np.exp(-t*6)).astype(np.float32)
