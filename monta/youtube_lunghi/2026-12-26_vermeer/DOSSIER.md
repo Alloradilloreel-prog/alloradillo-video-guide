@@ -17,7 +17,7 @@ SOSTITUISCE il Veronese: sta alle Gallerie dell'Accademia e per un uso che porta
 Fonti: https://www.skd.museum (comunicato 24/08/2021), https://gemaeldegalerie.skd.museum/en/research/vermeer/, https://vermeer.skd.museum/en/narration/, https://www.theartnewspaper.com/2021/08/24/first-full-image-of-new-vermeer-with-uncovered-cupid-released-by-dresden-museum
 
 ## Forma (dallo studio STUDIO_VIDEO_LUNGHI_26_12.md, repo agenti-gemini)
-- Orizzontale 1920x1080, 25 fps, circa 6 minuti (5:30-7:00), circa 800-850 parole. Meglio 6 minuti pieni che 8 stirati.
+- Orizzontale 1920x1080, 25 fps, circa 9 minuti (mai sotto 8:15, mai sopra 10:30), circa 1.200-1.300 parole (Andrea 26/12 02:23: 6 minuti sono pochi per le 3.000 ore). La lunghezza viene da PIÙ STORIA, mai da frasi stirate: il viaggio del quadro e le attribuzioni sbagliate, la radiografia, gli altri quadri di Vermeer dove torna lo stesso Cupido, le maschere, il riflesso nel vetro, la tenda dipinta, il lavoro al microscopio. Una sorpresa almeno ogni 90 secondi.
 - PRIMI 30 SECONDI, senza saluti e senza sigla: si apre SULLA PARETE VUOTA in primo piano. Prima frase che spiazza, del tipo: «Guardate questo muro. Non c'è niente. … È quello che abbiamo pensato tutti, per più di 250 anni.» Poi il Cupido, voce da dietro il muro: «Scusate? Io sono qui.» Poi quadro intero, chi, quando, e la promessa: chi ce l'ha messo dietro il muro, e perché cambia la lettera che lei ha in mano.
 - NOSTRA DIFFERENZA: i personaggi parlano. Il Cupido è spiritoso e offeso (è rimasto murato, ha sentito tre secoli di esperti sbagliare); la ragazza dice poche battute asciutte («Io lo sapevo.»). Le battute sono chiaramente gioco; i FATTI li dice solo la narratrice.
 - Atti: 1) il muro vuoto e la ragazza; 2) tutti sbagliano: Rembrandt, de Hooch; 3) 1979, la radiografia, e la spiegazione comoda; 4) 2017: lo sporco che non doveva esserci (seconda sorpresa, a metà); 5) il bisturi, la rivelazione lunga e silenziosa; 6) cosa cambia: la lettera, le maschere, chi l'ha murato (non si sa); 7) finale che torna alla prima frase e la rovescia, con invito a guardare i muri vuoti e una domanda per i commenti.
@@ -27,10 +27,12 @@ Fonti: https://www.skd.museum (comunicato 24/08/2021), https://gemaeldegalerie.s
 
 ## Voci (Gemini gratuito, quota circa 11 pezzi al giorno, riparte verso le 9:00)
 - Narratrice Zephyr con la ricetta di VOCE_PARLATA.md. Cupido: Puck. Ragazza: Leda.
-- Massimo 11 pezzi in tutto: narratrice 9 pezzi da circa 90 parole l'uno, Cupido 1 pezzo, ragazza 1 pezzo con pause lunghe fra le battute, da tagliare. Copione in monta/voci_gemini/yt_lungo_vermeer.json, uscita sul ramo voci-yt_lungo_vermeer. Leggere controllo.json: se manca una frase, rifare solo quel pezzo diviso in due.
-- Se la quota finisce: NON usare altre voci né la chiave a pagamento. Salvare tutto e riprendere dopo le 9:05 del giorno dopo.
+- Narratrice: circa 9-10 pezzi da 120-140 parole l'uno, in 3 copioni separati (yt_lungo_vermeer_1, _2, _3 in monta/voci_gemini/, 3-4 pezzi ciascuno), perché il controllo automatico si ferma dopo 4 minuti. Cupido 1-2 pezzi, ragazza 1 pezzo, con pause lunghe fra le battute, da tagliare.
+- DUE QUOTE: stanotte si usa quella rimasta (scade alle 9:00), dopo le 9:05 quella nuova. Partire dal copione 1 con l'apertura.
+- Leggere controllo.json: se manca una frase, rifare solo quel pezzo diviso in due. Ascoltare che la narratrice sembri la stessa: se il modello cambia, il cambio cade a inizio capitolo, e volume e timbro si pareggiano.
+- Mai altre voci, mai la chiave a pagamento, mai pezzi senza voce al posto di quelli mancanti.
 - Musica solo da reel-alloradillo/brani_yt, bassa sotto la voce. -14 LUFS.
 
 ## Uscita
-Posto preferito: 26/12 ore 15:30; se non è pronto, 26/12 ore 20:30; poi 27/12 ore 11:30. Sempre almeno 2 ore da ogni altra uscita in coda.json.
+ESCE ENTRO OGGI 26/12 (Andrea 02:23). Posto preferito 15:30; se non è pronto 20:30; ultimo 21:30. Sempre almeno 2 ore da ogni altra uscita in coda.json. Voto minimo del controllo: 7,5.
 Descrizione: prima riga che incuriosisce, capitoli con i tempi, fonti, una sola riga sul libro di Tobia con link Payhip https://payhip.com/b/x7TEp, link al sito ?da=youtube, nota IA, 3-5 hashtag. Playlist «quadri».
