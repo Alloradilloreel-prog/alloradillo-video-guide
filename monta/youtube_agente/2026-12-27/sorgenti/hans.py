@@ -14,8 +14,8 @@ vo=Racconto([
  (B_,[(5.01,6.25,"Poi arrivano i danesi:"),(6.77,7.75,"via quella bandiera,"),(8.02,8.77,"su la loro…"),(9.15,10.66,"e una bottiglia|di acquavite.")]),
  (CC,[(0.,.85,"E un biglietto:"),(.96,2.68,"«Benvenuti|sull'isola danese!»")]),
  (CC,[(2.86,4.53,"Avanti così per anni."),(4.63,5.52,"Spari: zero."),(5.55,6.20,"Feriti: zero."),(6.40,6.92,"Bottiglie:"),(7.38,7.84,"parecchie.")]),
- (D,[(0.,1.92,"Nel 2022 fanno pace:"),(2.16,3.40,"l'isola si divide,"),(3.51,5.25,"lungo una crepa|nella roccia.")]),
- (D,[(5.41,6.20,"E alla firma,"),(6.51,7.05,"indovina?"),(7.58,8.89,"Si scambiano|le bottiglie.")]),
+ (D,[(0.,1.92,"Nel 2022 fanno pace:"),(2.16,3.73,"l'isola si divide a metà,"),(3.93,5.67,"lungo una crepa|nella roccia.")]),
+ (D,[(5.83,6.62,"E alla firma,"),(6.93,7.47,"indovina?"),(8.0,9.31,"Si scambiano|le bottiglie.")]),
  (E_,FINALE)],v=1.17,gap=.12,coda=.55)
 S=vo.seg; T=vo.T; FIN=vo.dur
 def gruppi():
