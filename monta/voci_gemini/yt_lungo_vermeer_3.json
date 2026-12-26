@@ -1,0 +1,35 @@
+{
+ "nota": "Video lungo YouTube 26/12/2026 – il Cupido murato di Vermeer, parte 3",
+ "pezzi": [
+  {
+   "id": "n_C2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; tensione trattenuta, atmosfera di lavoro notturno",
+   "testo": "E adesso? Adesso bisogna decidere una cosa da far tremare le mani: togliere il muro, oppure lasciarlo lì. Toglierlo vuol dire grattare via un pezzo di un quadro famosissimo, che tutti conoscono così. E se ci si sbaglia, indietro non si torna.\nDuemiladiciotto. Decidono: si fa.\nNiente solventi: potrebbero rovinare quello che c'è sotto. Si usa un bisturi. Schölzel guarda dentro un microscopio, e con la punta della lama porta via il muro, un centimetro dopo l'altro.\nPrima appare una striscia, larga un dito. Poi un pezzetto. Poi un altro. Ci vuole più di un anno, così. E sotto, dopo tutto quel tempo, il colore di Vermeer è ancora lì."
+  },
+  {
+   "id": "n_C3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; luminosa, emozionata e poi sorniona",
+   "testo": "Settembre duemilaventuno. Il museo lo mostra al mondo. E non è tornato solo lui. Guardate la finestra: sotto le vernici scure sembrava quasi nera. È blu. E quella luce color miele, che pareva un tramonto... era vernice invecchiata. Fuori, da Vermeer, è giorno pieno.\nE adesso riguardate lei. La ragazza è la stessa. Il foglio è lo stesso. Ma prima lei era sola, davanti a un muro, e quel foglio poteva essere qualunque cosa. Una notizia. Un addio. Un conto da pagare.\nOra, sopra la sua testa, c'è il dio dell'amore. E di colpo, quella è una lettera d'amore.\nE non un amore qualsiasi. Guardate per terra, ai piedi di Cupido. Sono maschere. E lui ci cammina sopra. La maschera è la finzione, l'inganno. Per il museo di Dresda il messaggio è questo: l'amore sincero vince sulla bugia.\nChi ha coperto il Cupido, insomma, ha cancellato l'indizio più grande di tutti.\nE chi le scrive?"
+  },
+  {
+   "id": "n_D1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; sorniona, colpo di scena finale",
+   "testo": "E allora, chi è stato? Nessuno lo sa. Non c'è un nome, e non c'è una data precisa. Restano le ipotesi.\nForse un Cupido così grande non andava più di moda. Forse al padrone di casa dava fastidio. O forse qualcuno ha pensato che, senza, il quadro sembrasse di più... un Rembrandt.\nTorniamo all'inizio. Guardate questo muro. Non c'è niente, vero?\nEcco. Adesso non ci crede più nessuno.\nE voi? Quel muro vuoto era piaciuto a tutti, per due secoli. L'avreste tolto, o l'avreste lasciato com'era? Scrivetelo qui sotto."
+  },
+  {
+   "id": "ragazza",
+   "voce": "Leda",
+   "stile": "una ragazza calma, asciutta, ironica senza alzare la voce; ogni riga è una battuta a sé, con una pausa di due secondi in silenzio a ogni a capo",
+   "testo": "Era ora che lo chiedeste.\nE infatti la so. Ma nessuno me la chiede.\nElegante, sì. Sbagliata, ma elegante.\nIo ve l'avrei anche detto. Ma avevo un muro alle spalle.\nVe l'avevo detto, che sapevo qualcosa.\nAh, no. Quello non ve lo dico.\nE una pessima mira."
+  },
+  {
+   "id": "cupido_b",
+   "voce": "Puck",
+   "stile": "personaggio di un cartone per adulti: un Cupido spiritoso, offeso e un po' vanitoso, voce brillante; ogni riga è una battuta a sé, con una pausa di due secondi in silenzio a ogni a capo",
+   "testo": "Piano... piano... soffro il solletico.\nAh. C'è più luce di come ricordavo."
+  }
+ ]
+}
