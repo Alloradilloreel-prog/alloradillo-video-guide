@@ -1,0 +1,23 @@
+{
+ "nota": "Video lungo YouTube 26/12/2026 – rifatti i pezzi mancanti",
+ "pezzi": [
+  {
+   "id": "n_C2a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; tensione trattenuta, atmosfera di lavoro notturno",
+   "testo": "E adesso? Adesso bisogna decidere una cosa da far tremare le mani: togliere il muro, oppure lasciarlo lì. Toglierlo vuol dire grattare via un pezzo di un quadro famosissimo, che tutti conoscono così. E se ci si sbaglia, indietro non si torna.\nDuemiladiciotto. Decidono: si fa."
+  },
+  {
+   "id": "n_C2b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; tensione trattenuta, atmosfera di lavoro notturno",
+   "testo": "Niente solventi: potrebbero rovinare quello che c'è sotto. Si usa un bisturi. Schölzel guarda dentro un microscopio, e con la punta della lama porta via il muro, un centimetro dopo l'altro.\nPrima appare una striscia, larga un dito. Poi un pezzetto. Poi un altro. Ci vuole più di un anno, così. E sotto, dopo tutto quel tempo, il colore di Vermeer è ancora lì."
+  },
+  {
+   "id": "cupido_c",
+   "voce": "Puck",
+   "stile": "personaggio di un cartone per adulti: un Cupido spiritoso, offeso e un po' vanitoso, voce brillante; ogni riga è una battuta a sé, con una pausa di due secondi in silenzio a ogni a capo",
+   "testo": "Quanta luce! Non me la ricordavo così.\nPensateci bene. Io ho l'arco."
+  }
+ ]
+}
