@@ -1,0 +1,38 @@
+[
+ {
+  "riga": 0,
+  "testo": "La parola dollaro non è americana. Viene da una cittadina di montagna della Boèmia, oggi Repubblica Ceca.",
+  "inizio": 0.0,
+  "fine": 7.679
+ },
+ {
+  "riga": 1,
+  "testo": "Lì, più di cinquecento anni fa, tra le miniere d'argento della sua valle, i conti Shlik coniano una moneta nuova.",
+  "inizio": 7.679,
+  "fine": 15.902
+ },
+ {
+  "riga": 2,
+  "testo": "Quella cittadina, in tedesco, si chiamava Iòachimstal: valle di Gioacchino. La moneta? Iòachimstaler. Troppo lungo: diventa tàler.",
+  "inizio": 16.266,
+  "fine": 23.699
+ },
+ {
+  "riga": 3,
+  "testo": "La moneta gira l'Europa. Tàler diventa dàler, e a metà Cinquecento arriva in inglese: dòllar.",
+  "inizio": 23.699,
+  "fine": 29.139
+ },
+ {
+  "riga": 4,
+  "testo": "Nel 1792 gli Stati Uniti scelgono quel nome per la loro moneta ufficiale: il dollaro.",
+  "inizio": 29.439,
+  "fine": 36.114
+ },
+ {
+  "riga": 6,
+  "testo": "Ogni volta che dici dollaro, nomini una valle della Boèmia. E caffè? E pigiama? Il loro viaggio, tappa per tappa, è sulla mappa di alloradìllo punto com.",
+  "inizio": 36.731,
+  "fine": 46.712
+ }
+]
