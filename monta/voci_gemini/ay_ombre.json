@@ -1,0 +1,29 @@
+{
+ "nota": "Agente YouTube 27/12/2026 – enigma: quattro invitati, le ombre",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Uno di questi quattro ha appena rubato un quadro alla festa di Capodanno. Quale?\nGiurano tutti la stessa cosa: io? Stavo brindando!"
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, tono complice, sorpresa trattenuta; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Ma uno mente. E qualcosa, alle sue spalle, lo sta tradendo.\nHai sei secondi."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, colpo di scena, trionfante e divertita; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "È il numero due! Guarda le ombre: la sua ha un angolo di troppo.\nE dietro la schiena... ecco il quadro."
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, ultima frase timida e imbarazzata, da ladro colto sul fatto; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Ehm... buon anno?"
+  }
+ ]
+}
