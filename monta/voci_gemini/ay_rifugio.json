@@ -1,0 +1,35 @@
+{
+ "nota": "Agente YouTube 27/12/2026 – posti impossibili: il rifugio del Cervino",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Ti addormenti in Italia... e ti svegli in Svizzera! Senza scendere dal letto.\nÈ successo a un rifugio sopra Cervinia, a quasi tremilacinquecento metri."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, tono complice da chi sta per svelare un guaio; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Nel millenovecentottantaquattro lo costruiscono tutto in Italia.\nMa lassù il confine segue la cresta del ghiacciaio."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, sorpresa trattenuta, poi divertita; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Il ghiacciaio si ritira... e il confine cammina. Fin dentro il rifugio!\nDue terzi finiscono in Svizzera. Compresi il ristorante e gran parte dei letti."
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, divertita, sorniona; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Un turista ordina una fetta di torta e chiede: scusi, siamo in Italia o in Svizzera?\nI due Paesi un accordo l'hanno trovato: il rifugio dovrebbe restare italiano."
+  },
+  {
+   "id": "e",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, invito giocoso al pubblico, curiosa; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Il prossimo posto lo scegliete voi. A: la città che si sta spostando, chiesa compresa.\nB: l'isola dove si parla fischiando. A... o B?"
+  }
+ ]
+}
