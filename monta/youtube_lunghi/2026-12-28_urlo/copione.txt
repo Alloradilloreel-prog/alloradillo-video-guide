@@ -1,0 +1,71 @@
+#A1
+N Sull'Urlo di Munch c'è una frase scritta a matita. Chi l'ha scritta?
+N È qui, nel rosso del cielo. E dice: può averlo dipinto solo un pazzo.
+N Un critico disse: è stato un visitatore arrabbiato. Poi, nel duemilaventuno, è saltata fuori la verità.
+U Io ero qui, dentro il quadro. Bastava chiedere.
+N E su questo quadro i misteri sono tre. La frase. Queste macchie bianche: per anni hanno dato la colpa a un uccello. E una cartolina, lasciata dai ladri al posto del quadro.
+N Uno di questi tre ha salvato l'Urlo.
+#A2
+N Prima sentiamo il testimone. Questo signore sta urlando, vero?
+U No.
+N No. Guardate le mani. Si sta tappando le orecchie.
+N Munch lo racconta in un appunto del milleottocentonovantadue. Una passeggiata al tramonto, con due amici. Di colpo il cielo diventa rosso come il sangue. Gli amici vanno avanti. Lui si ferma, stanco morto, si appoggia alla staccionata, e trema. E sente un grande urlo, senza fine, che attraversa la natura.
+N Gli amici, con ogni probabilità, sono questi due, là in fondo. Tirano dritto. L'urlo non esce dalla sua bocca. Gli entra nelle orecchie.
+U E non smette più. Da centotrent'anni.
+N Perfino quel cielo, forse, c'era davvero. C'è chi pensa alla polvere di un vulcano, il Krakatoa, che in quegli anni accese i tramonti di mezzo mondo. E c'è chi pensa a nuvole rarissime, che brillano dopo il tramonto, e fanno le onde proprio così.
+#B1
+N Adesso le macchie. Eccole. Schizzi bianchi, anche addosso a lui.
+U Preferirei non parlarne.
+N Si diceva: è stato un uccello. E non era un'idea sciocca. Munch lavorava spesso all'aperto, e certi quadri li lasciava fuori, perfino in mezzo alla neve.
+N Nel duemilasedici arriva a Oslo uno scienziato belga, per studiare il quadro. Ma per dare la colpa a un uccello serve un confronto. E così, nel suo ultimo giorno in città, invece di fare il turista, cammina a testa bassa e raccoglie cacche di uccello. Una davanti al teatro dell'Opera. Una vicino al castello.
+N Poi un granello di quella macchia viene spedito in Germania, e finisce sotto un raggio X potentissimo. Risultato: gli uccelli non c'entrano niente.
+N È cera. Cera di candela.
+#B2
+N La scena possiamo solo immaginarla. È sera, nello studio di Munch c'è una candela accesa. Un movimento, forse un soffio, e la cera schizza sul quadro. Che poi non è nemmeno una tela: è un pezzo di cartone.
+N Com'è andata di preciso, non lo sa nessuno. Ma la cera è ancora lì.
+N Un incidente da niente. Eppure quelle gocce, un giorno, faranno riconoscere il quadro, in una cantina.
+U In cantina. Al buio. Ci arriviamo.
+#B3
+N Febbraio millenovecentonovantaquattro, poco prima dell'alba. Quel giorno, in Norvegia, si aprono le Olimpiadi invernali. E a Oslo, due uomini corrono verso il museo con una scala.
+N Il primo sale, e cade giù.
+N Ci riprova. Rompe la finestra, taglia il filo che regge il quadro, e lo fa scivolare lungo la scala, come su uno scivolo. In tutto, cinquanta secondi. L'allarme suona, la polizia arriva in pochi minuti. Troppo tardi.
+N Dove c'era l'Urlo, resta una cartolina. Dice: grazie per la scarsa sorveglianza.
+U Io avrei chiamato aiuto. Ma avevo le mani occupate.
+#B4
+N Munch ne ha dipinto più di uno, di Urlo. Ma questo è il più famoso, ed è sparito. Passano quasi tre mesi. Poi si fa avanti un compratore. Dice di lavorare per il Getty, un museo ricchissimo della California, ed è pronto a pagare. Gli uomini che hanno il quadro ci cascano.
+N Perché quello non è un compratore. È un poliziotto inglese.
+N Lo portano in una casa di vacanza, sul mare, a sud di Oslo. In cantina c'è qualcosa, avvolto in un lenzuolo blu. Lui toglie il lenzuolo. Ma il quadro è girato: si vede solo il dietro.
+N E sul retro del cartone c'è un altro Urlo, cominciato e abbandonato. Munch l'aveva scartato, aveva girato il cartone, e aveva ricominciato da capo.
+#B5
+N Il poliziotto lo volta. Ed eccolo. Ma è quello vero, o una copia? In quella casa non c'è un laboratorio. Però lui sa che sull'originale c'è una cosa che nessuno penserebbe di copiare.
+N Le macchie.
+N Un falsario rifà i colori, rifà la firma. Ma gli schizzi di una candela, caduti per sbaglio, uno per uno?
+N Lui guarda. E le macchie sono al loro posto. È l'Urlo vero.
+U Mai stato così contento di essere sporco.
+N Il quadro torna a casa, intatto. Quattro uomini vengono condannati. Ma poi, in appello, tre tornano liberi. Il motivo? Il poliziotto, per incastrarli, aveva usato un nome falso.
+N Il quadro è salvo. Ma sopra c'è ancora quella frase. E chi l'ha scritta, Munch lo conosceva molto bene.
+#C1
+N Chi gli ha dato del pazzo? Milleottocentonovantacinque: Munch mostra l'Urlo per la prima volta nella sua città, e le critiche sono feroci. Un critico scrive che ormai è impossibile considerarlo un uomo serio, con un cervello normale. Primo sospettato.
+N Poi, una sera, gli studenti organizzano un dibattito sui suoi quadri. Un giovane, che studia medicina, sostiene davanti a tutti che quelle opere dimostrano una cosa sola: l'autore non è sano di mente. Secondo sospettato. La parola pazzo, in pratica, l'aveva già detta in pubblico.
+#C2
+N Il terzo arriva nel millenovecentoquattro. Il quadro è in mostra a Copenaghen, un critico si avvicina, e si accorge della scritta. È la prima volta che qualcuno ne parla. E la spiegazione gli sembra ovvia: un visitatore, uno qualunque, ha tirato fuori la matita e si è sfogato.
+N Il critico, lo studente, lo sconosciuto. Un secolo dopo, molti esperti davano ancora la colpa al visitatore. Voi chi scegliete?
+#C3
+N Il museo di Oslo deve traslocare, e prima studia il quadro da vicino. Lo fotografa con l'infrarosso, una luce che noi non vediamo, ma che fa risaltare la matita.
+N Primo indizio: la matita sta sopra il colore. Quindi il quadro era già finito.
+N Secondo indizio: le lettere sono minuscole. Chi vuole offendere, scrive grande. Qui, invece, bisogna andarci vicino col naso.
+N Terzo indizio, la calligrafia. La confrontano con vecchie lettere e vecchi diari, una parola dopo l'altra. E ne trovano una identica.
+N È quella di Edvard Munch.
+#C4
+N L'ha scritta lui. Sul suo quadro più famoso.
+N Vi ricordate lo studente di medicina? Quella sera, in sala, probabilmente c'era anche Munch. E quella parola, per lui, non era un insulto come un altro. Suo padre e suo nonno avevano sofferto di quella che allora si chiamava malinconia. Sua sorella Laura era stata ricoverata in un ospedale psichiatrico. In casa Munch, della pazzia si aveva paura davvero.
+N Una spiegazione non l'ha lasciata. Per la studiosa del museo può essere una battuta amara. Come dire: per voi sono pazzo? Allora ve lo scrivo io, così fate prima. Ma sotto la battuta c'è una ferita. Quasi quarant'anni dopo, nei suoi appunti, Munch si difendeva ancora da quella storia.
+U Io l'ho visto, quella volta. Ha scritto piano piano.
+#D1
+N Nel millenovecentotto Munch crolla davvero, e si fa ricoverare. Due anni dopo, un collezionista compra l'Urlo e lo regala al museo. La frase è ancora lì.
+N Per nasconderla gli sarebbe bastata una pennellata di rosso. Non l'ha mai data.
+N Può averlo dipinto solo un pazzo. Adesso che sapete chi l'ha scritta, suona ancora allo stesso modo?
+N Voi l'avreste cancellata, o l'avreste lasciata lì? Se l'avreste lasciata, mettete mi piace. E se i quadri vi piacciono raccontati così, iscrivetevi.
+N E se volete un altro quadro con un segreto, qui c'è una ragazza che legge una lettera, davanti a un muro vuoto. Solo che quel muro non è vuoto per niente.
+U E adesso, per favore... un po' di silenzio.
+U Ecco. Grazie.
