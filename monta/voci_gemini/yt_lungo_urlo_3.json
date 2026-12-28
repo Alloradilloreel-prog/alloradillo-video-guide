@@ -1,0 +1,30 @@
+{
+ "nota": "Video lungo YouTube 28/12/2026 - L'Urlo di Munch, parte 3",
+ "pronunce": {
+  "Munch": "Munk",
+  "Getty": "Ghetti",
+  "Krakatoa": "Cracatoa",
+  "Edvard": "Èdvard",
+  "l'infrarosso": "l'infrarosso"
+ },
+ "pezzi": [
+  {
+   "id": "n_B5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; tensione che sale, poi sollievo, poi un'ombra",
+   "testo": "Il poliziotto lo volta. Ed eccolo. Ma è quello vero, o una copia? In quella casa non c'è un laboratorio. Però lui sa che sull'originale c'è una cosa che nessuno penserebbe di copiare.\nLe macchie.\nUn falsario rifà i colori, rifà la firma. Ma gli schizzi di una candela, caduti per sbaglio, uno per uno?\nLui guarda. E le macchie sono al loro posto. È l'Urlo vero.\nIl quadro torna a casa, intatto. Quattro uomini vengono condannati. Ma poi, in appello, tre tornano liberi. Il motivo? Il poliziotto, per incastrarli, aveva usato un nome falso.\nIl quadro è salvo. Ma sopra c'è ancora quella frase. E chi l'ha scritta, Munk lo conosceva molto bene."
+  },
+  {
+   "id": "n_C1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; da indagine, asciutta",
+   "testo": "Chi gli ha dato del pazzo? Milleottocentonovantacinque: Munk mostra l'Urlo per la prima volta nella sua città, e le critiche sono feroci. Un critico scrive che ormai è impossibile considerarlo un uomo serio, con un cervello normale. Primo sospettato.\nPoi, una sera, gli studenti organizzano un dibattito sui suoi quadri. Un giovane, che studia medicina, sostiene davanti a tutti che quelle opere dimostrano una cosa sola: l'autore non è sano di mente. Secondo sospettato. La parola pazzo, in pratica, l'aveva già detta in pubblico."
+  },
+  {
+   "id": "n_C2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; da indagine, curiosa",
+   "testo": "Il terzo arriva nel millenovecentoquattro. Il quadro è in mostra a Copenaghen, un critico si avvicina, e si accorge della scritta. È la prima volta che qualcuno ne parla. E la spiegazione gli sembra ovvia: un visitatore, uno qualunque, ha tirato fuori la matita e si è sfogato.\nIl critico, lo studente, lo sconosciuto. Un secolo dopo, molti esperti davano ancora la colpa al visitatore. Voi chi scegliete?"
+  }
+ ]
+}

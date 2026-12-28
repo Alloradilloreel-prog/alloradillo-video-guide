@@ -1,0 +1,30 @@
+{
+ "nota": "Video lungo YouTube 28/12/2026 - L'Urlo di Munch, parte 1",
+ "pronunce": {
+  "Munch": "Munk",
+  "Getty": "Ghetti",
+  "Krakatoa": "Cracatoa",
+  "Edvard": "Èdvard",
+  "l'infrarosso": "l'infrarosso"
+ },
+ "pezzi": [
+  {
+   "id": "n_A1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; attacco deciso che incuriosisce, senza introdurre",
+   "testo": "Sull'Urlo di Munk c'è una frase scritta a matita. Chi l'ha scritta?\nÈ qui, nel rosso del cielo. E dice: può averlo dipinto solo un pazzo.\nUn critico disse: è stato un visitatore arrabbiato. Poi, nel duemilaventuno, è saltata fuori la verità.\nE su questo quadro i misteri sono tre. La frase. Queste macchie bianche: per anni hanno dato la colpa a un uccello. E una cartolina, lasciata dai ladri al posto del quadro.\nUno di questi tre ha salvato l'Urlo."
+  },
+  {
+   "id": "n_A2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; complice, poi emozionata nel racconto del tramonto",
+   "testo": "Prima sentiamo il testimone. Questo signore sta urlando, vero?\nNo. Guardate le mani. Si sta tappando le orecchie.\nMunk lo racconta in un appunto del milleottocentonovantadue. Una passeggiata al tramonto, con due amici. Di colpo il cielo diventa rosso come il sangue. Gli amici vanno avanti. Lui si ferma, stanco morto, si appoggia alla staccionata, e trema. E sente un grande urlo, senza fine, che attraversa la natura.\nGli amici, con ogni probabilità, sono questi due, là in fondo. Tirano dritto. L'urlo non esce dalla sua bocca. Gli entra nelle orecchie.\nPerfino quel cielo, forse, c'era davvero. C'è chi pensa alla polvere di un vulcano, il Cracatoa, che in quegli anni accese i tramonti di mezzo mondo. E c'è chi pensa a nuvole rarissime, che brillano dopo il tramonto, e fanno le onde proprio così."
+  },
+  {
+   "id": "n_B1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; divertita, con sorpresa trattenuta, poi netta sulla parola cera",
+   "testo": "Adesso le macchie. Eccole. Schizzi bianchi, anche addosso a lui.\nSi diceva: è stato un uccello. E non era un'idea sciocca. Munk lavorava spesso all'aperto, e certi quadri li lasciava fuori, perfino in mezzo alla neve.\nNel duemilasedici arriva a Oslo uno scienziato belga, per studiare il quadro. Ma per dare la colpa a un uccello serve un confronto. E così, nel suo ultimo giorno in città, invece di fare il turista, cammina a testa bassa e raccoglie cacche di uccello. Una davanti al teatro dell'Opera. Una vicino al castello.\nPoi un granello di quella macchia viene spedito in Germania, e finisce sotto un raggio X potentissimo. Risultato: gli uccelli non c'entrano niente.\nÈ cera. Cera di candela."
+  }
+ ]
+}

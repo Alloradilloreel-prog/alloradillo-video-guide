@@ -1,0 +1,30 @@
+{
+ "nota": "Video lungo YouTube 28/12/2026 - L'Urlo di Munch, parte 4",
+ "pronunce": {
+  "Munch": "Munk",
+  "Getty": "Ghetti",
+  "Krakatoa": "Cracatoa",
+  "Edvard": "Èdvard",
+  "l'infrarosso": "l'infrarosso"
+ },
+ "pezzi": [
+  {
+   "id": "n_C3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; tensione che cresce indizio dopo indizio, rivelazione lenta e bassa alla fine",
+   "testo": "Il museo di Oslo deve traslocare, e prima studia il quadro da vicino. Lo fotografa con l'infrarosso, una luce che noi non vediamo, ma che fa risaltare la matita.\nPrimo indizio: la matita sta sopra il colore. Quindi il quadro era già finito.\nSecondo indizio: le lettere sono minuscole. Chi vuole offendere, scrive grande. Qui, invece, bisogna andarci vicino col naso.\nTerzo indizio, la calligrafia. La confrontano con vecchie lettere e vecchi diari, una parola dopo l'altra. E ne trovano una identica.\nÈ quella di Èdvard Munk."
+  },
+  {
+   "id": "n_C4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; commossa, lenta, senza ironia, con rispetto",
+   "testo": "L'ha scritta lui. Sul suo quadro più famoso.\nVi ricordate lo studente di medicina? Quella sera, in sala, probabilmente c'era anche Munk. E quella parola, per lui, non era un insulto come un altro. Suo padre e suo nonno avevano sofferto di quella che allora si chiamava malinconia. Sua sorella Laura era stata ricoverata in un ospedale psichiatrico. In casa Munk, della pazzia si aveva paura davvero.\nUna spiegazione non l'ha lasciata. Per la studiosa del museo può essere una battuta amara. Come dire: per voi sono pazzo? Allora ve lo scrivo io, così fate prima. Ma sotto la battuta c'è una ferita. Quasi quarant'anni dopo, nei suoi appunti, Munk si difendeva ancora da quella storia."
+  },
+  {
+   "id": "n_D1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; calda e sorniona, da chi chiude una storia",
+   "testo": "Nel millenovecentotto Munk crolla davvero, e si fa ricoverare. Due anni dopo, un collezionista compra l'Urlo e lo regala al museo. La frase è ancora lì.\nPer nasconderla gli sarebbe bastata una pennellata di rosso. Non l'ha mai data.\nPuò averlo dipinto solo un pazzo. Adesso che sapete chi l'ha scritta, suona ancora allo stesso modo?\nVoi l'avreste cancellata, o l'avreste lasciata lì? Se l'avreste lasciata, mettete mi piace. E se i quadri vi piacciono raccontati così, iscrivetevi.\nE se volete un altro quadro con un segreto, qui c'è una ragazza che legge una lettera, davanti a un muro vuoto. Solo che quel muro non è vuoto per niente."
+  }
+ ]
+}

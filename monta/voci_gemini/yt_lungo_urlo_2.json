@@ -1,0 +1,36 @@
+{
+ "nota": "Video lungo YouTube 28/12/2026 - L'Urlo di Munch, parte 2",
+ "pronunce": {
+  "Munch": "Munk",
+  "Getty": "Ghetti",
+  "Krakatoa": "Cracatoa",
+  "Edvard": "Èdvard",
+  "l'infrarosso": "l'infrarosso"
+ },
+ "pezzi": [
+  {
+   "id": "urlo",
+   "voce": "Enceladus",
+   "stile": "un signore stanchissimo, educato e un po' permaloso, voce bassa e soffiata, umorismo asciutto, mai urlato; ogni riga è una battuta a sé, con una pausa di due secondi in silenzio a ogni a capo",
+   "testo": "Io ero qui, dentro il quadro. Bastava chiedere.\nNo.\nE non smette più. Da centotrent'anni.\nPreferirei non parlarne.\nIn cantina. Al buio. Ci arriviamo.\nIo avrei chiamato aiuto. Ma avevo le mani occupate.\nMai stato così contento di essere sporco.\nIo l'ho visto, quella volta. Ha scritto piano piano.\nE adesso, per favore... un po' di silenzio.\nEcco. Grazie."
+  },
+  {
+   "id": "n_B2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; sottovoce, atmosfera di sera",
+   "testo": "La scena possiamo solo immaginarla. È sera, nello studio di Munk c'è una candela accesa. Un movimento, forse un soffio, e la cera schizza sul quadro. Che poi non è nemmeno una tela: è un pezzo di cartone.\nCom'è andata di preciso, non lo sa nessuno. Ma la cera è ancora lì.\nUn incidente da niente. Eppure quelle gocce, un giorno, faranno riconoscere il quadro, in una cantina."
+  },
+  {
+   "id": "n_B3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; tesa e veloce, da furto, con ironia",
+   "testo": "Febbraio millenovecentonovantaquattro, poco prima dell'alba. Quel giorno, in Norvegia, si aprono le Olimpiadi invernali. E a Oslo, due uomini corrono verso il museo con una scala.\nIl primo sale, e cade giù.\nCi riprova. Rompe la finestra, taglia il filo che regge il quadro, e lo fa scivolare lungo la scala, come su uno scivolo. In tutto, cinquanta secondi. L'allarme suona, la polizia arriva in pochi minuti. Troppo tardi.\nDove c'era l'Urlo, resta una cartolina. Dice: grazie per la scarsa sorveglianza."
+  },
+  {
+   "id": "n_B4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice, ritmo vivace da racconto di un giallo vero; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Munk con la k finale; da spionaggio, sorniona",
+   "testo": "Munk ne ha dipinto più di uno, di Urlo. Ma questo è il più famoso, ed è sparito. Passano quasi tre mesi. Poi si fa avanti un compratore. Dice di lavorare per il Ghetti, un museo ricchissimo della California, ed è pronto a pagare. Gli uomini che hanno il quadro ci cascano.\nPerché quello non è un compratore. È un poliziotto inglese.\nLo portano in una casa di vacanza, sul mare, a sud di Oslo. In cantina c'è qualcosa, avvolto in un lenzuolo blu. Lui toglie il lenzuolo. Ma il quadro è girato: si vede solo il dietro.\nE sul retro del cartone c'è un altro Urlo, cominciato e abbandonato. Munk l'aveva scartato, aveva girato il cartone, e aveva ricominciato da capo."
+  }
+ ]
+}
