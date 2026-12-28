@@ -7,3 +7,4 @@ Musica: SOLO `reel-alloradillo/brani_yt/` (Raccolta audio YouTube). Percorso con
 - `esempi/`: i video del 21-22/12. Uso: `PYTHONPATH=.. python3 trova.py s` (provini) e `... r` (video finale NOME_v.mp4).
 Per i video parlati (specchio, baarle, te) servono i file voce del ramo `voci-NOME` di questo repo: i percorsi in testa ai file sono da adattare.
 Zone libere: niente testo sotto y 1540 né oltre x 950 (bolle e titoli lunghi); logo piccolo in alto a sinistra.
+- `allinea.py` (28/12/2026): classe `Parlato`, taglia le voci SOLO nei silenzi veri e aggancia i sottotitoli al ritmo della voce. Usare questa per i nuovi video parlati, non più i tempi scritti a mano dal riascolto (sbagliano fino a 3 secondi vicino alle pause). Esempi: youtube_agente/2026-12-28/sorgenti.
