@@ -1,0 +1,11 @@
+{
+ "nota": "Fabbrica video giro 21 (28/12/2026): Short Parole in viaggio DOLLARO, copione v6 (cieca 8, Q-01 8,5). Un solo pezzo per pronunce uguali (regola nomi stranieri 27/12).",
+ "pezzi": [
+  {
+   "id": "narr",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una scoperta sorprendente ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola, ultima frase complice e sorridente; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo; pronuncia sempre Boèmia con l'accento sulla è, Shlik come si scrive, Iòachimstal e Iòachimstaler con l'accento sulla ò, tàler e dàler con l'accento sulla prima a, dòllar con l'accento sulla o, alloradìllo tutto attaccato con l'accento su dì; le parole straniere sempre nello stesso modo ogni volta",
+   "testo": "La parola dollaro non è americana. Viene da una cittadina di montagna della Boèmia, oggi Repubblica Ceca.\nLì, più di cinquecento anni fa, tra le miniere d'argento della sua valle, i conti Shlik coniano una moneta nuova.\nQuella cittadina, in tedesco, si chiamava Iòachimstal: valle di Gioacchino. La moneta? Iòachimstaler. Troppo lungo: diventa tàler.\nLa moneta gira l'Europa. Tàler diventa dàler, e a metà Cinquecento arriva in inglese: dòllar.\nNel millesettecentonovantadue gli Stati Uniti scelgono quel nome per la loro moneta ufficiale: il dollaro.\nOgni volta che dici dollaro, nomini una valle della Boèmia. E caffè? E pigiama? Il loro viaggio, tappa per tappa, è sulla mappa di alloradìllo punto com."
+  }
+ ]
+}
