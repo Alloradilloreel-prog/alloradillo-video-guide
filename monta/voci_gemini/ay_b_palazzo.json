@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 28/12/2026 – il palazzo che girò con 600 persone dentro, Indianapolis 1930",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Questo palazzo pesa undicimila tonnellate. E sta girando su sé stesso... con seicento persone dentro. Che lavorano!\nIndianapolis, millenovecentotrenta. La società dei telefoni vuole una sede più grande, proprio lì. Ma i telefoni non si possono spegnere.\nAllora sollevano il palazzo, lo mettono sui rulli... e lo girano di novanta gradi. Quaranta centimetri all'ora."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, divertita, sorniona",
+   "testo": "Luce, acqua e telefoni restano attaccati: fili e tubi, li hanno allungati apposta. E la passerella d'ingresso si muove insieme al palazzo.\nDopo un mese è arrivato. E qualcuno, dentro, giurò di non essersi accorto di niente.\nDomani: un gigante di pietra... e il falso di un falso."
+  }
+ ]
+}

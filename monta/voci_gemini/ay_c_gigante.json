@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 28/12/2026 – il gigante di Cardiff, il falso del falso, 1869",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Scavano un pozzo... e trovano un gigante! Tre metri, tutto di pietra.\nStato di New York, milleottocentosessantanove. È un uomo pietrificato, dicono. E la gente fa la fila: cinquanta centesimi a testa.\nInvece l'aveva fatto scolpire un venditore di sigari, per beffare tutti. Invecchiato con l'acido... e poi sepolto."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, divertita, sorniona",
+   "testo": "Un impresario furbo vuole il gigante. Gli dicono di no. Allora se ne fa fare una copia... e annuncia che il falso è l'altro!\nI padroni corrono dal giudice. E il giudice, si racconta, risponde: portatelo qui a giurare che è vero.\nOggi il gigante è in un museo. Ed è autentico: un autentico falso."
+  }
+ ]
+}

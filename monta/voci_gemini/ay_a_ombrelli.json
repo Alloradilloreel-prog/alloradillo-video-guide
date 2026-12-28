@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 28/12/2026 – enigma: quattro ombrelli, uno asciutto",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Uno di questi quattro ha appena rubato un libro antico dalla biblioteca. Quale?\nFuori diluvia, e giurano tutti la stessa cosa: io? Sono appena entrato!\nMa uno mente. Hai sei secondi."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, trionfante e divertita; l'ultima frase timida e imbarazzata, da ladro colto sul fatto",
+   "testo": "È il numero tre! Guarda gli ombrelli: gocciolano tutti... il suo è asciutto.\nAltro che appena entrato: era qui da un pezzo. E dentro l'ombrello... ecco il libro!\nEhm... aspettavo che spiovesse?"
+  }
+ ]
+}
