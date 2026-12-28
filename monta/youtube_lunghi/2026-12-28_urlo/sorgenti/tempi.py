@@ -56,6 +56,7 @@ for key in dict.fromkeys(chiave(x) for x in S):
         cand=[(min(e,post+.6)-max(s,pre-.6),s,e) for s,e in sil if e>pre-.6 and s<post+.6]
         if cand: _,s,e=max(cand);c=(s+e)/2
         else: print('ATTENZIONE taglio senza pausa',L[li]['id'],pre,post)
+        c=CFG.get('tagli',{}).get(L[li]['id'],c)   # taglio a mano se il riascolto dice che una parola e' finita nella riga sbagliata
         taglio.append(c)
     taglio.append(dur)
     for li,x in enumerate(L):

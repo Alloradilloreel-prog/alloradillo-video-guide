@@ -8,7 +8,7 @@ def ingr(fr,x,y,r,c,bordo=(255,226,40)):
 def base(dx=0,w=5600,cy=2150):return cv2.convertScaleAbs(vista('P',(1920+dx,cy,w)),alpha=1.22,beta=8)
 # 1: quadro riconoscibile a destra, lente sulla frase a sinistra, CHI E' STATO?
 fr=np.clip(cv2.GaussianBlur(vista('P',(1900,800,3000)),(0,0),26)*.62,0,255).astype(np.uint8);q=cv2.convertScaleAbs(M['P'][1][OY//2:(OY+4300)//2,OX//2:(OX+QW-250)//2],alpha=1.25,beta=8);q=cv2.convertScaleAbs(vista('P',(1960,1900,3560)),alpha=1.2,beta=2)[:,300:1320];q=cv2.resize(M['P'][1][(OY+480)//2:(OY+3780)//2,(OX+640)//2:(OX+QW-420)//2],None,fx=.65,fy=.65,interpolation=cv2.INTER_AREA);q=cv2.convertScaleAbs(q,alpha=1.22,beta=2);attacca(fr,q,1470,545,930,0)
-fr=ingr(fr,520,390,340,(1275,697,600));freccia(fr,(850,330),(1120,235),1,rgb=ROS2,sp=24,curva=-.15);posa(fr,testo('CHI È STATO?',126,wg=900,al='c',lar=3000),500,900,1,True);fin(fr,1)
+fr=ingr(fr,520,390,340,(1275,697,600));ellisse(fr,1143,72,150,42,1,rgb=(255,235,40),sp=13);freccia(fr,(872,300),(1085,135),1,rgb=(255,235,40),sp=24,curva=.12);posa(fr,testo('CHI È STATO?',126,wg=900,al='c',lar=3000),500,900,1,True);fin(fr,1)
 # 2: solo volto grande + scritta a matita rossa sopra
 fr=cv2.convertScaleAbs(vista('P',(1500,2550,2700)),alpha=1.28,beta=8);posa(fr,testo('PAZZO?',250,wg=900,al='c',col=(255,226,40)),600,220,1,True);posa(fr,testo('chi l’ha scritto?',118,wg=850,al='c'),600,420,1,True);fin(fr,2)
 # 3: quadro intero largo, cerchio sul cielo, freccia

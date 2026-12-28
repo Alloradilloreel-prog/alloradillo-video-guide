@@ -196,7 +196,7 @@ def candela(t,D,tS):
             for i in range(4):li(c,[(120,470+i*36),(120+380*min(1,(t-tS)*3),470+i*36+8*math.sin(t*9+i))],(210,220,236),7,.5*(1-(t-tS)/.7))
         rg=np.random.default_rng(3)
         for i in range(26):
-            u=(t-tS-.1)/.55;X,Y=1180+rg.random()*430,420+rg.random()*430
+            u=(t-tS-.1)/.55;X,Y=(1500+rg.random()*150,600+rg.random()*190) if i%6 else (1335+rg.random()*20,660+rg.random()*50)
             if u>0:
                 v=min(1,u);x=640+(X-640)*v;y=550+(Y-550)*v-190*math.sin(v*3.14)*(1-.3*i/26);ce(c,x,y,4+rg.random()*5,(250,246,236),1,(5+rg.random()*(9 if u>1 else 3)))
     return pitt(tela(fr,f))
@@ -205,7 +205,6 @@ def furto(t,K):
     """K: tempi locali di arriva, cade, sale, rompe, scivola, fine"""
     fr=sfum((16,24,50),(58,76,116),0,800)
     def f(c):
-        ce(c,1610,170,64,(238,232,206));ce(c,1610,170,120,(238,232,206),.10)
         for y in (120,250,370):fascia(c,y,20,24,(66,84,126),t,y,a=.45)
         ret(c,330,200,1000,640,(112,72,62));ret(c,330,200,1000,34,(152,110,92));ret(c,300,176,1060,30,(170,130,108))
         for i,x in enumerate((420,640,860,1080)):
@@ -231,14 +230,16 @@ def furto(t,K):
             u=t/K['arriva'];x=1920-740*u+0;y=960
             persona(c,x+330,y,.8,R2,t*13,.4,(1.3,1.3),'cappuccio',-1,LU);persona(c,x+20,y,.8,R1,t*13+1,.4,(1.3,1.3),'cappuccio',-1,LU);scala(c,(x+400,y-190),(x-70,y-200))
         else:
-            scala(c,B,A);persona(c,1330,960,.8,R2,None,0,(-1.6,-1.9),'cappuccio',-1,LU)
+            scala(c,B,A)
+            if K.get('via'):neve(c,t,80,6,.8);return
+            persona(c,1330,960,.8,R2,None,0,(1.6,1.9) if t<K['cade'] or t>K['cade']+1.6 else (2.6,2.5),'cappuccio',-1,LU)
             tc=K['cade']
             if t<tc:p=pt(.62*ss((t-K['arriva'])/max(.2,tc-K['arriva'])));persona(c,p[0]+22,p[1]+40,.72,R1,t*9,0,(2.7,2.4),'cappuccio',-1,LU)
             elif t<tc+.55:
-                u=(t-tc)/.55;p=pt(.62);c.save();c.translate(p[0]+60-190*u*-1+0,p[1]-60+ (900-p[1])*u*u);c.rotate(2.2*u);persona(c,0,140,.72,R1,t*14,0,(2.2,-2.4),'cappuccio',-1,LU);c.restore()
+                u=(t-tc)/.55;p=pt(.62);c.save();c.translate(p[0]-10-230*u,p[1]-60+(900-p[1])*u*u);c.rotate(-1.45*u);persona(c,0,140,.72,R1,t*14,0,(2.2,-2.4),'cappuccio',-1,LU);c.restore()
             elif t<K['sale']:
-                c.save();c.translate(1290,930);c.rotate(1.45);persona(c,0,150,.72,R1,None,0,(2.2,-1.2),'cappuccio',-1,LU);c.restore()
-                for i in range(12):q=min(1,(t-tc-.55)/.5);ce(c,1290+(i-6)*34*q,925-90*math.sin(q*3.1)*(1+(i%3)*.4),9*(1.2-q),(240,244,250),1-q*.7)
+                c.save();c.translate(770,930);c.rotate(-1.45);persona(c,0,150,.72,R1,None,0,(2.2,-1.2),'cappuccio',-1,LU);c.restore()
+                for i in range(12):q=min(1,(t-tc-.55)/.5);ce(c,770+(i-6)*34*q,925-90*math.sin(q*3.1)*(1+(i%3)*.4),9*(1.2-q),(240,244,250),1-q*.7)
             elif t<K['rompe']+.3:p=pt(min(.93,.93*ss((t-K['sale'])/max(.3,K['rompe']-K['sale']))));persona(c,p[0]+22,p[1]+40,.72,R1,t*9,0,(2.7,2.4),'cappuccio',-1,LU)
         if K['rompe']<t<K['rompe']+.8:
             rg=np.random.default_rng(1);u=t-K['rompe']
@@ -330,9 +331,9 @@ def tribunale(t,D,tL,tN):
             ret(c,x-150,300-640*u,300,14,(150,156,172));ret(c,x-150,740-640*u,300,14,(150,156,172));c.restore();c.new_path();c.rectangle(x-150,240,300,610);c.set_line_width(12);col(c,(110,104,110));c.stroke()
     return pitt(tela(fr,f))
 # ---------- frase
-def giornale(t,D,tE,righe=('«Un uomo serio, con un','cervello normale?»','Impossibile, ormai.')):
+def giornale(t,D,tE,righe=('Un uomo serio, con un','cervello normale?','Impossibile, ormai.')):
     fr=piatto((52,44,46));im=np.full((900,1240,3),(206,226,236),np.uint8);im=(im*TEX[:900,:1240]).clip(0,255).astype(np.uint8);a=Image.fromarray(im[:,:,::-1]);d=ImageDraw.Draw(a)
-    d.text((60,36),'Oslo, 1895',font=font(CS,56),fill=(60,54,56));d.line((60,116,1180,116),fill=(60,54,56),width=5)
+    d.text((60,36),'Kristiania (oggi Oslo), 1895',font=font(CS,56),fill=(60,54,56));d.line((60,116,1180,116),fill=(60,54,56),width=5)
     f=font(FR,86,800);u=ss((t-tE)/1.3)
     for i,s in enumerate(righe):
         y=160+i*124;L=f.getlength(s);k=min(1,max(0,u*len(righe)-i))
@@ -373,7 +374,7 @@ def matita(fr,cam,u,x=1.):
     k=cv2.warpAffine(m,np.float32([[s,0,W/2+s*(MX-cx)],[0,s,H/2+s*(MY-cy)]]),(W,H),flags=cv2.INTER_LINEAR)[...,None]*u*.86
     return (fr*(1-k)+np.array([44,22,24])*k).astype(np.uint8)
 FRASE=matita(vista('P',(1055,715,860)).copy(),(1055,715,860),1.)[330:830]
-SOSP=(('il critico','cilindro',(.3,1.7)),('lo studente','capelli',(.3,2.3)),('un visitatore','berretto',(.3,1.2)))
+SOSP=(('critico, 1895','cilindro',(.3,1.7)),('studente, 1895','capelli',(.3,2.3)),('visitatore','berretto',(.3,1.2)))
 def bacheca(t,T,tt,scelta=None):
     """tt: quando compare ciascuno dei tre sospettati (assoluto); scelta: quanti barrati"""
     fr=piatto((116,78,52));fr=(fr*(1+.6*(TEX-1))).clip(0,255).astype(np.uint8);attacca(fr,FRASE,960,235,1240,0,bordo=((250,243,228),12))
@@ -383,7 +384,7 @@ def bacheca(t,T,tt,scelta=None):
         x=370+i*590;im=np.full((560,460,3),(214,232,242),np.uint8);im[24:440,24:436]=((86,64,46),(74,92,60),(54,58,120))[i];b=np.zeros((560,460,4),np.uint8);sf=cairo.ImageSurface.create_for_data(b,cairo.FORMAT_ARGB32,460,560);c=cairo.Context(sf);c.set_line_cap(cairo.LINE_CAP_ROUND);c.set_line_join(cairo.LINE_JOIN_ROUND);c.rectangle(24,24,412,416);c.clip()
         persona(c,215,640,1.12,(22,22,32),None,0,br,cap,1,(190,170,130))
         if i==2:li(c,[(330,300),(372,236)],ORO,10)
-        k=b[...,3:]/255.;im=(im*(1-k)+b[...,:3]).clip(0,255).astype(np.uint8);a=Image.fromarray(im[:,:,::-1]);d=ImageDraw.Draw(a);f=font(FR,56,700);d.text(((460-f.getlength(n))/2,458),n,font=f,fill=(28,26,34));im=np.asarray(a)[:,:,::-1].copy()
+        k=b[...,3:]/255.;im=(im*(1-k)+b[...,:3]).clip(0,255).astype(np.uint8);a=Image.fromarray(im[:,:,::-1]);d=ImageDraw.Draw(a);f=font(FR,52,700);d.text(((460-f.getlength(n))/2,458),n,font=f,fill=(28,26,34));im=np.asarray(a)[:,:,::-1].copy()
         attacca(fr,im,x,720+40*(1-u),420,(-3,2,-2)[i],u)
         tela(fr,lambda c:(li(c,[(960,398),(960+(x-960)*u,398+86*u)],(200,40,34),6),ce(c,x,484,13,(220,50,40))))
     return fr
@@ -399,6 +400,7 @@ def linea(t,D,V,ur):
     return fr
 def famiglia(t,D,tt,n4=None):
     fr=piatto((56,36,40));fr=(fr*TEX*VIG3).clip(0,255).astype(np.uint8);N=(('il nonno','cilindro'),('il padre','bombetta'),('Laura, la sorella','capelli'),('Edvard',None))
+    tela(fr,lambda c:[(ce(c,300+i*440,430,176,(150,110,56),.55,226),ce(c,300+i*440,430,154,(74,50,50),1,204)) for i in range(4)])
     for i,(n,cap) in enumerate(N):
         o=ss((t-tt[i])/.5)
         if o<=0:continue

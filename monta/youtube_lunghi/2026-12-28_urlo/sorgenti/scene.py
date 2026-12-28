@@ -68,14 +68,14 @@ def scritta(t0,t1,txt,sz=120,x=110,y=None,al='l',vel=True):
             for q,c in pz:
                 F=font(FR,sz,800);X+=F.getlength(q)-F.getlength(q.lstrip()) if q.lstrip()!=q else 0;posa(fr,testo(q.strip(),sz,wg=800,col=c,lar=4000),X,y+i*lh+(1-o)*22,o);X+=F.getlength(q.lstrip())
     SC.append((t0,t1,g))
-def nota(t0,t1,txt,sz=42,y=1004):
+def nota(t0,t1,txt,sz=50,y=994):
     w=font(CS,sz).getlength(txt)
     def g(fr,o,T):
         tela(fr,lambda c:ret(c,40,y-12,w+48,sz+30,(12,14,24),.72,14),o);posa(fr,testo(txt,sz,f=CS,col=(244,238,226),ombra=.3,lar=1840),64,y-2,o)
     SC.append((t0,t1,g))
 def battuta(r):
-    t0,t1=r['t0']-.1,r['t1']+.4;s=testo('«'+r['testo']+'»',74,f=CI,lar=1560);h=s[1].shape[0]-80;y=1000-h;n=testo('L’URLO',36,wg=750,col=ORO)
-    def g(fr,o,T):sfuma_basso(fr,o);posa(fr,n,110,y-54,o);posa(fr,s,110,y,o)
+    t0,t1=r['t0']-.1,r['t1']+.4;s=testo('«'+r['testo']+'»',74,f=CI,lar=1560);h=s[1].shape[0]-80;y=1000-h;n=testo('L’URLO',48,wg=750,col=ORO)
+    def g(fr,o,T):sfuma_basso(fr,o);posa(fr,n,110,y-66,o);posa(fr,s,110,y,o)
     SC.append((t0,t1,g))
 for r in TJ['righe']:
     if r['chi']=='U':battuta(r)
@@ -87,7 +87,7 @@ sh(0,cam('P',TUT,(1920,2300,8400)))
 sh(a('A1.0','frase',-.12),cam('P',(1500,900,3000),(1250,800,2200)))
 sh(a('A1.0','matita',-.12),cam('P',(1055,712,1100),SCR,lambda fr,t,D,T,c:matita(fr,c,su(t,.5))))
 sh(a('A1.0','chi',-.1),cam('P',FAC,(2030,2780,1020)))
-sh(a('A1.0','scritta',-.15,2),assoluto(lambda t,D,T:bacheca(t+3,T,(0,0,0))))
+sh(a('A1.0','scritta',-.15,2),cam('P',(1260,700,760),(1290,697,600),M_,ease=0))
 sh(a('A1.1',d=-.15),cam('P',(1920,1900,6400),(1700,1200,4200),ease=0))
 sh(a('A1.1','rosso',-.1),cam('P',(1200,740,1700),(1060,712,1000),lambda fr,t,D,T,c:matita(fr,c,su(t,.4)),ease=0))
 FL=('può','averlo','dipinto','solo','un','pazzo')
@@ -101,27 +101,33 @@ def frase_it(i,t1,y=790):
 tp=frase_it('A1.1',a('A1.2',d=-.1))
 sh(a('A1.1','dice',-.15),cam('P',(900,712,820),(1010,712,820),M_,ease=0))
 sh(tp[3]-.1,cam('P',(1290,700,620),(1300,700,560),M_))
-sh(a('A1.2',d=-.15),assoluto(lambda t,D,T:bacheca(t,T,(99999,99999,a('A1.2','visitatore',-.3)))))
+sh(a('A1.2',d=-.15),cam('P',(1200,900,2700),(1150,860,2300),lambda *k:lente(*k)))
+sh(a('A1.2','visitatore',-.4),assoluto(lambda t,D,T:bacheca(t,T,(99999,99999,a('A1.2','visitatore',-.35)))))
 sh(a('A1.2','poi',-.1),cam('I',(1055,712,1300),SCR))
+nota(a('A1.2','poi',0),a('A1.3',d=-.25),'Effetto nostro sulla foto del quadro, non è la ripresa del museo')
 sh(a('A1.3',d=-.2),cam('P',VOLTO,(2030,2770,1380),parla()))
 scritta(a('A1.0','chi',-.05),a('A1.1',d=-.1),'*Chi* l’ha scritta?',150)
 sh(a('A1.4',d=-.2),cam('P',TUT,(1920,2383,8600)))
 sh(a('A1.4','frase',-.15),cam('P',(1055,712,1000),SCR,M_))
 sh(a('A1.4','macchie',-.35),cam('P',(2850,3850,1700),MAC,lambda fr,t,D,T,c:cera(fr,c,su(t-.2,.4),T)))
 sh(a('A1.4','cartolina',-.3),lambda t,D,T:cartolina(t+.25,D,.5))
+nota(a('A1.4','cartolina',.1),a('A1.5',d=-.25),'Disegno nostro')
+nota(a('B5.2','schizzi',.2),a('B5.3',d=-.25),'Così lo ha raccontato lui, Charles Hill')
+scritta(a('C3.3','trovano',-.15),z('C3.3',.3),'Calligrafia *identica*',130)
 sh(a('A1.5',d=-.2),cam('P',(1920,2383,7600),(1980,2600,4200)))
 for k,(w,n) in enumerate((('frase','1'),('macchie','2'),('cartolina','3'))):
     t1=(a('A1.4','macchie',-.4),a('A1.4','cartolina',-.35),a('A1.5',d=-.25))[k];SC.append((a('A1.4',w,-.1),t1,lambda fr,o,T,n=n:posa(fr,testo(n,300,wg=850,col=ORO),90,30,o)))
+nota(a('A1.2',d=.05),a('A1.2','visitatore',-.45),'«Kan kun være malet af en gal Mand!»',68,960)
 scritta(a('A1.4','misteri',-.1),a('A1.4','frase',-.2),'*3* misteri',190)
 scritta(a('A1.5','uno',0),z('A1.5',.4),'*Uno* l’ha salvato',150)
-nota(a('B5.6','frase',-.2),a('B5.6','conosceva',-.8),'Tratti a matita rinforzati da noi, per renderli leggibili')
+nota(a('B5.6','frase',-.2),z('B5.6',.2),'«Kan kun være malet af en gal Mand!»',68,960)
 nota(a('A1.1',d=0),a('A1.1','dice',-.1),'Tratti a matita rinforzati da noi, per renderli leggibili')
 # ---------------- A2
 sh(a('A2.0',d=-.5),cam('P',(2030,2900,3000),(2030,2800,1900)),.35)
 sh(a('A2.0','urlando',-.3),cam('P',FAC,(2020,2860,860)))
 sh(a('A2.1',d=-.25),cam('P',(2030,2760,1500),(2030,2760,1460),parla(26)))
-sh(a('A2.2','guardate',-.25),cam('P',(1700,2750,900),(1690,2700,780)))
-sh(a('A2.2','tappando',-.3),cam('P',(2330,2700,900),(2340,2680,800)))
+sh(a('A2.2','guardate',-.25),cam('P',(2030,2850,1800),(2030,2860,1560)))
+sh(a('A2.2','tappando',-.3),cam('P',(2260,2880,1250),(2290,2860,1080)))
 sh(a('A2.2','orecchie',.45),cam('P',(2030,2760,1700),(2030,2760,1500)))
 scritta(a('A2.2','tappando',-.1),a('A2.3',d=-.2),'Si tappa le *orecchie*',130)
 sh(a('A2.3',d=-.2),cam('P',(1200,2600,3600),(1000,2400,2600)),.3)
@@ -145,7 +151,7 @@ sh(a('A2.6','polvere',-.5),lambda t,D,T:vulcano(t+.6,D))
 sh(a('A2.6','tramonti',-.5),cam('P',(1900,800,3400),(1900,800,2600)))
 sh(a('A2.6','nuvole',-.6),lambda t,D,T:madreperla(t,D),.3)
 sh(a('A2.6','onde',-.6),cam('P',(1500,700,2000),(2300,820,2000),ease=.2))
-scritta(a('A2.6','polvere',0),a('A2.6','tramonti',-.55),'Il *vulcano*?',130);scritta(a('A2.6','nuvole',.1),a('A2.6','onde',-.65),'Le *nuvole* madreperla?',130)
+scritta(a('A2.6','polvere',0),a('A2.6','tramonti',-.55),'*1883*: il vulcano?',130);scritta(a('A2.6','nuvole',.1),a('A2.6','onde',-.65),'Le *nuvole* madreperla?',130)
 # ---------------- B1
 sh(a('B1.0',d=-.6),cam('P',(2600,3500,3400),MAC),.35)
 sh(a('B1.0','schizzi',-.25),cam('P',(2950,3850,1100),(3000,3900,900),lambda fr,t,D,T,c:cera(fr,c,su(t,.6),T)))
@@ -206,7 +212,7 @@ def olimpia(t,D):
         u=t/3.6;x=1500-1300*u;y=520+430*u+40*math.sin(u*7);persona(c,x,y+60,.8,(190,56,40),None,.8,(.9,1.2),'berretto',-1);li(c,[(x-120,y+76),(x+110,y+42)],(30,34,54),12);neve(c,t,120)
     return pitt(tela(fr,f))
 sh(a('B3.0','oslo',-.3),zoomma(fur,1500,820,1.45,1.25),.2)
-sh(a('B3.1',d=-.05),zoomma(fur,1130,700,1.35,1.4))
+sh(a('B3.1',d=-.05),zoomma(fur,1020,700,1.3,1.35))
 sh(a('B3.2',d=-.1),zoomma(fur,1060,640,1.3,1.5))
 sh(a('B3.2','rompe',-.25),zoomma(fur,960,480,1.9,2.1))
 def filo(fr,t,D,T,c):
@@ -224,7 +230,7 @@ def cron(t,D,T):
 sh(a('B3.2','cinquanta',-.5),cron,.2);scritta(a('B3.2','cinquanta',0),a('B3.2','allarme',-.4),'*50* secondi',170)
 def allarme(t,D,T):
     fr=_furto_fine(T);k=.5+.5*math.sin(t*6);m=np.exp(-(((xx-300)/900)**2+((yy-400)/700)**2))[...,None];return np.clip(fr+np.array([20,10,120])*k*m*.8+np.array([130,30,10])*(1-k)*m[:,::-1]*.8,0,255).astype(np.uint8)
-def _furto_fine(T):return furto(200,dict(arriva=1,cade=2,sale=3,rompe=4,scivola=99999)) 
+def _furto_fine(T):return furto(200,dict(arriva=1,cade=2,sale=3,rompe=4,scivola=99999,via=1)) 
 sh(a('B3.2','allarme',-.3),zoomma(allarme,960,540,1.02,1.1),.2)
 sh(a('B3.3',d=-.3),lambda t,D,T:cartolina(t,D,a('B3.3','grazie',-.1)-a('B3.3',d=-.3)),.25)
 nota(a('B3.3',d=.3),z('B3.3',.1),'Disegno nostro, testo tradotto')
@@ -232,7 +238,11 @@ sh(a('B3.4',d=-.2),cam('P',(2030,2850,1900),(2030,2820,1700),parla()))
 # ---------------- B4
 sh(a('B4.0',d=-.5),cam('P',TUT,(1920,2383,8200)),.3)
 def sparito(fr,t,D,T,c):
-    u=ss((T-a('B4.0','sparito',-.1))/.6);x0,y0=pw((0,0),c);x1,y1=pw((QW,QH),c);k=np.zeros((H,W),np.float32);k[max(0,int(y0)):int(y1),int(x0):int(x1)]=u;return np.clip(fr*(1-k[...,None])+np.array([70,54,44])*k[...,None]*(.8+.2*TEX),0,255).astype(np.uint8)
+    u=ss((T-a('B4.0','sparito',-.1))/.6);x0,y0=pw((0,0),c);x1,y1=pw((QW,QH),c);k=np.zeros((H,W),np.float32);k[max(0,int(y0)):int(y1),int(x0):int(x1)]=u;return np.clip(fr*(1-k[...,None])+np.array([70,54,44])*k[...,None]*(.8+.2*TEX),0,255).astype(np.uint8) if u<=0 else _vuoto(fr,k,u,x0,y0,x1,y1)
+def _vuoto(fr,k,u,x0,y0,x1,y1):
+    f=np.clip(fr*(1-k[...,None])+np.array([70,54,44])*k[...,None]*(.8+.2*TEX),0,255).astype(np.uint8)
+    def g(c):c.rectangle(x0+6,max(12,y0+6),x1-x0-12,min(H-24,y1-y0-12));c.set_dash([18,16]);c.set_line_width(6);col(c,(190,198,214),.8*u);c.stroke()
+    tela(f,g);posa(f,testo('?',330,wg=850,col=ORO,ombra=.3),(x0+x1)/2,520,u,True);return f
 S[-1][1]=cam('P',TUT,(1920,2383,8200),sparito)
 sh(a('B4.0','passano',-.2),lambda t,D,T:calendario(t,D),.2)
 def calendario(t,D):
@@ -260,8 +270,14 @@ sh(a('B4.2',d=-.3),lambda t,D,T:casa(t,D),.25)
 _t6=a('B4.2','cantina',-.3);sh(_t6,lambda t,D,T:cantina(T-_t6,a('B4.2','toglie',-.1)-_t6,9999),.25)
 sh(a('B4.3',d=-.2),zoomma(lambda t,D,T:cantina(9,0,9999),960,560,1.15,1.75))
 nota(a('B4.2','dietro',-.2),a('B4.3','altro',-.25),'Il retro è una nostra ricostruzione libera')
-sh(a('B4.3','girato',-.4),zoomma(lambda t,D,T:cantina(t,-5,.35),960,560,1.3,1.2),.2)
-scritta(a('B4.3','altro',-.1),a('B4.3','girato',-.5),'Un *altro* Urlo',140)
+def scarto(t,D,T):
+    fr=sfum((46,42,50),(20,20,28));pitt(fr,False);attacca(fr,RETRO,960,540,760*(1+.05*t/D),-2);u=ss((t-.35)/.25);v=ss((t-.65)/.25)
+    def f(c):
+        if u>0:li(c,[(640,170),(640+640*u,170+740*u)],ROSSO,34)
+        if v>0:li(c,[(1280,170),(1280-640*v,170+740*v)],ROSSO,34)
+    return tela(fr,f)
+sh(a('B4.3','scartato',-.35),scarto,.15)
+scritta(a('B4.3','altro',-.1),a('B4.3','scartato',-.4),'Un *altro* Urlo',140)
 # ---------------- B5
 _t7=a('B5.0',d=-.45)
 sh(_t7,zoomma(lambda t,D,T:cantina(T-_t7+5,-5,a('B5.0','volta',-.2)-_t7+5),960,560,1.1,1.35),.3)
@@ -274,8 +290,16 @@ def copie(t,D):
 sh(a('B5.0','casa',-.5),cam('P',(1920,2700,3600),(2400,3200,2600),lambda fr,t,D,T,c:(fr*(.4+.6*np.exp(-(((xx-960)/520)**2+((yy-540)/420)**2))[...,None])).astype(np.uint8)))
 sh(a('B5.1',d=-.2),cam('P',(2700,3700,2100),MAC,lambda fr,t,D,T,c:cera(fr,c,su(t,.3),T,.55)))
 scritta(a('B5.1',d=0),z('B5.1',.45),'Le *macchie*',190)
+_a=cv2.imread('urlo.jpg');_k=np.zeros(_a.shape[:2],np.uint8);_k[3150:4600,1450:3560]=(cv2.dilate(CERA,np.ones((9,9)))>.12)*255
+_pul=cv2.inpaint(_a[3100:4650,1400:3600],_k[3100:4650,1400:3600],7,cv2.INPAINT_TELEA);_fa=_a.copy();_fa[3100:4650,1400:3600]=_pul
+def _tinta(q):
+    q=cv2.convertScaleAbs(q,alpha=1.12,beta=3);h=cv2.cvtColor(q,cv2.COLOR_BGR2HSV).astype(np.float32);h[...,1]=np.clip(h[...,1]*1.08,0,255);return cv2.cvtColor(h.astype(np.uint8),cv2.COLOR_HSV2BGR)
+MINIF=_tinta(cv2.resize(_fa,(800,993),interpolation=cv2.INTER_AREA));_zone=[cv2.resize(_tinta(i[3320:4420,2380:3480]),(440,440),interpolation=cv2.INTER_AREA) for i in (_a,_fa)];del _a,_fa,_k,_pul
+def lentina(fr,im,x,y,R0,o,rgb):
+    d=np.sqrt((xx-x)**2+(yy-y)**2);m=np.clip((R0-d)/2,0,1)[...,None]*o;p=cv2.warpAffine(im,np.float32([[R0/220,0,x-R0],[0,R0/220,y-R0]]),(W,H));k=np.clip((10-np.abs(d-R0-5))/2,0,1)[...,None]*o
+    fr[:]=((fr*(1-m)+p*m)*(1-k)+np.array(rgb[::-1])*k).astype(np.uint8)
 def falsario(t,D,T):
-    fr=sfum((58,48,50),(26,22,28));pitt(fr,False);attacca(fr,MINI,520,520,640,-2,1,bordo=((250,243,228),8));attacca(fr,MINI,1400,520,640,2,1)
+    fr=sfum((58,48,50),(26,22,28));pitt(fr,False);attacca(fr,MINI,520,520,640,-2,1,bordo=((250,243,228),8));attacca(fr,MINIF,1400,520,640,2,1)
     u=ss((T-a('B5.2','rifa',.0))/.5);v=ss((T-a('B5.2','firma',-.3))/.4);w=ss((T-a('B5.2','schizzi',-.1))/.4)
     for x,s in ((520,'vero'),(1400,'falso')):posa(fr,testo(s,64,wg=750),x,975,1,True)
     q=lambda X,Y,cx,ang:(cx+(X/QW-.5)*640,520+(Y/QH-.5)*794)
@@ -285,7 +309,7 @@ def falsario(t,D,T):
         if v>0:
             for cx in (520,1400):ellisse(fr,*q(400,4630,cx,0),110,42,v)
     else:
-        ellisse(fr,*q(2850,3850,520,0),130,130,w);ellisse(fr,*q(2850,3850,1400,0),130,130,w,rgb=(226,60,40));posa(fr,testo('?',220,wg=850,col=(236,80,56)),q(2850,3850,1400,0)[0],q(2850,3850,1400,0)[1],w,True)
+        lentina(fr,_zone[0],620,560,300,w,ORO);lentina(fr,_zone[1],1500,560,300,w,(226,60,40))
     return fr
 sh(a('B5.2',d=-.25),falsario,.2)
 sh(a('B5.3',d=-.2),cam('P',(2200,3200,2600),(2750,3700,1700),lambda fr,t,D,T,c:(fr*(.35+.65*np.exp(-(((xx-960)/560)**2+((yy-540)/460)**2))[...,None])).astype(np.uint8)))
@@ -298,7 +322,7 @@ _t8=a('B5.5','quattro',-.3);sh(_t8,lambda t,D,T:tribunale(T-_t8,D,a('B5.5','tre'
 _t9=a('B5.5','motivo',-.3);sh(_t9,lambda t,D,T:tessera_r(T-_t9,D),.2)
 def tessera_r(t,D):
     fr=tessera(.5,D,99);u=ss((t-1.6)/.35);
-    if u>0:tela(fr,lambda c:li(c,[(440,430),(440+1040*u,430-60*u)],ROSSO,24))
+    if u>0:tela(fr,lambda c:li(c,[(450,452),(450+1010*u,452-54*u)],ROSSO,12))
     return fr
 scritta(a('B5.5','tre',-.1),a('B5.5','motivo',-.4),'4 condannati, *3* liberi',110,y=70)
 sh(a('B5.6',d=-.25),cam('P',(1920,2383,8800),(1500,1500,4600)),.25)
@@ -326,8 +350,11 @@ sh(_ti[0]-.1,lambda t,D,T:bacheca(t,T,_ti),.2)
 sh(a('C1.1',d=-.3),zoomma(lambda t,D,T:dibattito(t,D),960,540,1.0,1.08),.3)
 sh(a('C1.1','sostiene',-.4),zoomma(lambda t,D,T:dibattito(t+4,D),560,470,1.7,1.85))
 sh(a('C1.1','secondo',-.35),lambda t,D,T:bacheca(t,T,_ti),.2)
-def fumetto(t0,t1,txt):SC.append((t0,t1,lambda fr,o,T:posa(fr,testo(txt,96,f=CI,lar=900),1080,300,o)))
-fumetto(a('C1.1','autore',-.3),a('C1.1','secondo',-.45),'«L’autore non è\nsano di mente»')
+def fumetto(t0,t1,txt):SC.append((t0,t1,lambda fr,o,T:posa(fr,testo(txt,96,f=CI,lar=900),1190,250,o)))
+fumetto(a('C1.1','autore',-.3),a('C1.1','secondo',-.45),'l’autore non è\nsano di mente')
+nota(a('C1.1','autore',-.3),a('C1.1','secondo',-.45),'Parole riassunte, non una citazione')
+nota(_ti[0]+.2,a('C1.1',d=-.35),'I sospettati li mettiamo in fila noi')
+nota(a('C2.1',d=0),a('C2.1','secolo',-.45),'I sospettati li mettiamo in fila noi')
 # ---------------- C2
 _an=[(1893,'dipinge l’Urlo'),(1895,'la prima mostra a casa'),(1904,'qualcuno nota la scritta')];_t11=a('C2.0',d=-.4);sh(_t11,lambda t,D,T:linea(t+3,D,_an,(0,.6,3.6)),.3)
 sh(a('C2.0','quadro',-.3),lambda t,D,T:mostra(t,D),.2)
@@ -345,12 +372,12 @@ def vandalo(t,D):
         for i in range(3):li(q,[(x+60+i*26,y+44+i*28),(x+126+i*22,y+72+i*32)],PELLE,38)
     return tela(fr,f)
 sh(a('C2.1',d=-.25),lambda t,D,T:zoom_b(t,D,T),.2)
-def zoom_b(t,D,T):
-    fr=bacheca(t,T,_ti);i=0 if T<a('C2.1','studente',-.15) else 1 if T<a('C2.1','sconosciuto',-.15) else 2;x=370+i*590
-    if T<a('C2.1','secolo',-.4):m=np.exp(-((((xx-x)/300)**4+((yy-730)/340)**4)))[...,None];fr=(fr*(.38+.62*m)).astype(np.uint8)
+def zoom_b(t,D,T,fisso=None):
+    fr=bacheca(t,T,_ti);i=fisso if fisso is not None else 0 if T<a('C2.1','studente',-.15) else 1 if T<a('C2.1','sconosciuto',-.15) else 2;x=370+i*590
+    if True:m=np.exp(-((((xx-x)/300)**4+((yy-730)/340)**4)))[...,None];fr=(fr*(.38+.62*m)).astype(np.uint8)
     return fr
-sh(a('C2.1','secolo',-.4),zoomma(lambda t,D,T:bacheca(9,T,_ti),1500,720,1.15,1.35),.2)
-sh(a('C2.1','voi',-.2),lambda t,D,T:(bacheca(9,T,_ti)*.42).astype(np.uint8),.15);scritta(a('C2.1','voi',-.1),a('C3.0',d=-.35),'*Voi* chi scegliete?',150,y=440,x=960,al='c')
+sh(a('C2.1','secolo',-.4),lambda t,D,T:zoom_b(t,D,T,2),.2)
+sh(a('C2.1','voi',-.2),lambda t,D,T:(bacheca(9,T,_ti)*np.where(yy<440,.3,.95)[...,None]).astype(np.uint8),.15);scritta(a('C2.1','voi',-.1),a('C3.0',d=-.35),'*Voi* chi scegliete?',150,y=70,x=960,al='c')
 # ---------------- C3
 sh(a('C3.0',d=-.45),cam('P',(1920,2383,9232),(1800,2100,7000)),.35)
 def infra(fr,t,D,T,c):
@@ -381,18 +408,28 @@ def mano(t,D,T):
     fr=sfum((60,46,44),(28,22,28));pitt(fr,False)
     c=(1055,712,880);im=matita(vista('P',c).copy(),c,1.)[380:700];attacca(fr,im,960,340,1500,-1,1,bordo=((250,243,228),10))
     pg=np.full((520,1500,3),(208,228,238),np.uint8);pg=(pg*TEX[200:720,:1500]).clip(0,255).astype(np.uint8);b=np.zeros((520,1500,4),np.uint8);q=cairo.Context(cairo.ImageSurface.create_for_data(b,cairo.FORMAT_ARGB32,1500,520));q.set_line_cap(cairo.LINE_CAP_ROUND);rg=np.random.default_rng(12)
+    q.transform(cairo.Matrix(1,0,-.32,1,150,0))
     for r in range(5):
-        x=60
-        while x<1380:
-            L=int(rg.integers(60,190));y=80+r*92;P=[(x+k*13,y+(-1)**k*(11+rg.random()*(26 if rg.random()<.18 else 7))) for k in range(L//13)]
-            if len(P)>2:curva(q,P,(58,60,96),5,.85)
-            x+=L+46
+        x=50;y=92+r*92
+        while x<1330:
+            P=[(x,y)]
+            for _ in range(int(rg.integers(2,8))):
+                g=rg.choice(['n','e','l','u','g','a','d','m','t'],p=[.18,.2,.09,.1,.07,.13,.08,.07,.08]);h=17+rg.random()*4
+                if g in 'nm':
+                    for _ in range(1 if g=='n' else 2):P+=[(x+3,y-h),(x+13,y-h),(x+15,y)];x+=16
+                elif g in 'ea':P+=[(x+12,y-h*.6),(x+7,y-h),(x,y-h*.5),(x+5,y),(x+15,y-2)];x+=15
+                elif g=='u':P+=[(x+2,y-h),(x+4,y),(x+13,y-2),(x+14,y-h),(x+17,y)];x+=17
+                elif g in 'ld':P+=[(x+14,y-h*2.3),(x+6,y-h*2.6),(x+3,y-h),(x+6,y),(x+14,y-2)];x+=14
+                elif g=='t':P+=[(x+6,y-h*1.9),(x+5,y),(x+14,y-3)];x+=14
+                else:P+=[(x+11,y-h),(x+2,y-h*.7),(x+8,y-3),(x+13,y-h),(x+9,y+h*1.2),(x-3,y+h),(x+15,y-3)];x+=16
+            curva(q,P,(50,52,92),3.6,.9);x+=26+rg.random()*14
     k=b[...,3:]/255.;pg=(pg*(1-k)+b[...,:3]).clip(0,255).astype(np.uint8);attacca(fr,pg,960,800+60*(1-su(t,.5)),1500,1,1)
     n=int(max(0,t-1.)/.42);xs=[430,640,850,1090,1290,1500];
     for i in range(min(6,n)):
         tela(fr,lambda c:(li(c,[(xs[i],420),(xs[i]+(-1)**i*40,690)],ORO,6,.9),ce(c,xs[i],420,12,ORO),ce(c,xs[i]+(-1)**i*40,690,12,ORO)))
     return fr
-sh(a('C3.3',d=-.25),mano,.2);
+sh(a('C3.3',d=-.25),mano,.2);nota(a('C3.3',d=2.7),a('C3.3','trovano',-.35),'Lettera disegnata da noi. La frase: «Kan kun være malet af en gal Mand!»')
+
 sh(a('C3.3','trovano',-.3),cam('I',(1055,712,1000),(1300,700,560),M_))
 sh(a('C3.4',d=-.3),cam('P',(400,4630,900),(410,4630,760)),.3)      # la firma vera, in basso a sinistra
 scritta(a('C3.4','edvard',-.15),a('C4.0',d=-.4),'*Edvard Munch*',210,x=960,y=150,al='c')
@@ -400,7 +437,7 @@ scritta(a('C3.4','edvard',-.15),a('C4.0',d=-.4),'*Edvard Munch*',210,x=960,y=150
 sh(a('C4.0',d=-.5),cam('P',(1055,712,900),(1055,712,1500),M_),.35)
 sh(a('C4.0','quadro',-.3),cam('P',(1500,1300,4200),TUT))
 _t12=a('C4.1',d=-.3);sh(_t12,zoomma(lambda t,D,T:dibattito(T-_t12,D,a('C4.1','probabilmente',-.1)-_t12),1060,560,1.0,1.18),.3)
-scritta(a('C4.1','munch',-.2),a('C4.1','quella',-.3,2),'C’era anche *Munch*',120,y=70,x=1810,al='r')
+scritta(a('C4.1','munch',-.2),a('C4.1','quella',-.3,2),'Forse c’era anche *Munch*',110,y=70,x=1810,al='r')
 sh(a('C4.1','quella',-.25,2),cam('P',(1300,700,700),(1320,695,480),M_),.25)
 _f=[a('C4.1','nonno',-.1),a('C4.1','padre',-.1),a('C4.1','laura',-.3),a('C4.1','casa',-.2)];_tf=a('C4.1','padre',-.4);sh(_tf,lambda t,D,T:famiglia(T-_tf,D,[q-_tf for q in _f]),.3)
 sh(a('C4.1','casa',1.7),cam('P',FAC,(2030,2780,800)),.3)
@@ -440,7 +477,7 @@ sh(a('D1.2','adesso',-.2),cam('P',(1500,1200,4000),TUT))
 sh(a('D1.3',d=-.25),cam('P',(1055,712,1300),(1055,712,1000),lambda fr,t,D,T,c:matita(fr,c,1-ss((t-.5)/.6)+ss((T-a('D1.3','lasciata',-.3))/.4))),.2)
 scritta(a('D1.3','cancellata',-.3),a('D1.3','mettete',-.4),'*Cancellata* o lasciata lì?',130)
 sh(a('D1.3','mettete',-.35),cam('P',(1920,2383,7000),(1920,2383,8200)))
-nota(a('D1.3','mettete',0),z('D1.3',.3),'30 pagine di giochi da stampare, gratis: link in descrizione',52,980)
+nota(a('D1.3','mettete',0),z('D1.3',.3),'30 pagine di giochi da stampare, gratis: link in descrizione',56,980)
 VE=cv2.imread('vermeer.jpg');sh(a('D1.4',d=-.3),lambda t,D,T:ver(t,D),.3)
 def ver(t,D):
     k=1.0+.22*ss(t/max(1,D));y=1330-560*ss((t-1.2)/max(1,D-1.8));fr=cv2.warpAffine(VE,np.float32([[k,0,960-k*980],[0,k,540-k*y]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);return cv2.convertScaleAbs(fr,alpha=1.12,beta=6)
