@@ -1,0 +1,32 @@
+[
+ {
+  "id": "r0",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "r1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "r2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "r3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "r4",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "r5",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ }
+]
