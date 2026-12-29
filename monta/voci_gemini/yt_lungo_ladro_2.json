@@ -1,0 +1,28 @@
+{
+ "nota": "Video lungo YouTube 29/12/2026 - Il ladro del museo, parte 2",
+ "pronunce": {
+  "Munch": "Munk",
+  "Breguet": "Breghè",
+  "Murat": "Murà"
+ },
+ "pezzi": [
+  {
+   "id": "n_B1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; da investigatrice, poi giocosa nella prova di memoria; «Buio» detto secco, da solo",
+   "testo": "Caso sei. È sparito un busto antico, e la finestra è a pezzi. Sentiamoli.\nChi mente?\nIl custode, numero uno. Guardate i vetri: sono fuori, sull'erba. Se il colpo fosse arrivato dal giardino, sarebbero caduti dentro.\nE adesso, la memoria. Caso sette. Avete otto secondi per guardare questa vetrina.\nBuio.\nUna cosa è sparita. Quale?\nLa clessidra. Era qui, vicino al mappamondo. E se avete detto la teiera, ci siete cascati: il ladro l'ha solo cambiata di posto."
+  },
+  {
+   "id": "n_C1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; atmosfera notturna, poi ironica",
+   "testo": "Caso otto. Il museo resta due ore senza luce, e sparisce una corona. I guardiani erano ognuno nella sua sala, da soli, con una candela nuova a testa. E raccontano la stessa storia.\nUno mente. Chi?\nLa donna, numero due. Le candele dei colleghi sono mezze consumate. La sua è ancora intera. Se ha letto per due ore, ha letto al buio.\nCaso nove. Hanno rubato un ritratto dipinto su una tavola di legno, alta un metro e mezzo. Queste tre persone stanno uscendo dal museo. Chi ce l'ha?\nIl numero tre, l'uomo sandwich. Il tubo era lungo abbastanza, ma il legno non si arrotola. E nella valigia non ci sta.\nA proposito. La Gioconda, secondo voi, è dipinta su tela? No. Su una tavola di pioppo."
+  },
+  {
+   "id": "n_C2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; ragiona ad alta voce, lenta e chiarissima, un passo alla volta, contenta alla fine",
+   "testo": "Caso dieci. Qui non c'è niente da vedere: bisogna ragionare. Il ladro è uno solo. Una donna, un vecchio, un ragazzo.\nAttenzione: una sola di queste tre frasi è vera. Chi è il ladro?\nProviamo. Se è stato il ragazzo, il vecchio dice la verità. Ma anche la donna. Due frasi vere: non va.\nSe è stato il vecchio, sono sinceri la donna e il ragazzo. Altre due: non va.\nResta la donna. Mente lei, mente il vecchio, e l'unico sincero è il ragazzo. Presa!\nSiamo a dieci. Scrivete nei commenti quanti ne avete presi. Senza barare. E il capo della banda, l'avete visto?"
+  }
+ ]
+}

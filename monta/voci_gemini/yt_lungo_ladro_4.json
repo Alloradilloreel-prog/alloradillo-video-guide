@@ -1,0 +1,28 @@
+{
+ "nota": "Video lungo YouTube 29/12/2026 - Il ladro del museo, parte 4",
+ "pronunce": {
+  "Munch": "Munk",
+  "Breguet": "Breghè",
+  "Murat": "Murà"
+ },
+ "pezzi": [
+  {
+   "id": "m_voci",
+   "voce": "Puck",
+   "stile": "uomo giovane, agitato e un po' comico, si difende da un'accusa; ogni riga è una battuta separata: due secondi di silenzio fra una riga e l'altra",
+   "testo": "Io non ho toccato niente!\nL'ho visto io! Un uomo ha spaccato il vetro da fuori, ed è entrato!\nAnch'io!\nNon sono stato io!\nE la mia fra pagina centoquattro e pagina centocinque!\nNemmeno io! Giuro!\nE va bene. Lo dicevo, io, che il cappello verde si nota."
+  },
+  {
+   "id": "f_voci",
+   "voce": "Leda",
+   "stile": "donna adulta, offesa e un po' snob, comica; ogni riga è una battuta separata: due secondi di silenzio fra una riga e l'altra",
+   "testo": "Io ero qui ad annaffiare. Non è entrato nessuno.\nAnch'io.\nNon sono stata io.\nLa mia era fra pagina quarantasette e pagina quarantotto.\nIo qui dentro non ci sono mai stata."
+  },
+  {
+   "id": "c_voci",
+   "voce": "Charon",
+   "stile": "uomo anziano, burbero e lento, comico; ogni riga è una battuta separata: due secondi di silenzio fra una riga e l'altra",
+   "testo": "Io passavo solo a portare la posta.\nPer due ore sono rimasto seduto qui, a leggere al lume di candela.\nÈ stato il ragazzo.\nLa mia, fra pagina ventidue e pagina ventitré.\nNeanch'io, mai visto questo posto."
+  }
+ ]
+}

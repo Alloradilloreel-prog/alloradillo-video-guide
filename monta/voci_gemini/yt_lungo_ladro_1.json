@@ -1,0 +1,28 @@
+{
+ "nota": "Video lungo YouTube 29/12/2026 - Il ladro del museo, parte 1",
+ "pronunce": {
+  "Munch": "Munk",
+  "Breguet": "Breghè",
+  "Murat": "Murà"
+ },
+ "pezzi": [
+  {
+   "id": "n_A1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; attacco deciso, come una sfida, senza introdurre; poi sottovoce e misteriosa sul capo della banda",
+   "testo": "Uno di questi tre ha appena rubato un quadro. Lo trovate in sei secondi?\nLo giurano tutti e tre. Ma uno mente.\nIl numero due. La cornice aveva la vernice fresca, c'è scritto. E lui ha la mano sporca d'oro.\nFacile, questo era il primo. I casi sono quindici, e adesso si complicano.\nE c'è un segreto. Il capo della banda è nascosto in questo video. Compare tre volte, mentre voi guardate i sospettati, e io non dirò niente. Se lo vedete, tenetelo a mente: è lui la soluzione del caso quindici."
+  },
+  {
+   "id": "n_A2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; divertita, sorpresa trattenuta",
+   "testo": "Caso due. Dalla biglietteria è sparito l'incasso. Il ladro si è seduto fra gli altri, e fa finta di leggere. Chi è?\nL'uomo col giornale sottosopra, il numero tre. La signora col cane sbadiglia, è vero, ma almeno legge.\nCaso tre. Questi ritratti dovrebbero essere tutti del Seicento. Ma uno l'ha dipinto un falsario la settimana scorsa. Quale?\nIl numero uno. Bel colletto, bei baffi. E un orologio da polso.\nGli occhiali del numero tre, invece, sono in regola: esistevano già da più di tre secoli.\nIl primo orologio da polso conosciuto, racconta la casa Breghè, lo ordinò una regina: Carolina Murà, regina di Napoli. Nel milleottocentodieci. Il cinturino? Capelli, intrecciati con fili d'oro."
+  },
+  {
+   "id": "n_A3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; curiosa, poi trionfante nelle soluzioni",
+   "testo": "Caso quattro. Il ladro ha lasciato un'impronta nella polvere. Una sola. Di chi è la scarpa?\nDel numero tre. Onde sulla suola, e una stella sul tacco. La scarpa numero uno ha la stella, ma le righe sono dritte. La numero due ha le onde, ma sul tacco c'è un cerchio.\nCaso cinque. Questo ladro non è scappato. Si è travestito da statua. Una di queste tre è viva. Quale?\nLa numero due. Ha sbattuto le palpebre. Tre volte. E poi, avete mai visto una statua con i calzini a righe?"
+  }
+ ]
+}
