@@ -59,7 +59,7 @@ def draw(c,t):
         for q,(k,j) in enumerate(((0,0),(0,1),(1,0),(1,1),(2,0),(2,1))):
             x,y=g(*M[k][j]); cerchio(c,x,y,40*s,(t-I(1)-.6-q*.12)/.3,Yl)
     if i==2:                                  # Spacco annusa la fornaia
-        p=ease((t-I(2))/.5)*(1-ease((t-T(2,2)+.1)/.35)); q=CA.get_width(); z=620/q; x,y=g(400,640); dx=9*math.sin(t*22) if t>I(2)+.5 else 0
+        p=ease((t-I(2))/.5)*(1-ease((t-T(2,2)+.22)/.12)); q=CA.get_width(); z=620/q; x,y=g(400,640); dx=9*math.sin(t*22) if t>I(2)+.5 else 0
         if p>.02:
             c.save(); c.translate(728,1235); c.scale(p*.78,p*.78); c.arc(0,0,262,0,7); col(c,'#fff6df'); c.fill_preserve(); st(c,24); c.arc(0,0,262,0,7); st(c,11,Yl); c.arc(0,0,250,0,7); c.clip()
             z=430/q; c.translate(8+dx*.4,14+4*abs(math.sin(t*11))); c.scale(-z,z); c.translate(-q/2,-CA.get_height()/2); c.set_source_surface(CA,0,0); c.paint(); c.restore()
@@ -81,8 +81,8 @@ def draw(c,t):
         elif t<T(4,2)-.05: titolo2(c,['GESSO AZZURRO'],1290,94,back((t-T(4,1)-.25)/.2),['#bfe0ff'])
         elif t<T(4,3)-.05: titolo2(c,['SOLO PANE'],1290,100,back((t-T(4,2)-.25)/.2),[Yl])
         elif t<T(4,4)-.05: titolo2(c,['RESTA LUI'],270,110,1,[Yl])
-        else: titolo2(c,['È LA POLVERE',"DELL'ARCHETTO!"],1270,88,back((t-T(4,4,1))/.2),['#ffffff',Yl])
-    if i==5: titolo2(c,['UN ALTRO CASO,','GRATIS'],230,92,1,['#ffffff',Yl]); c.save(); p=back((e-.9)/.25); 
+        else: titolo2(c,['È LA POLVERE',"DELL'ARCHETTO!"],1312,84,back((t-T(4,4,1))/.2),['#ffffff',Yl])
+    if i==5: titolo2(c,['UN ALTRO CASO,','GRATIS'],230,92,back((e-.3)/.2) if e>.3 else 0,['#ffffff',Yl]); c.save(); p=back((e-.9)/.25); 
     if i==5 and e>.9:
         c.translate(530,420); c.scale(p,p); rr(c,-400,-52,800,104,52); col(c,Yl); c.fill_preserve(); st(c,8); txt(c,'alloradillo.com/giochi',0,21,60,INK)
     if i==5: c.restore()
