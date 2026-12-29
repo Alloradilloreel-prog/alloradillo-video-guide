@@ -1,0 +1,32 @@
+[
+ {
+  "id": "p1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "4b07ec2e98bd737dc4de3973f2391f29c88a7ae0"
+ },
+ {
+  "id": "p2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "9357bce418ff60f4a21714ee39e617b2c23e7a1f"
+ },
+ {
+  "id": "p3",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "ca353fd013d531f154796d57cd77e9075ccfb906"
+ },
+ {
+  "id": "p4",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "77f8a643bed08827fc45357021827d21da407221"
+ },
+ {
+  "id": "p5",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "e8f6d431b9706be1844fc75f46fd2907a50fb001"
+ }
+]
