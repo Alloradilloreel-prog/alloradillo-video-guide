@@ -1,0 +1,20 @@
+name: Voce da documentario (Gemini voice design, chiave gratuita)
+# Andrea 29/12/2026 21:13: voce da documentario e film, gratis. Parte quando cambia il copione; esce sul ramo voci-NOME.
+on:
+  push:
+    branches: [main]
+    paths: ['monta/prova_documentario/copione.json']
+permissions:
+  contents: write
+jobs:
+  voce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: monta/prova_documentario }
+      - env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('monta/prova_documentario/copione.json'))['nome'])")
+          python3 monta/prova_documentario/prova.py monta/prova_documentario/copione.json /tmp/o
+          cd /tmp/o && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "voci: $N" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/voci-$N
