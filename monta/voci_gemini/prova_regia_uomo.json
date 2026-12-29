@@ -1,0 +1,129 @@
+{
+ "nota": "PROVA per Andrea 29/12/2026 21:34: «c'è anche voce di uomo così?». Non è un contenuto da pubblicare.",
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "pezzi": [
+  {
+   "id": "doc",
+   "voce": "voice_fbrfveo735of",
+   "stile": "regia doc",
+   "testo": "C'è un animale legato. E intorno, dei numeri.\nZero. Uno, due, tre. Undici, dodici, tredici.\nUno pensa subito: è il numero della cavia, è un laboratorio.\nNo.\nQuelle cifre... sono il tempo.\nSiamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso.\nE allora dipinge uno che non può correre.\nIl tempo passa. Lui è fermo. E voi, da quanto lo state guardando?",
+   "regia": [
+    {
+     "stile": "quasi un sussurro, vicinissima al microfono, trattenuta",
+     "testo": "C'è un animale legato. <long pause> E intorno, dei numeri."
+    },
+    {
+     "stile": "staccata e fredda, come un cronometro",
+     "testo": "Zero. <short pause> Uno, due, tre. <short pause> Undici, dodici, tredici."
+    },
+    {
+     "stile": "complice e veloce, come a un amico",
+     "testo": "Uno pensa subito: è il numero della cavia, è un laboratorio."
+    },
+    {
+     "stile": "ferma, bassa, sicura",
+     "testo": "No. <long pause>"
+    },
+    {
+     "stile": "rivelazione lenta, ogni parola pesa",
+     "testo": "Quelle cifre... sono il TEMPO."
+    },
+    {
+     "stile": "racconto vivo, il ritmo accelera",
+     "testo": "Siamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso."
+    },
+    {
+     "stile": "si ferma di colpo, voce scura",
+     "testo": "E allora dipinge uno che non può correre. <long pause>"
+    },
+    {
+     "stile": "sfida diretta e sorniona a chi guarda",
+     "testo": "Il tempo passa. Lui è fermo. <short pause> E voi, da quanto lo state guardando?"
+    }
+   ]
+  },
+  {
+   "id": "charon",
+   "voce": "Charon",
+   "stile": "regia charon",
+   "testo": "C'è un animale legato. E intorno, dei numeri.\nZero. Uno, due, tre. Undici, dodici, tredici.\nUno pensa subito: è il numero della cavia, è un laboratorio.\nNo.\nQuelle cifre... sono il tempo.\nSiamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso.\nE allora dipinge uno che non può correre.\nIl tempo passa. Lui è fermo. E voi, da quanto lo state guardando?",
+   "regia": [
+    {
+     "stile": "quasi un sussurro, vicinissima al microfono, trattenuta",
+     "testo": "C'è un animale legato. <long pause> E intorno, dei numeri."
+    },
+    {
+     "stile": "staccata e fredda, come un cronometro",
+     "testo": "Zero. <short pause> Uno, due, tre. <short pause> Undici, dodici, tredici."
+    },
+    {
+     "stile": "complice e veloce, come a un amico",
+     "testo": "Uno pensa subito: è il numero della cavia, è un laboratorio."
+    },
+    {
+     "stile": "ferma, bassa, sicura",
+     "testo": "No. <long pause>"
+    },
+    {
+     "stile": "rivelazione lenta, ogni parola pesa",
+     "testo": "Quelle cifre... sono il TEMPO."
+    },
+    {
+     "stile": "racconto vivo, il ritmo accelera",
+     "testo": "Siamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso."
+    },
+    {
+     "stile": "si ferma di colpo, voce scura",
+     "testo": "E allora dipinge uno che non può correre. <long pause>"
+    },
+    {
+     "stile": "sfida diretta e sorniona a chi guarda",
+     "testo": "Il tempo passa. Lui è fermo. <short pause> E voi, da quanto lo state guardando?"
+    }
+   ]
+  },
+  {
+   "id": "algieba",
+   "voce": "Algieba",
+   "stile": "regia algieba",
+   "testo": "C'è un animale legato. E intorno, dei numeri.\nZero. Uno, due, tre. Undici, dodici, tredici.\nUno pensa subito: è il numero della cavia, è un laboratorio.\nNo.\nQuelle cifre... sono il tempo.\nSiamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso.\nE allora dipinge uno che non può correre.\nIl tempo passa. Lui è fermo. E voi, da quanto lo state guardando?",
+   "regia": [
+    {
+     "stile": "quasi un sussurro, vicinissima al microfono, trattenuta",
+     "testo": "C'è un animale legato. <long pause> E intorno, dei numeri."
+    },
+    {
+     "stile": "staccata e fredda, come un cronometro",
+     "testo": "Zero. <short pause> Uno, due, tre. <short pause> Undici, dodici, tredici."
+    },
+    {
+     "stile": "complice e veloce, come a un amico",
+     "testo": "Uno pensa subito: è il numero della cavia, è un laboratorio."
+    },
+    {
+     "stile": "ferma, bassa, sicura",
+     "testo": "No. <long pause>"
+    },
+    {
+     "stile": "rivelazione lenta, ogni parola pesa",
+     "testo": "Quelle cifre... sono il TEMPO."
+    },
+    {
+     "stile": "racconto vivo, il ritmo accelera",
+     "testo": "Siamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso."
+    },
+    {
+     "stile": "si ferma di colpo, voce scura",
+     "testo": "E allora dipinge uno che non può correre. <long pause>"
+    },
+    {
+     "stile": "sfida diretta e sorniona a chi guarda",
+     "testo": "Il tempo passa. Lui è fermo. <short pause> E voi, da quanto lo state guardando?"
+    }
+   ]
+  }
+ ]
+}
