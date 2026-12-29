@@ -1,7 +1,7 @@
 {
  "nota": "Fuori museo n. 1 (Andrea 29/12/2026 19:47)",
  "pronunce": {
-  "Veličković": "Velichkovich"
+  "Veličković": "detto una volta sola, scritto com'è"
  },
  "battute": {
   "p1": [
@@ -45,8 +45,8 @@
   {
    "id": "p1",
    "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco basso e deciso, poi osserva i dettagli uno alla volta; le cifre staccate e ferme; pronuncia sempre ve-LICH-ko-vich, con la c dolce di cielo; l'ultima riga è una sfida diretta a chi guarda",
-   "testo": "Questo ratto è fermo. Il tempo, invece, passa.\nQuesto è Fuori museo. Opere che nei musei non si vedono, perché stanno in collezioni private. Una alla volta.\nOggi un quadro del millenovecentosettantotto, del pittore Vladimir Velichkovich. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo occupa quasi tutta la tela, ma le zampe pendono, e non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. E di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda.\nSecondo voi, che cosa sono quelle cifre? Avete cinque secondi."
+   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco basso e deciso, poi osserva i dettagli uno alla volta; le cifre staccate e ferme; Veličković si pronuncia ve-LICI-co-vici, con la c dolce di cielo; l'ultima riga è una sfida diretta a chi guarda",
+   "testo": "Questo ratto è fermo. Il tempo, invece, passa.\nQuesto è Fuori museo. Opere che nei musei non si vedono, perché stanno in collezioni private. Una alla volta.\nOggi un quadro del millenovecentosettantotto, del pittore Vladimir Veličković. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo occupa quasi tutta la tela, ma le zampe pendono, e non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. E di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda.\nSecondo voi, che cosa sono quelle cifre? Avete cinque secondi."
   },
   {
    "id": "p2",
@@ -69,8 +69,8 @@
   {
    "id": "p5",
    "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; sobria e grave, piano, senza enfasi; quasi sottovoce su sua madre gli diceva di non guardare; l'ultima riga di nuovo serena; pronuncia sempre ve-LICH-ko-vich",
-   "testo": "Velichkovich nasce a Belgrado nel millenovecentotrentacinque. Ha cinque anni quando la città viene bombardata.\nUn giorno, durante la fuga con un carretto, attraversa la città e vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, nel centro di Belgrado, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo. Il link è nella descrizione."
+   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; sobria e grave, piano, senza enfasi; quasi sottovoce su sua madre gli diceva di non guardare; l'ultima riga di nuovo serena",
+   "testo": "Il pittore nasce a Belgrado nel millenovecentotrentacinque. Ha cinque anni quando la città viene bombardata.\nUn giorno, durante la fuga con un carretto, attraversa la città e vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, nel centro di Belgrado, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo. Il link è nella descrizione."
   }
  ]
 }
