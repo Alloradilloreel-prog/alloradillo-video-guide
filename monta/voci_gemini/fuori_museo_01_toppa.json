@@ -1,0 +1,51 @@
+{
+ "nota": "Correzione di Andrea 30/12/2026 00:08: «Era nato a…» senza soggetto non è italiano. Presente storico con il soggetto, come nell'articolo.",
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "battute": {
+  "toppa": [
+   "t0",
+   "a21",
+   "a22",
+   "t3",
+   "t4",
+   "a21b"
+  ]
+ },
+ "pezzi": [
+  {
+   "id": "toppa",
+   "voce": "Zephyr",
+   "stile": "regia sobria",
+   "testo": "Il ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi.\nVeličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata.\nUn giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nIl pittore è Vladimir Veličković.\nIl pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata.",
+   "regia": [
+    {
+     "stile": "semplice, con un filo di ironia amara",
+     "testo": "Il ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Veličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Un giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni. <short pause>"
+    },
+    {
+     "stile": "calma, riporta le parole di un altro",
+     "testo": "Da adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Il pittore è Vladimir Veličković. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Il pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata. <short pause>"
+    }
+   ]
+  }
+ ]
+}
