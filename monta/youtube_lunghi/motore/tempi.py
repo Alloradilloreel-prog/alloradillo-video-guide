@@ -36,7 +36,8 @@ for key in dict.fromkeys(chiave(x) for x in S):
     if key not in src:
         for x in L: righe.setdefault(x['id'],None)
         continue
-    f,W=src[key];x0=leggi(f);x0=x0/np.sqrt((x0[np.abs(x0)>.02]**2).mean())*.12
+    f,W=src[key];x0=leggi(f)
+    if key in CFG.get('fine',{}): x0=x0[:int(CFG['fine'][key]*R)];W=[w for w in W if w[2]<=CFG['fine'][key]+.1]   # il pezzo contiene in coda righe rifatte altrove: si taglia;x0=x0/np.sqrt((x0[np.abs(x0)>.02]**2).mean())*.12
     sil=silenzi(x0);dur=len(x0)/R
     a=[];ia=[]   # parole del copione
     for li,x in enumerate(L):
@@ -84,7 +85,7 @@ for key in dict.fromkeys(chiave(x) for x in S):
                 t=W[pos[j]][1]-s0;t-=sum(d for q,d in tolto if t>=q-.3);par.append([a[j],round(max(0,t),2)])
         righe[x['id']]=(seg,par)
         mancano=[a[j] for j in idx if pos[j] is None]
-        print(x['id'],x['chi'],f'{len(seg)/R:.1f}s',f'{len(idx)/max(.1,len(seg)/R):.1f} par/s','non riconosciute:' if mancano else '',' '.join(mancano))
+        (print('TROPPO LENTA, forse parole in piu\'',x['id']) if len(seg)/R>2 and len(x['testo'])/(len(seg)/R)<8.5 else None);print(x['id'],x['chi'],f'{len(seg)/R:.1f}s',f'{len(idx)/max(.1,len(seg)/R):.1f} par/s','non riconosciute:' if mancano else '',' '.join(mancano))
 # silenzi speciali: (prima, dopo)
 EXTRA=dict(json.load(open('pause.json'))) if os.path.exists('pause.json') else {}
 t=0.;out=[];tr=[];pr=None

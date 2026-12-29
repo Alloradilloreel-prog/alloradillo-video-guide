@@ -7,3 +7,10 @@ Cartella di lavoro: copione.txt (righe `#A1`, `N testo`, `U testo`), poi in ordi
 5. suono.py del video, provino.py e guarda.py per i fotogrammi, tutto.sh per render e file finale: circa 27 minuti con 2 processori, da lanciare in sottofondo (ogni comando si ferma a 10 minuti).
 6. sinc.py: riascolto gratis del video finito.
 `disegni_urlo.py`: sagome e scene disegnate con la grana del quadro (furto, candela, bacheca dei sospettati, linea del tempo, giornale, cantina). Da riusare cambiando colori e pose, mai la stessa scena due volte di fila.
+
+## Enigmi con personaggi disegnati (dal 29/12/2026, esempio: 2026-12-29_ladro/sorgenti)
+- `omini.py`: personaggi a cartone (`pers`): pelle, 12 pettinature, 11 cappelli, 8 abiti, barbe, occhiali, espressioni, bocca che si muove, mani alzate o dietro la schiena. Un personaggio nuovo = una riga di parametri.
+- `banco_enigmi.py`: stanze, cornici, targhe con il numero, conto alla rovescia, fumetti, domanda in alto, cerchio rosso, camera con stacchi e zoom.
+- Si aggancia tutto alle parole con `a('C1.5','sua')`: cambiata la voce, le immagini si spostano da sole. Le pause per pensare stanno in pause.json.
+- `tempi.py` ora ha «fine» in voci.json (taglia la coda di un pezzo che contiene righe rifatte altrove) e avvisa «TROPPO LENTA» quando una battuta dura troppo: di solito sotto ci sono parole in più.
+- Tempo: circa 13 minuti di disegno e 8 di file finale per 10 minuti di video. Lanciare `setsid nohup bash via.sh &`: con un comando normale si ferma a 10 minuti.
