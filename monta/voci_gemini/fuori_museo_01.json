@@ -10,7 +10,8 @@
    "a03",
    "a04",
    "a05",
-   "a06"
+   "a06",
+   "a06q"
   ],
   "p2": [
    "a07",
@@ -44,8 +45,8 @@
   {
    "id": "p1",
    "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco basso e deciso, poi osserva i dettagli uno alla volta; le cifre staccate e ferme; pronuncia sempre ve-LICH-ko-vich, con la c dolce di cielo",
-   "testo": "Questo ratto è fermo. Il tempo, invece, passa.\nQuesto è Fuori museo. Opere che nei musei non si vedono, perché stanno in collezioni private. Una alla volta.\nOggi un quadro del millenovecentosettantotto, del pittore Vladimir Velichkovich. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo occupa quasi tutta la tela, ma le zampe pendono, e non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. E di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda."
+   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco basso e deciso, poi osserva i dettagli uno alla volta; le cifre staccate e ferme; pronuncia sempre ve-LICH-ko-vich, con la c dolce di cielo; l'ultima riga è una sfida diretta a chi guarda",
+   "testo": "Questo ratto è fermo. Il tempo, invece, passa.\nQuesto è Fuori museo. Opere che nei musei non si vedono, perché stanno in collezioni private. Una alla volta.\nOggi un quadro del millenovecentosettantotto, del pittore Vladimir Velichkovich. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo occupa quasi tutta la tela, ma le zampe pendono, e non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. E di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda.\nSecondo voi, che cosa sono quelle cifre? Avete cinque secondi."
   },
   {
    "id": "p2",
