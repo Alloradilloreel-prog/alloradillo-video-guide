@@ -1,0 +1,14 @@
+[
+ {
+  "id": "uomo",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "byte": 2198000
+ },
+ {
+  "id": "donna",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "byte": 2257040
+ }
+]
