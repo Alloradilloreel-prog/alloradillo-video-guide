@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 29/12/2026 – Chi è il ladro? n. 6: il diamante nel bicchiere",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Uno di questi quattro ha rubato un diamante, e lo ha nascosto nel suo bicchiere! Quale?\nGiurano tutti la stessa cosa: ma no, è solo ghiaccio!\nUno mente. Hai sei secondi."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, trionfante e divertita; il cin cin timido e imbarazzato, da ladro colto sul fatto; l'ultima frase complice, come un invito",
+   "testo": "È il numero due! Il ghiaccio galleggia. Il suo è andato a fondo!\nPerché non è ghiaccio: è il diamante!\nEhm... cin cin?\nDomani, una storia vera: il pinguino che è diventato generale."
+  }
+ ]
+}

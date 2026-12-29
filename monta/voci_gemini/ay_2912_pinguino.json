@@ -1,0 +1,23 @@
+{
+ "nota": "Agente YouTube 29/12/2026 – animali nella storia vera: Nils Olav. pronunce: Nils Olav sempre uguale",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, pronuncia Nils Olav sempre allo stesso modo",
+   "testo": "Questo pinguino è un generale. Sul serio!\nVive allo zoo di Edimburgo, si chiama Sir Nils Olav, ed è nella Guardia del Re di Norvegia.\nNel 1972 i soldati norvegesi lo scelgono come mascotte. E una visita dopo l'altra, lo promuovono."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, la domanda sospettosa, la risposta divertita",
+   "testo": "Caporale. Sergente. Colonnello. Nel 2008, perfino cavaliere.\nUn momento... dal 1972? Ma quanti anni ha, questo pinguino?\nInfatti è il terzo! Cambia il pinguino... il grado resta."
+  },
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, solenne e poi sorniona",
+   "testo": "Dal 2023 è generale maggiore: il terzo grado più alto dell'esercito norvegese.\nE tu, davanti a lui... lo faresti, il saluto?"
+  }
+ ]
+}
