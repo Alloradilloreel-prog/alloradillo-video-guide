@@ -5,7 +5,20 @@ import json, os, re, subprocess, sys
 import numpy as np
 from faster_whisper import WhisperModel
 
-def parole(t): return re.findall(r"[a-zàèéìòù]+", t.lower())
+def parole(t):
+    try: from num2words import num2words; t = re.sub(r"\d+", lambda n: " " + num2words(int(n[0]), lang="it") + " ", t)  # «1978» detto e «millenovecento…» scritto
+    except Exception: pass
+    return re.findall(r"[a-zàèéìòù]+", t.lower())
+
+
+def intrusi(testo, W):
+    """29/12/2026 (Fuori museo n. 1): Gemini 3.8 ha aggiunto DA SOLO 23 secondi di parlato («il treno… sarà domani»). Il vecchio controllo
+    guardava solo le parole mancanti. Qui: 6 o più parole di fila dette e mai scritte = pezzo da rifare o da tagliare."""
+    import difflib
+    a, b = parole(testo), [(q, w[1]) for w in W for q in parole(w[0])]; o = []
+    for tag, i, j, k, l in difflib.SequenceMatcher(None, a, [q for q, _ in b], autojunk=False).get_opcodes():
+        if tag in ("insert", "replace") and (l - k) - (j - i) >= 6: o.append([b[k][1], " ".join(q for q, _ in b[k:l])[:200]])
+    return o
 
 cop, cart = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
 m = WhisperModel("medium", compute_type="int8"); esito = {}
@@ -26,6 +39,7 @@ for p in cop["pezzi"]:
     for riga in p["testo"].split("\n"):
         r = [x for x in parole(riga) if len(x) > 3]
         if r and sum(x in dette for x in r) / len(r) < .6: manca.append(riga)
-    esito[p["id"]] = {"ok": not manca, "righe_da_riascoltare": manca, "parole": W}
-    print(p["id"], "OK" if not manca else "MANCA: " + " | ".join(manca))
+    troppo = intrusi(p["testo"], W)
+    esito[p["id"]] = {"ok": not manca and not troppo, "righe_da_riascoltare": manca, "parole_inventate": troppo, "parole": W}
+    print(p["id"], "OK" if not manca and not troppo else "MANCA: " + " | ".join(manca) + ("  INVENTATE: " + str(troppo) if troppo else ""))
 json.dump(esito, open(f"{cart}/controllo.json", "w", encoding="utf-8"), ensure_ascii=False)

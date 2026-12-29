@@ -29,7 +29,7 @@ jobs:
       - name: Genera e salva
         env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', GOOGLE_TTS_KEY: '${{ secrets.GOOGLE_TTS_KEY }}', SOLO: '${{ github.event.inputs.solo_controllo }}' }
         run: |
-          pip install --quiet faster-whisper || true
+          pip install --quiet faster-whisper num2words || true
           sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
           git config user.name "fabbrica-video"; git config user.email "actions@users.noreply.github.com"
           for c in ${{ steps.q.outputs.l }}; do
