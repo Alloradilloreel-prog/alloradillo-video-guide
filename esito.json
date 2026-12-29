@@ -1,0 +1,22 @@
+[
+ {
+  "id": "n_C3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "n_D2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "n_D3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ }
+]
