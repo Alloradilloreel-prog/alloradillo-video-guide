@@ -1,0 +1,14 @@
+[
+ {
+  "id": "doc",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "2c9d38905a053de1f36051514d5e3cec0d1a2674"
+ },
+ {
+  "id": "charon",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "d0f9bc3fa3146c8ff699d6254b24f5caa3c0d2be"
+ }
+]
