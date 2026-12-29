@@ -40,6 +40,8 @@ for p in cop["pezzi"]:
         r = [x for x in parole(riga) if len(x) > 3]
         if r and sum(x in dette for x in r) / len(r) < .6: manca.append(riga)
     troppo = intrusi(p["testo"], W)
-    esito[p["id"]] = {"ok": not manca and not troppo, "righe_da_riascoltare": manca, "parole_inventate": troppo, "parole": W}
+    male = re.findall(r"\b[Ee]ra nat[oa] (?:a|ad|in|nel|il) [^.]{0,30}", p["testo"])  # Andrea 30/12/2026: «era nato a» non si dice
+    if male: print(p["id"], "ITALIANO DA RISCRIVERE:", male)
+    esito[p["id"]] = {"ok": not manca and not troppo and not male, "italiano": male, "righe_da_riascoltare": manca, "parole_inventate": troppo, "parole": W}
     print(p["id"], "OK" if not manca and not troppo else "MANCA: " + " | ".join(manca) + ("  INVENTATE: " + str(troppo) if troppo else ""))
 json.dump(esito, open(f"{cart}/controllo.json", "w", encoding="utf-8"), ensure_ascii=False)
