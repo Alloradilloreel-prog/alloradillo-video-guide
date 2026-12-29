@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cam_lungo",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "ae503054fc6fd6016a97fd545624a69a14b9b676"
+ },
+ {
+  "id": "cam_corto",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "328340a84adacf625b9af1a349c4893b474ae7e7"
+ }
+]
