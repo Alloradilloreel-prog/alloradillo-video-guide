@@ -1,0 +1,17 @@
+{
+ "nota": "Chat Tobia 29/12/2026 – enigma dell'archetto, parte mancante",
+ "pezzi": [
+  {
+   "id": "c",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, curiosa e complice",
+   "testo": "Chi l'ha toccato ha una polvere bianca sulle dita.\nLa fornaia dice: è farina! L'imbianchino dice: è calce!"
+  },
+  {
+   "id": "d",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, sorpresa trattenuta, poi sfida",
+   "testo": "Poi arriva il cane, annusa la fornaia, e sente solo pane.\nHai sei secondi."
+  }
+ ]
+}
