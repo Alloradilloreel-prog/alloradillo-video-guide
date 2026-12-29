@@ -1,0 +1,20 @@
+{
+ "nota": "Video lungo 29/12/2026, righe da rifare",
+ "pronunce": {
+  "Munch": "Munk"
+ },
+ "pezzi": [
+  {
+   "id": "r1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; trionfante e divertita; articola bene «sbattuto le palpebre»",
+   "testo": "La numero due. Ha sbattuto le palpebre. Tre volte. E poi, avete mai visto una statua con i calzini a righe?\nCaso dodici. Tre quadri con l'arcobaleno. Uno l'ha fatto un falsario di fretta, senza guardare fuori dalla finestra. Qual è quello sbagliato?\nIl primo. Nell'arcobaleno il rosso sta sul bordo di fuori, e il viola dentro. Lui li ha messi al contrario. La prossima volta che piove col sole, controllate."
+  },
+  {
+   "id": "r2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, complice e divertita, ritmo vivace da gioco a premi in famiglia, sempre chiara; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo e mezzo, in silenzio, a ogni a capo; soluzione da gran finale, poi invito caldo e complice; pronuncia sempre Munk con la k finale",
+   "testo": "Il numero tre. Al caso sei passava dietro la siepe. All'otto era sulla porta. All'undici, nello specchio.\nSe volete altri casi, iscrivetevi: il prossimo ladro è già entrato.\nE se volete un furto vero, quello dell'Urlo di Munk: ai ladri bastarono cinquanta secondi. Lo trovate qui, sullo schermo."
+  }
+ ]
+}
