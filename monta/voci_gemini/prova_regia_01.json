@@ -1,0 +1,51 @@
+{
+ "nota": "PROVA per Andrea 29/12/2026 21:14: stessa voce, stesso testo, senza e con la regia. Non è un contenuto da pubblicare.",
+ "pezzi": [
+  {
+   "id": "nuova",
+   "voce": "Zephyr",
+   "stile": "regia",
+   "testo": "C'è un animale legato. E intorno, dei numeri.\nZero. Uno, due, tre. Undici, dodici, tredici.\nUno pensa subito: è il numero della cavia, è un laboratorio.\nNo.\nQuelle cifre... sono il tempo.\nSiamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso.\nE allora dipinge uno che non può correre.\nIl tempo passa. Lui è fermo. E voi, da quanto lo state guardando?",
+   "regia": [
+    {
+     "stile": "quasi un sussurro, vicinissima al microfono, trattenuta",
+     "testo": "C'è un animale legato. <long pause> E intorno, dei numeri."
+    },
+    {
+     "stile": "staccata e fredda, come un cronometro",
+     "testo": "Zero. <short pause> Uno, due, tre. <short pause> Undici, dodici, tredici."
+    },
+    {
+     "stile": "complice e veloce, come a un amico",
+     "testo": "Uno pensa subito: è il numero della cavia, è un laboratorio."
+    },
+    {
+     "stile": "ferma, bassa, sicura",
+     "testo": "No. <long pause>"
+    },
+    {
+     "stile": "rivelazione lenta, ogni parola pesa",
+     "testo": "Quelle cifre... sono il TEMPO."
+    },
+    {
+     "stile": "racconto vivo, il ritmo accelera",
+     "testo": "Siamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso."
+    },
+    {
+     "stile": "si ferma di colpo, voce scura",
+     "testo": "E allora dipinge uno che non può correre. <long pause>"
+    },
+    {
+     "stile": "sfida diretta e sorniona a chi guarda",
+     "testo": "Il tempo passa. Lui è fermo. <short pause> E voi, da quanto lo state guardando?"
+    }
+   ]
+  },
+  {
+   "id": "vecchia",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e vicina, racconto serio e curioso di un mistero vero, come a un amico davanti al quadro; ritmo disteso, mai ironica, mai da pubblicità; pause brevi alle virgole e lunghe ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco basso e deciso, poi osserva i dettagli uno alla volta; le cifre staccate e ferme",
+   "testo": "C'è un animale legato. E intorno, dei numeri.\nZero. Uno, due, tre. Undici, dodici, tredici.\nUno pensa subito: è il numero della cavia, è un laboratorio.\nNo.\nQuelle cifre... sono il tempo.\nSiamo nel millenovecentosettantotto. Chi dipinge, da ragazzo correva i cento metri in gara. Sa che cosa vuol dire avere un cronometro addosso.\nE allora dipinge uno che non può correre.\nIl tempo passa. Lui è fermo. E voi, da quanto lo state guardando?"
+  }
+ ]
+}

@@ -51,6 +51,25 @@ def recita38(m, p):
     return pcm(base64.b64decode(a)) if a else None
 
 
+
+
+def regia(p, m):
+    """29/12/2026 (Andrea 21:14: «voci top con pause e toni giusti»): i modelli 3.8 prendono la recitazione FRASE PER FRASE
+    in speech_metadata.style (mai nel testo, che viene letto) e le pause come <short pause>, <long pause> nel testo.
+    Nel copione: "regia": [{"stile": "...", "testo": "..."}]. Fonte: ai.google.dev/gemini-api/docs/speech-generation"""
+    corpo = {"model": m, "input": [{"type": "user_input", "content": [
+                {"type": "text", "text": f["testo"], "annotations": [{"type": "speech_metadata", "style": f["stile"]}]} for f in p["regia"]]}],
+             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": p["voce"]}]}}
+    q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=json.dumps(corpo).encode(),
+                               headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
+    r = json.load(urllib.request.urlopen(q, timeout=180)); a = []
+    for st in r.get("steps", []):
+        for c in st.get("content", []) or []:
+            if c.get("type") == "audio" and c.get("data"): a.append(pcm(base64.b64decode(c["data"])))
+    if not a: raise RuntimeError("nessun audio: " + str(list(r))[:120])
+    return b"".join(x[0] for x in a), a[0][1]
+
+
 cop = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 if cop.get("modelli"): MODELLI = cop["modelli"]  # un copione può scegliere i suoi modelli
 esito = []
@@ -61,7 +80,7 @@ esito = []
 GC = os.environ.get("GOOGLE_TTS_KEY", "").strip()
 
 
-def firma(p): return hashlib.sha1(json.dumps([p["testo"], p["voce"], p.get("stile", "")], ensure_ascii=False).encode()).hexdigest()
+def firma(p): return hashlib.sha1(json.dumps([p["testo"], p["voce"], p.get("stile", "")], ensure_ascii=False).encode() + (json.dumps(p["regia"], ensure_ascii=False).encode() if p.get("regia") else b"")).hexdigest()
 
 
 def riserva(p):
