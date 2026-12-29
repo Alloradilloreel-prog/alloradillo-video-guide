@@ -1,0 +1,20 @@
+name: Riascolta le voci di un ramo (gratis)
+on:
+  push:
+    branches: [main]
+    paths: ['monta/prova_documentario/riascolta.txt']
+permissions:
+  contents: write
+jobs:
+  orecchio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: monta/prova_documentario }
+      - run: |
+          R=$(head -1 monta/prova_documentario/riascolta.txt | tr -cd 'a-z0-9_-')
+          git clone -q --depth 1 -b "$R" "https://github.com/${{ github.repository }}" /tmp/v
+          pip install -q faster-whisper
+          mkdir /tmp/o && python3 monta/prova_documentario/riascolta.py /tmp/v /tmp/o/riascolto.json
+          cd /tmp/o && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "riascolto: $R" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/riascolto-$R

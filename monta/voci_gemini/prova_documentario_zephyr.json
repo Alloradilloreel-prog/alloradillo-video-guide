@@ -1,0 +1,14 @@
+{
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "pezzi": [
+  {
+   "id": "zephyr",
+   "voce": "Zephyr",
+   "stile": "racconto da documentario cinematografico: lento, intimo, trattenuto, tensione che cresce, silenzi veri fra le frasi",
+   "testo": "Un bosco, sul confine tra la Francia e il Belgio.\n\nC'è una pietra. Pesa centocinquanta chili. È lì dal milleottocentodiciannove: quando la piantarono, il Belgio non esisteva ancora.\n\nPassano duecento anni. Nella primavera del duemilaventuno, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano. E capiscono che qualcosa non torna.\n\nLa pietra si è mossa. Due metri e ventinove centimetri. Dentro la Francia.\n\nE il Belgio, senza saperlo... è diventato più grande."
+  }
+ ]
+}

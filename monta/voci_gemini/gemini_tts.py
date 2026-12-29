@@ -26,7 +26,33 @@ def pcm(b, rate=24000):
         if nome == b"data": return b[i + 8:i + 8 + n], rate
         i += 8 + n + (n & 1)
     return b[44:], rate
+
+
+def _audio(o):
+    """Il primo blocco audio (base64 lungo) dovunque sia nella risposta."""
+    if isinstance(o, dict):
+        if isinstance(o.get("data"), str) and len(o["data"]) > 2000: return o["data"]
+        o = list(o.values())
+    for x in o if isinstance(o, list) else []:
+        a = _audio(x)
+        if a: return a
+
+
+def recita38(m, p):
+    """29/12/2026 (Andrea 21:13, «effetto vero, da documentario»): ai modelli 3.8 lo STILE va nel campo speech_metadata, separato dal testo.
+    Prima si mandava solo il testo e uscivano piatti. Accetta anche le voci create da noi (id «voice_…»). None = si riprova nel vecchio modo."""
+    corpo = {"model": m, "input": [{"type": "user_input", "content": [{"type": "text", "text": p["testo"], "annotations": [{"type": "speech_metadata", "style": p.get("stile", "")}]}]}],
+             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": p["voce"]}]}}
+    q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
+    try: a = _audio(json.load(urllib.request.urlopen(q, timeout=180)))
+    except urllib.error.HTTPError as e:
+        if e.code == 429: raise
+        print("recita38", m, e.code, e.read().decode()[:200]); return None
+    return pcm(base64.b64decode(a)) if a else None
+
+
 cop = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+if cop.get("modelli"): MODELLI = cop["modelli"]  # un copione può scegliere i suoi modelli
 esito = []
 # 29/12/2026 (Andrea 15:18: «è già successo che qualcosa è uscito senza voce, non deve succedere»):
 # 1) i pezzi già riusciti con lo STESSO testo, voce e stile non si rifanno (la quota gratuita è circa 10 richieste al giorno per modello);
@@ -58,16 +84,20 @@ for p in cop["pezzi"]:
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}
     ok = False
-    for m in [x for x in MODELLI if x not in FINITI]:
+    nostra = p["voce"].startswith("voice_")  # voce creata da noi: la conoscono solo i 3.8
+    for m in [x for x in MODELLI if x not in FINITI and ("3.8" in x or not nostra)]:
         # 23/12/2026: i modelli 3.x leggono ad alta voce anche le istruzioni: a loro si dà SOLO il testo
         body["contents"][0]["parts"][0]["text"] = prompt if "2.5" in m else p["testo"]
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
         for tentativo in range(3):
             try:
-                r = json.load(urllib.request.urlopen(req, timeout=120))
-                b = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                b, hz = pcm(b)
+                fatto = recita38(m, p) if "3.8" in m and p.get("stile") else None
+                if fatto: b, hz = fatto
+                elif nostra: raise RuntimeError("voce nostra non riuscita")
+                else:
+                    r = json.load(urllib.request.urlopen(req, timeout=120))
+                    b, hz = pcm(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
                 with wave.open(f"{out}/{p['id']}.wav", "wb") as w:
                     w.setnchannels(1); w.setsampwidth(2); w.setframerate(hz); w.writeframes(b)
                 esito.append({"id": p["id"], "modello": m, "ok": True, "firma": firma(p)}); ok = True; break
@@ -81,7 +111,7 @@ for p in cop["pezzi"]:
             except Exception as e:
                 esito.append({"id": p["id"], "modello": m, "errore": str(e)[:200]}); break
         if ok: break
-    if not ok and GC:
+    if not ok and GC and not nostra:
         try:
             b, hz = riserva(p)
             with wave.open(f"{out}/{p['id']}.wav", "wb") as w:
