@@ -40,8 +40,9 @@ def _audio(o):
 
 def recita38(m, p):
     """29/12/2026 (Andrea 21:13, «effetto vero, da documentario»): ai modelli 3.8 lo STILE va nel campo speech_metadata, separato dal testo.
-    Prima si mandava solo il testo e uscivano piatti. Accetta anche le voci create da noi (id «voice_…»). None = si riprova nel vecchio modo."""
-    corpo = {"model": m, "input": [{"type": "user_input", "content": [{"type": "text", "text": p["testo"], "annotations": [{"type": "speech_metadata", "style": p.get("stile", "")}]}]}],
+    Prima si mandava solo il testo e uscivano piatti. Accetta anche le voci create da noi (id «voice_…»).
+    Con "regia": [{"stile": "...", "testo": "..."}] nel pezzo, ogni frase ha la SUA recitazione; pause vere con <short pause> e <long pause>. None = si riprova nel vecchio modo."""
+    corpo = {"model": m, "input": [{"type": "user_input", "content": [{"type": "text", "text": f["testo"], "annotations": [{"type": "speech_metadata", "style": f.get("stile", "")}]} for f in p.get("regia") or [p]]}],
              "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": p["voce"]}]}}
     q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
     try: a = _audio(json.load(urllib.request.urlopen(q, timeout=180)))
@@ -49,25 +50,6 @@ def recita38(m, p):
         if e.code == 429: raise
         print("recita38", m, e.code, e.read().decode()[:200]); return None
     return pcm(base64.b64decode(a)) if a else None
-
-
-
-
-def regia(p, m):
-    """29/12/2026 (Andrea 21:14: «voci top con pause e toni giusti»): i modelli 3.8 prendono la recitazione FRASE PER FRASE
-    in speech_metadata.style (mai nel testo, che viene letto) e le pause come <short pause>, <long pause> nel testo.
-    Nel copione: "regia": [{"stile": "...", "testo": "..."}]. Fonte: ai.google.dev/gemini-api/docs/speech-generation"""
-    corpo = {"model": m, "input": [{"type": "user_input", "content": [
-                {"type": "text", "text": f["testo"], "annotations": [{"type": "speech_metadata", "style": f["stile"]}]} for f in p["regia"]]}],
-             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": p["voce"]}]}}
-    q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=json.dumps(corpo).encode(),
-                               headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
-    r = json.load(urllib.request.urlopen(q, timeout=180)); a = []
-    for st in r.get("steps", []):
-        for c in st.get("content", []) or []:
-            if c.get("type") == "audio" and c.get("data"): a.append(pcm(base64.b64decode(c["data"])))
-    if not a: raise RuntimeError("nessun audio: " + str(list(r))[:120])
-    return b"".join(x[0] for x in a), a[0][1]
 
 
 cop = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
@@ -104,16 +86,16 @@ for p in cop["pezzi"]:
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}
     ok = False
     nostra = p["voce"].startswith("voice_")  # voce creata da noi: la conoscono solo i 3.8
-    for m in [x for x in MODELLI if x not in FINITI and ("3.8" in x or not nostra)]:
+    for m in [x for x in MODELLI if x not in FINITI and ("3.8" in x or not (nostra or p.get("regia")))]:
         # 23/12/2026: i modelli 3.x leggono ad alta voce anche le istruzioni: a loro si dà SOLO il testo
         body["contents"][0]["parts"][0]["text"] = prompt if "2.5" in m else p["testo"]
         req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
         for tentativo in range(3):
             try:
-                fatto = recita38(m, p) if "3.8" in m and p.get("stile") else None
+                fatto = recita38(m, p) if "3.8" in m and (p.get("stile") or p.get("regia")) else None
                 if fatto: b, hz = fatto
-                elif nostra: raise RuntimeError("voce nostra non riuscita")
+                elif nostra or p.get("regia"): raise RuntimeError("voce nostra o regia non riuscita")
                 else:
                     r = json.load(urllib.request.urlopen(req, timeout=120))
                     b, hz = pcm(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
@@ -130,7 +112,7 @@ for p in cop["pezzi"]:
             except Exception as e:
                 esito.append({"id": p["id"], "modello": m, "errore": str(e)[:200]}); break
         if ok: break
-    if not ok and GC and not nostra:
+    if not ok and GC and not nostra and not p.get("regia"):
         try:
             b, hz = riserva(p)
             with wave.open(f"{out}/{p['id']}.wav", "wb") as w:
