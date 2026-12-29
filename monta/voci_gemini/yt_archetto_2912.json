@@ -1,0 +1,17 @@
+{
+ "nota": "Chat Tobia 29/12/2026 – enigma: chi ha preso l'archetto? (caso R02 del gioco, non è nel libro)",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo",
+   "testo": "Uno di questi tre ha appena rubato un archetto da violino. Chi?\nChi l'ha toccato ha una polvere bianca sulle dita.\nLa fornaia dice: è farina! L'imbianchino dice: è calce!\nPoi arriva il cane, annusa la fornaia... e sente solo pane.\nHai sei secondi."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; fai una pausa netta di circa un secondo, in silenzio, a ogni a capo, trionfante e divertita; l'ultima frase complice, come un invito",
+   "testo": "È il numero due!\nLa sarta ha le dita azzurre: è gesso. La fornaia sa di pane. Resta lui.\nAltro che calce: quella è la polvere dell'archetto!\nIl prossimo ladro ti aspetta sul nostro sito."
+  }
+ ]
+}
