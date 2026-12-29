@@ -1,0 +1,17 @@
+[
+ {
+  "id": "tobia_4_cornice",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_1_vetrina",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_5_brocca",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ }
+]
