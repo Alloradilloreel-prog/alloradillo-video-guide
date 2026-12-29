@@ -1,0 +1,126 @@
+{
+ "nota": "Fuori museo n. 1, versione corta: regia sobria (Andrea 29/12/2026 21:55 «non fare teatro», 22:02 «risolvi»)",
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "battute": {
+  "tutto": [
+   "a01",
+   "a06q",
+   "a07",
+   "a02",
+   "a03",
+   "a08",
+   "a04",
+   "a05",
+   "a09",
+   "a10",
+   "a11",
+   "a12",
+   "a13",
+   "a14",
+   "a15",
+   "a18",
+   "a21",
+   "a22",
+   "a23",
+   "a24",
+   "a25"
+  ]
+ },
+ "pezzi": [
+  {
+   "id": "tutto",
+   "voce": "Zephyr",
+   "stile": "regia sobria",
+   "testo": "Questo ratto è fermo. Il tempo, invece, passa.\nIntorno a lui ci sono delle cifre. Secondo voi, che cosa sono? Avete tre secondi.\nIl numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo.\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private.\nIl pittore è Vladimir Veličković. L'anno, il millenovecentosettantotto.\nUn anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo.\nGuardatelo bene. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti.\nIl corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto.\nDa giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto.\nPoi scopre le fotografie di Eadweard Muybridge. Quasi un secolo prima, aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate.\nA ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare.\nLui dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito.\nQuei cani, diceva, erano un autoritratto. Correre è lanciarsi nel tempo che ci divora.\nMa il ratto non corre. Ha la coda legata.\nE il tempo passa lo stesso. Uno, due, tre. Cinque, otto. Undici, dodici. Il tredici è tagliato dal bordo, come se il conto continuasse fuori dal quadro.\nIl ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà a noi.\nEra nato a Belgrado. Aveva cinque anni quando la città fu bombardata.\nUn giorno, durante la fuga, vide delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo.",
+   "regia": [
+    {
+     "stile": "semplice, diretta, senza enfasi",
+     "testo": "Questo ratto è fermo. Il tempo, invece, passa. <short pause>"
+    },
+    {
+     "stile": "sveglia, complice, come un gioco tra amici",
+     "testo": "Intorno a lui ci sono delle cifre. Secondo voi, che cosa sono? Avete tre secondi. <short pause>"
+    },
+    {
+     "stile": "leggera, poi più ferma sulla risposta",
+     "testo": "Il numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo. <short pause>"
+    },
+    {
+     "stile": "naturale e vicina, curiosa, passo vivo",
+     "testo": "Questo è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. <short pause>"
+    },
+    {
+     "stile": "naturale e vicina, curiosa, passo vivo",
+     "testo": "Il pittore è Vladimir Veličković. L'anno, il millenovecentosettantotto. <short pause>"
+    },
+    {
+     "stile": "curiosa, racconta una scoperta",
+     "testo": "Un anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo. <short pause>"
+    },
+    {
+     "stile": "osserva e indica, a mezza voce ma naturale",
+     "testo": "Guardatelo bene. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti. <short pause>"
+    },
+    {
+     "stile": "naturale e vicina, curiosa, passo vivo",
+     "testo": "Il corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Il titolo dice ratto. <short pause>"
+    },
+    {
+     "stile": "racconto svelto, sorridente",
+     "testo": "Da giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto. <short pause>"
+    },
+    {
+     "stile": "racconto svelto, curioso",
+     "testo": "Poi scopre le fotografie di Eadweard Muybridge. Quasi un secolo prima, aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. <short pause>"
+    },
+    {
+     "stile": "chiara, spiega una cosa bella",
+     "testo": "A ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare. <short pause>"
+    },
+    {
+     "stile": "racconto svelto",
+     "testo": "Lui dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito. <short pause>"
+    },
+    {
+     "stile": "più calma, sincera",
+     "testo": "Quei cani, diceva, erano un autoritratto. Correre è lanciarsi nel tempo che ci divora. <short pause>"
+    },
+    {
+     "stile": "ferma, asciutta",
+     "testo": "Ma il ratto non corre. Ha la coda legata. <short pause>"
+    },
+    {
+     "stile": "conta con calma, regolare",
+     "testo": "E il tempo passa lo stesso. Uno, due, tre. Cinque, otto. Undici, dodici. Il tredici è tagliato dal bordo, come se il conto continuasse fuori dal quadro. <short pause>"
+    },
+    {
+     "stile": "semplice, con un filo di ironia amara",
+     "testo": "Il ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà a noi. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Era nato a Belgrado. Aveva cinque anni quando la città fu bombardata. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Un giorno, durante la fuga, vide delle persone impiccate ai lampioni. <short pause>"
+    },
+    {
+     "stile": "calma, riporta le parole di un altro",
+     "testo": "Da adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo. <short pause>"
+    },
+    {
+     "stile": "piano, vicina, semplice",
+     "testo": "Quel giorno, sua madre gli diceva di non guardare. <short pause>"
+    },
+    {
+     "stile": "cordiale, di servizio",
+     "testo": "La foto del quadro e le fonti sono su Alloradillo. <short pause>"
+    }
+   ]
+  }
+ ]
+}

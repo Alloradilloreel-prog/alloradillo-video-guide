@@ -38,7 +38,7 @@ jobs:
             else git clone -q --depth 1 -b "voci-$N" "https://github.com/${{ github.repository }}" "/tmp/u/$N" 2>/dev/null && rm -rf "/tmp/u/$N/.git"  # quello già fatto non si rifà
               python3 monta/voci_gemini/gemini_tts.py "$c" "/tmp/u/$N" monta/voci_gemini/MANCANTI.json || ROSSO="$ROSSO $N"; fi
             for f in /tmp/u/$N/*.wav; do [ -e "$f" ] && ffmpeg -v error -y -i "$f" -c:a flac "${f%.wav}.flac" && rm "$f"; done
-            timeout 240 python3 monta/voci_gemini/controlla_voce.py "$c" "/tmp/u/$N" || true  # riascolto: frasi saltate in controllo.json
+            timeout 540 python3 monta/voci_gemini/controlla_voce.py "$c" "/tmp/u/$N" || true  # riascolto: frasi saltate in controllo.json
             mkdir -p /tmp/o/$N && cp /tmp/u/$N/* /tmp/o/$N/
             (cd /tmp/o/$N && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -q -m "voci: $N" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/voci-$N)
           done
