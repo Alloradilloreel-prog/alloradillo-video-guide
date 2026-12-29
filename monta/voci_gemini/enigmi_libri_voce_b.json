@@ -1,0 +1,23 @@
+{
+ "nota": "29/12/2026, rifacimento: due voci si erano fermate alla prima riga",
+ "pezzi": [
+  {
+   "id": "tobia_4_cornice",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; leggi tutte le righe fino alla fine",
+   "testo": "Guarda la cornice: fra poco sparisce.\nSparita! Qualcuno ha usato lo sgabello.\nE ha pestato i carboncini. Suole nere!\nTre sospettati, un colpevole. Hai otto secondi.\nNoi lo sappiamo. Tu scrivi il nome!\nNe vuoi altri? Gioca gratis, su Alloradillo."
+  },
+  {
+   "id": "tobia_1_vetrina",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; leggi tutte le righe fino alla fine",
+   "testo": "Memorizza questa vetrina. Hai cinque secondi!\nVenti minuti dopo... quattro cose sono cambiate.\nEccone tre.\nE la quarta? Scrivila nei commenti.\nIl prossimo caso? Gratis, su Alloradillo."
+  },
+  {
+   "id": "tobia_5_brocca",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, carica, ironica e divertita, ritmo vivace da racconto di una storia incredibile ma vera; pause brevi alle virgole e lunghe ai punti, attacco deciso che incuriosisce già sulla prima parola; leggi tutte le righe fino alla fine",
+   "testo": "Occhio alla brocca... sta per sparire.\nRubata! E sono cambiate altre tre cose.\nUna, però, non c'entra col ladro. Quale?\nA, bi o ci? Scrivilo qui sotto.\nUn altro giallo? Gratis, su Alloradillo."
+  }
+ ]
+}
