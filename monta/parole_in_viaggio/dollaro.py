@@ -1,4 +1,4 @@
-"""Short «Parole in viaggio» – DOLLARO (Fabbrica video, giro 21, 28/12/2026). Copione v6 (cieca 8, Q-01 8,5)
+"""Short «Parole in viaggio» – DOLLARO (Fabbrica video, giro 21, 28/12/2026; v5 giro 22: «$» in apertura, moneta grande 7-22 s, chiusa senza rotte). Copione v6 (cieca 8, Q-01 8,5)
 in agenti-gemini/rubriche/fabbrica_video/short_dollaro_v6.md. Voce Zephyr: ramo voci-short_dollaro (cartella VOCE).
 Disegni nostri (mappa world-atlas, dominio pubblico Natural Earth; moneta inventata, nessuna foto).
 Uso: VOCE=/percorso/voci ATL=/percorso/countries-50m.json python3 dollaro.py s|r"""
@@ -57,10 +57,10 @@ def curva(ps, n=30):
             u = j / n; a, b, d, e = q[i - 1:i + 3]; r.append(tuple(.5 * (2 * b[k] + (d[k] - a[k]) * u + (2 * a[k] - 5 * b[k] + 4 * d[k] - e[k]) * u * u + (3 * b[k] - a[k] - 3 * d[k] + e[k]) * u ** 3) for k in (0, 1)))
     r.append(q[-1]); return r
 # la moneta gira l'Europa (rotte dimostrative, non commerciali precise: il copione dice solo «gira l'Europa»)
-GIRI = [curva([(12.91, 50.37), (16, 49), (21, 47.5)]), curva([(12.91, 50.37), (10, 47.8), (11.3, 44.5)]), curva([(12.91, 50.37), (15, 53), (18.6, 54.4)]),
+GIRI = [curva([(12.91, 50.37), (14.8, 49.4), (16.4, 48.2)]), curva([(12.91, 50.37), (11.6, 49.2), (10.9, 48.4)]), curva([(12.91, 50.37), (15, 53), (18.6, 54.4)]),
         curva([(12.91, 50.37), (8.5, 51.5), (4.9, 52.4)])]
 MANICA = curva([(10.5, 51.3), (5, 51.9), (1.5, 51.8), (-0.13, 51.5)])  # dalla Germania (Q-01: non dall'Olanda)
-OCEANO = curva([(12.91, 50.37), (4, 48), (-8, 46.5), (-30, 44), (-55, 41.5), (-74, 40.7)])  # dall'Europa in generale (Q-01 giro 21: non dal Regno Unito)
+OCEANO = curva([(2, 47.5), (-8, 46.5), (-30, 44), (-55, 41.5), (-74, 40.7)])  # dall'Europa occidentale in generale: né da Jáchymov (Q-01 giro 22) né dal Regno Unito (Q-01 giro 21)
 CAFFE = curva([(44.2, 15.3), (39, 27), (32, 37), (29, 41), (20, 42), (12.3, 45.4)]); PIG1 = curva([(77.2, 28.6), (66, 23), (52, 25), (34, 31.5), (18, 34.5), (2, 37.5), (-9, 40), (-6, 47.5), (-0.13, 51.5)])  # illustrazione: India → Londra per mare (Q-01 v3: non sopra la Boemia); PIG2 = curva([(-0.13, 51.5), (3, 47.5), (8, 45.5), (12.5, 44.5)])  # pigiama: hindi/urdu pāy-jāma → inglese pyjamas → italiano (Q-01 giro 21)
 PIG2 = curva([(-0.13, 51.5), (3, 47.5), (8, 45.5), (12.5, 44.5)])
 def L(a, b, q):
@@ -78,19 +78,20 @@ def camera(t):
         s = T(0, 1)
         if t < s: return L((-80, -50, 7.5), MONDO, (t) / max(.1, s))
         return L(MONDO, EUR, (t - s) / 1.4) if t < s + 1.4 else L(EUR, BOH, (t - s - 1.4) / 1.6)
-    if i == 1: return L(BOH, (13.4, -55.3, 84), e / d)
-    if i == 2: return L((13.4, -55.3, 84), BOH, e / 1.2)
+    if i == 1: return L(BOH, (13.0, -55.25, 110), e / d)
+    if i == 2: return L((13.0, -55.25, 110), BOH, e / 1.2)
     if i == 3: return L(BOH, EUR2, e / 1.3)
     if i == 4: return L(EUR2, ATL, e / 1.6)
-    if T(5, 2) > t: return L(ATL, EUR, e / 1.4)
-    return L(EUR, (36, -45, 10.5), (t - T(5, 2)) / 1.2)
+    return L(ATL, EUR, e / 1.4) if e < 1.4 else L(EUR, (12, -56.8, 21), (e - 1.4) / max(.1, d - 1.4))
 def acceso(k, t):
     i, e, d = blk(t)
-    if k == 'Italy': return ease((t - T(5, 2) - .8) / .5) if i == 5 else 0
-    if k == 'Czechia': return ease((t - T(0, 1) - 1.2) / .5) if i == 0 else (1 if i < 5 else 1 - ease((t - T(5, 2)) / .5))
+    if k == 'Czechia':  # pieno solo su «oggi Repubblica Ceca»; dal 1520 in poi tenue (Q-01 giro 22: lo Stato di oggi non c'era)
+        if i == 0: return ease((t - T(0, 1) - .3) / .5)
+        if i == 1: return 1 - .7 * ease(e / .6)
+        return .3 if i < 5 else .3 * (1 - ease(e / .5))
     if k == 'United States of America':
-        if i == 0: return 1 - ease((t - T(0, 0, 1)) / .5)
-        return ease((t - T(4, 1)) / .6) if i >= 4 else 0
+        if i == 0: return 0
+        return ease((t - T(4, 1)) / .6) if i == 4 else (1 - ease(e / .5) if i == 5 else 0)
     if k == 'United Kingdom': return ease((t - T(3, 2)) / .5) if i == 3 else (1 - ease(e / .5) if i == 4 else 0)
     return 0
 COL = {'Czechia': CZ, 'United States of America': US, 'United Kingdom': GB, 'Italy': '#2f9e8f'}
@@ -134,6 +135,17 @@ def piccone(c, x, y, s, p, r=0):
     c.save(); c.translate(x, y); c.rotate(r); c.scale(s * p, s * p)
     c.move_to(-8, 60); c.line_to(8, -50); c.set_line_width(16); col(c, INK); c.stroke(); c.move_to(-8, 60); c.line_to(8, -50); c.set_line_width(9); col(c, '#9a5b2e'); c.stroke()
     c.move_to(-60, -40); c.curve_to(-20, -72, 30, -72, 64, -36); c.curve_to(30, -56, -20, -56, -60, -40); col(c, '#c9ced8'); c.fill_preserve(); col(c, INK); c.set_line_width(6); c.stroke(); c.restore()
+def dl(c, x, y, p, q):
+    """apertura (giro 22): grande «$» d'oro disegnato da noi, poi barrato in rosso su «non è americana»"""
+    if p <= 0: return
+    c.save(); c.translate(x, y); c.scale(p, p)
+    c.arc(0, 0, 300, 0, 7); col(c, INK, .55); c.fill()
+    font(c, 'Inter ExtraBold', 520); txt(c, '$', 0, 185, 520, ORO, st=INK, sw=40)
+    if q > 0:
+        c.set_line_cap(C.LINE_CAP_ROUND); c.move_to(-230, -230); c.line_to(-230 + 460 * q, -230 + 460 * q)
+        if q > .5: c.move_to(230, -230); c.line_to(230 - 460 * (q - .5) * 2, -230 + 460 * (q - .5) * 2)
+        col(c, '#ffffff'); c.set_line_width(58); c.stroke_preserve(); col(c, CZ); c.set_line_width(40); c.stroke()
+    c.restore()
 def titolo(c, ls, y, s, p, ks):
     if p <= 0: return
     c.save(); c.translate(540, y); c.scale(p, p)
@@ -174,8 +186,7 @@ def draw(c, t, W, H):
         p = back(t / .3)
         titolo(c, ['LA PAROLA «DOLLARO»', 'NON È AMERICANA'], 300, 84, p if t < T(0, 1) + .2 else 1 - ease((t - T(0, 1) - .2) / .3), ['#ffffff', ORO])
         if t < T(0, 1):
-            x, y = X(WA); c.arc(x, y, 18, 0, 7); col(c, '#ffffff'); c.fill_preserve(); col(c, US); c.set_line_width(7); c.stroke()
-            if t > T(0, 0, 1): q = ease((t - T(0, 0, 1)) / .35); c.move_to(x - 70, y - 70); c.line_to(x - 70 + 140 * q, y - 70 + 140 * q); c.move_to(x + 70, y - 70); c.line_to(x + 70 - 140 * q, y - 70 + 140 * q); col(c, CZ); c.set_line_width(16); c.set_line_cap(C.LINE_CAP_ROUND); c.stroke()
+            dl(c, 540, 860, back(t / .35) * (1 + .03 * math.sin(t * 6)), ease((t - T(0, 0, 1)) / .35) if t > T(0, 0, 1) else 0)
         else:
             if t > T(0, 1, 1): monti(c, X, z, ease((t - T(0, 1, 1)) / .5))
             x, y = X(JA); pp = back((t - T(0, 1, 2)) / .3)
@@ -185,12 +196,19 @@ def draw(c, t, W, H):
         monti(c, X, z); x, y = X(JA); c.arc(x, y, 16, 0, 7); col(c, '#ffffff'); c.fill_preserve(); col(c, CZ); c.set_line_width(7); c.stroke()
         if i == 1:
             carta(c, 540, 300, 'JÁCHYMOV, 1520', CZ, back(e / .3), 70)
-            piccone(c, x - 170, y - 150, 1.4, back((t - T(1, 1)) / .3), -.4)
+            piccone(c, x - 170, y - 150, 1.4, back((t - T(1, 1)) / .3), -.4 + .35 * max(0, math.sin((t - T(1, 1)) * 9)))
             if t > T(1, 1): txt(c, 'ARGENTO', x - 170, y - 255, 58, ARG, st=INK, sw=12, a=cl((t - T(1, 1)) / .3))
-            moneta(c, x + 230, y + 230, 120, t, back((t - T(1, 2, 1)) / .35))
-            for n, (dx, dy) in enumerate(((60, 330), (330, 420), (420, 140))): moneta(c, x + dx, y + dy, 62, t + n, back((t - T(1, 2, 2) - .3 - n * .3) / .3))
+            if t > T(1, 2, 1):
+                q = ease((t - T(1, 2, 1)) / .5); c.arc(540, 1120, 260 * q, 0, 7); col(c, ORO, .18 * q); c.fill()
+                for n in range(10):
+                    a = n * .628 + t * .8; rr_ = 200 + 90 * q; c.move_to(540 + math.cos(a) * rr_ * .8, 1120 + math.sin(a) * rr_ * .8); c.line_to(540 + math.cos(a) * rr_, 1120 + math.sin(a) * rr_)
+                c.set_line_width(8); col(c, ORO, .7 * q); c.set_line_cap(C.LINE_CAP_ROUND); c.stroke()
+            moneta(c, 540, 1120, 165, t, back((t - T(1, 2, 1)) / .35))
+            for n, (dx, dy) in enumerate(((-330, 200), (330, 150), (-250, -40))):
+                u = cl((t - T(1, 2, 2) - .2 - n * .3) / .6)
+                if u > 0: moneta(c, lerp(x, 540 + dx, ease(u)), lerp(y, 1120 + dy, ease(u)) - 120 * math.sin(math.pi * u), 58, t + n, 1)
         else:
-            moneta(c, x + 230, y + 230, 100, t, 1, gira=False)
+            moneta(c, 540, 1120, 150 + 6 * math.sin(t * 3), t * .8, 1)
             if t < T(2, 2):
                 carta(c, 540, 300, 'JOACHIMSTHAL', CZ, back((t - T(2, 0, 2)) / .3), 64, sotto='in tedesco')
                 if t > T(2, 1): carta(c, 540, 470, 'VALLE DI GIOACCHINO', '#2f7a5b', back((t - T(2, 1)) / .3), 52)
@@ -201,7 +219,7 @@ def draw(c, t, W, H):
                     if t > T(2, 4): q = ease((t - T(2, 4)) / .4); font(c, 'Inter ExtraBold', 66); wf = wid(c, 'JOACHIMSTHALER'); wj = wid(c, 'JOACHIMS'); x0 = 540 - wf / 2 - 8; c.move_to(x0, 330); c.line_to(x0 + (wj + 16) * q, 330); col(c, CZ); c.set_line_width(13); c.set_line_cap(C.LINE_CAP_ROUND); c.stroke()
                 else: carta(c, 540, 330, 'TALER', '#55607a', back((t - T(2, 4, 1)) / .3), 96)
     elif i == 3:
-        monti(c, X, z, 1 - ease(e / .5)); moneta(c, X(JA)[0] + 230, X(JA)[1] + 230, 100, t, 1 - ease(e / .4), gira=False)
+        monti(c, X, z, 1 - ease(e / .5)); moneta(c, lerp(540, X(JA)[0], ease(e / .5)), lerp(1120, X(JA)[1], ease(e / .5)), lerp(150, 30, ease(e / .5)), t, 1 - ease((e - .3) / .3), gira=False)
         x0, y0 = X(JA); c.arc(x0, y0, 14, 0, 7); col(c, '#ffffff'); c.fill_preserve(); col(c, CZ); c.set_line_width(6); c.stroke()
         for n, g in enumerate(GIRI):
             pt = rotta(c, X, g, (e - .3 - n * .2) / 1.2, '#c9d4ea', 6)
@@ -210,26 +228,24 @@ def draw(c, t, W, H):
         if t > T(3, 2):
             pt = rotta(c, X, MANICA, (t - T(3, 2)) / .9, GB, 8)
             if pt: moneta(c, pt[0], pt[1], 40, t, 1)
-        if t > T(3, 3) - .1: carta(c, 540, 450, 'DOLLAR', GB, back((t - T(3, 3) + .1) / .3), 92, sotto='in inglese, dal Cinquecento')
+        if t > T(3, 3) - .1: carta(c, 540, 450, 'DOLLAR', GB, back((t - T(3, 3) + .1) / .3), 92, sotto='in inglese, da metà Cinquecento')
     elif i == 4:
-        pt = rotta(c, X, OCEANO, (e - .5) / 1.6, US, 8)
-        if pt: moneta(c, cl(pt[0], 90, 990), pt[1], 40, t, 1)
-        carta(c, 540, 300, '1792', US, back(e / .3), 92)
+        rotta(c, X, OCEANO, (e - .5) / 1.6, US, 8)  # filo del nome, senza moneta che viaggia (Q-01 giro 22)
+        carta(c, 540, 300, '1792', US, back(e / .3) * (1 + .03 * math.sin(e * 4)), 92)
         if t > T(4, 1): carta(c, 540, 470, 'STATI UNITI: DOLLAR', US, back((t - T(4, 1)) / .3), 56)
     else:
         if t < T(5, 2) + .4:
+            monti(c, X, max(z, 30), cl(e / .4) * (1 - ease((t - T(5, 2)) / .4)))
             x, y = X(JA); c.arc(x, y, 16, 0, 7); col(c, '#ffffff', 1 - ease((t - T(5, 2)) / .4)); c.fill_preserve(); col(c, CZ, 1 - ease((t - T(5, 2)) / .4)); c.set_line_width(7); c.stroke()
         if t < T(5, 2):
             titolo(c, ['DOLLARO = UNA VALLE', 'DELLA BOEMIA'], 320, 76, back((t - T(5, 1)) / .3), ['#ffffff', ORO])
         else:
             titolo(c, ['E «CAFFÈ»?', 'E «PIGIAMA»?'], 300, 96, back((t - T(5, 2)) / .3), ['#ffffff', ORO])
-            rotta(c, X, CAFFE, (t - T(5, 2)) / 1.0, '#a0522d', 7, True)
-            rotta(c, X, PIG1, (t - T(5, 3)) / .8, '#7a5cc7', 7); rotta(c, X, PIG2, (t - T(5, 3) - .8) / .5, '#7a5cc7', 7, True)
-            if t > T(5, 2): x2, y2 = X(pr(44.2, 15.3)); carta(c, cl(x2, 200, 760), min(y2 + 70, 1240), 'caffè', '#a0522d', back((t - T(5, 2)) / .3), 54)
-            if t > T(5, 3): x2, y2 = X(pr(77.2, 28.6)); carta(c, cl(x2 - 60, 200, 800), min(y2 + 80, 1240), 'pigiama (hindi)', '#7a5cc7', back((t - T(5, 3)) / .3), 54)
-            if t > T(5, 3) + .7: x2, y2 = X(LON); carta(c, max(x2, 150), y2 + 75, 'inglese', '#7a5cc7', back((t - T(5, 3) - .7) / .3), 46)
-            if t > T(5, 2) + .8: x2, y2 = X(pr(12.5, 42.5)); carta(c, x2 + 40, y2 + 95, 'ITALIA', '#2f9e8f', back((t - T(5, 2) - .8) / .3), 46)
-            if t > T(5, 4): carta(c, 540, 580, 'alloradillo.com', '#c8313e', back((t - T(5, 4)) / .3) * (1 + .035 * math.sin((t - T(5, 4)) * 5)), 70, sotto='la mappa delle parole')
+            if t > T(5, 4): q = ease((t - T(5, 4)) / .4); col(c, INK, .35 * q); c.paint(); titolo(c, ['E «CAFFÈ»?', 'E «PIGIAMA»?'], 300, 96, 1, ['#ffffff', ORO])
+            for n, (w, k, xx) in enumerate((('caffè?', '#a0522d', 290), ('pigiama?', '#7a5cc7', 770))):
+                tt0 = T(5, 2 + n)
+                if t > tt0: carta(c, xx, 720 + 14 * math.sin((t - tt0) * 3 + n), w, k, back((t - tt0) / .3), 84)
+            if t > T(5, 4): carta(c, 540, 1060, 'alloradillo.com', '#c8313e', back((t - T(5, 4)) / .3) * (1 + .035 * math.sin((t - T(5, 4)) * 5)), 84, sotto='la mappa delle parole')
     firma(c, W, 60, 150)
     captions(c, G, t, 540, 1430, 74, 900, ORO, {'dollaro', 'dollar', 'taler', 'daler', 'boemia', 'joachimsthal', 'joachimsthaler', 'argento', 'caffè', 'pigiama', '1792', 'schlick', 'gioacchino'})
 eff = [(0, 'thud'), (T(0, 0, 1), 'pop'), (T(0, 1), 'whoosh'), (T(0, 1, 3), 'pop'), (I(1), 'pop'), (T(1, 1), 'tick'), (T(1, 2, 1), 'ding'), (T(2, 0, 2), 'pop'), (T(2, 1), 'pop'),
