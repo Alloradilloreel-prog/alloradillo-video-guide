@@ -1,0 +1,57 @@
+[
+ {
+  "id": "tobia_4_cornice",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "cruci_5_luna",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "cruci_1_vocali",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_1_vetrina",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "cruci_4_opera",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "cruci_3_vipera",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_3_ponte",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_5_brocca",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true
+ },
+ {
+  "id": "tobia_2_gatto",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "tobia_2_gatto",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "tobia_2_gatto",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true
+ }
+]
