@@ -1,0 +1,44 @@
+[
+ {
+  "id": "nar",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "773cac74c6e362c16e4fabf692f58a4510c2c4bc"
+ },
+ {
+  "id": "ada",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "60bb2921688b3abf041625e4d30842b7c92fd3f0"
+ },
+ {
+  "id": "tobia",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "cf3aa522b4e0a8103aceaf7083129c5c7dde13c4"
+ },
+ {
+  "id": "blanka",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "26ef3e66e3e6a87bb4ee0d764ace5a19aafc7d9a"
+ },
+ {
+  "id": "befana",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "12ac6db6817a8ef349973c71294e34dca9c64792"
+ },
+ {
+  "id": "ladro",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "e7686a70efd4d950f770c8184e1484d457d1c976"
+ },
+ {
+  "id": "ladro2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "95f1b9c2ac4179cdef2d6f6bc2ad669be27e536a"
+ }
+]
