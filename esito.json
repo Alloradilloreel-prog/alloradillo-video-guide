@@ -1,0 +1,96 @@
+[
+ {
+  "id": "n_D1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h58m32s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h58m7s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h57m42s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D1",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true,
+  "firma": "4ad9257eb98db5e99ed0306f9d9f95feda174254"
+ },
+ {
+  "id": "n_D2",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h57m2s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D2",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h56m37s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D2",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h56m12s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D2",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true,
+  "firma": "ab6b29e3b0a8dd1928727051816df3bbe931e556"
+ },
+ {
+  "id": "n_D3",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h55m34s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "n_D3",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "901c5058147386dfbd0b621aeea33534ac3a932d"
+ },
+ {
+  "id": "m_voci",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h54m50s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "m_voci",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h54m25s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "m_voci",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 6h54m or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "m_voci",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true,
+  "firma": "67cff5bdd5e1df1cf8e170ad38cfe931c7192eff"
+ }
+]
