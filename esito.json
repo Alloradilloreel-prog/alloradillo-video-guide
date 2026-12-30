@@ -1,0 +1,14 @@
+[
+ {
+  "id": "zephyr",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "31a18ada03f589e875bf4fd0802cd44a1b18fff3"
+ },
+ {
+  "id": "uomo",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "fb71162db397522862775dfb99163a56fce0cce3"
+ }
+]
