@@ -1,0 +1,27 @@
+{
+ "nota": "Video lungo YouTube 30/12/2026 - La pietra che ha spostato il Belgio, parte 2",
+ "pronunce": {
+  "Jacob": "Iacob",
+  "Nederland": "Néderland"
+ },
+ "pezzi": [
+  {
+   "id": "n_B1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; veloce e divertita, poi più seria sull'ultima frase",
+   "testo": "E il colpevole arriva subito. Un contadino: la pietra dava fastidio al trattore, e lui l'ha spostata.\nI due sindaci, un belga e una francese, ci scherzano su.\nIl belga dice: ero contento, il mio comune era più grande!\nE la francese risponde: una nuova guerra di confine dovremmo riuscire a evitarla.\nGiornali e televisioni di mezzo mondo ci si buttano. Un uomo, un trattore, un sasso, e una frontiera che si muove. È una storia perfetta.\nEd è proprio quando una storia è perfetta che conviene andare a guardare nel bosco."
+  },
+  {
+   "id": "n_B2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; da investigatrice, chiara e precisa",
+   "testo": "Primo indizio. La pietra spostata l'hanno trovata contro un albero, e sul tronco si vede il segno. Se devi passare col trattore, a che serve spostare la pietra e lasciare l'albero?\nSecondo. Quel pezzo di bosco non è di un agricoltore. E il proprietario dice di non aver mai spostato la pietra.\nTerzo. Il giornale della zona scrive che è stata spostata, quasi di sicuro, molto tempo prima.\nQuindi, chi è stato? Non si sa, e forse non si saprà mai. C'è una sola testimone.\nMa il contadino col trattore, ormai, era famoso. E una storia così bella non la fermi con una smentita.\nSe vi piacciono le storie dove il colpevole non è quello che dicono tutti, iscrivetevi. Noi continuiamo a scavare."
+  },
+  {
+   "id": "n_B3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; ragionevole, poi secca su «E invece no»",
+   "testo": "Va bene, direte voi. Non sappiamo chi è stato, ma sappiamo dove andava la pietra. La rimettiamo lì, e finisce tutto.\nLo pensavano anche i due sindaci: bastano gli operai del comune, e una mattina di lavoro.\nE invece no.\nUna frontiera non la spostano gli operai del comune. Nemmeno di due metri. Nemmeno per rimetterla dov'era.\nSi muovono due ministeri degli Esteri, e serve una commissione che non si riuniva dal millenovecentotrenta.\nSembra la solita burocrazia. Invece è una regola molto più vecchia del Belgio: una pietra di confine la tocca solo chi ha il diritto di toccarla.\nC'è un calzolaio che l'ha scoperto a sue spese."
+  }
+ ]
+}
