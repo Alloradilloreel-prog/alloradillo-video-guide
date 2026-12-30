@@ -1,0 +1,144 @@
+{
+ "A.wav": [
+  [
+   2.1,
+   10.42,
+   "Un bosco, sul confine tra la Francia e il Belgio. C'è una pietra, pesa 150 chili."
+  ],
+  [
+   11.4,
+   19.52,
+   "È lì dal 1819, quando la piantarono, il Belgio non esisteva ancora. Passano 200 anni."
+  ],
+  [
+   20.38,
+   25.84,
+   "Nella primavera del 2021, tre appassionati di storia si fermano davanti a quella pietra,"
+  ],
+  [
+   25.84,
+   33.12,
+   "con una vecchia mappa in mano, e capiscono che qualcosa non turna. La pietra si è mossa."
+  ],
+  [
+   34.34,
+   43.0,
+   "Due metri e 29 centimetri, dentro la Francia. E il Belgio, senza saperlo, è diventato più grande."
+  ]
+ ],
+ "B.wav": [
+  [
+   0.0,
+   11.08,
+   "Un bosco. Sul confine tra la Francia e il Belgio. C'è una pietra. Pesa 150 chili. È lì dal 1819, quando la piantarono il Belgio non esisteva ancora."
+  ],
+  [
+   11.48,
+   22.5,
+   "Passano 200 anni. Nella primavera del 2021, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano, e capiscono che qualcosa non torna."
+  ],
+  [
+   22.5,
+   30.38,
+   "La pietra si è mossa. Due metri e 29 centimetri. Dentro la Francia. E il Belgio, senza saperlo, è diventato più grande."
+  ]
+ ],
+ "C.wav": [
+  [
+   1.8,
+   9.68,
+   "Un bosco sul confine tra la Francia e il Belgio. C'è una pietra. Pesa 150 chili. È lì dal 1819."
+  ],
+  [
+   10.02,
+   16.2,
+   "Quando la piantarono, il Belgio non esisteva ancora. Passano 200 anni. Nella primavera del 2021,"
+  ],
+  [
+   16.54,
+   21.04,
+   "tre appassionati di storia si fermano davanti a quella pietra con una vecchia mappa in mano"
+  ],
+  [
+   21.04,
+   29.12,
+   "e capiscono che qualcosa non torna. La pietra si è mossa, 2 metri e 29 centimetri, dentro la Francia."
+  ],
+  [
+   29.12,
+   32.14,
+   "E il Belgio, senza saperlo, è diventato più grande."
+  ]
+ ],
+ "D.wav": [
+  [
+   0.0,
+   3.76,
+   "Un bosco, sul confine tra la Francia e il Belgio."
+  ],
+  [
+   3.84,
+   8.22,
+   "C'è una pietra, pesa 150 chili, è lì dal 1819."
+  ],
+  [
+   8.7,
+   10.84,
+   "Quando la piantarono il Belgio non esisteva ancora."
+  ],
+  [
+   11.18,
+   12.68,
+   "Passano 200 anni."
+  ],
+  [
+   13.04,
+   14.5,
+   "Nella primavera del 2021,"
+  ],
+  [
+   14.9,
+   17.24,
+   "tre appassionati di storia si fermano davanti a quella pietra,"
+  ],
+  [
+   17.34,
+   18.44,
+   "con una vecchia mappa in mano,"
+  ],
+  [
+   18.7,
+   20.5,
+   "e capiscono che qualcosa non torna."
+  ],
+  [
+   21.6,
+   25.62,
+   "La pietra si è mossa, 2 metri e 29 centimetri,"
+  ],
+  [
+   25.82,
+   27.02,
+   "dentro la Francia."
+  ],
+  [
+   27.02,
+   29.9,
+   "E il Belgio, senza saperlo, è diventato più grande."
+  ]
+ ],
+ "E_uomo_e_li.wav": [
+  [
+   0.0,
+   1.92,
+   "Elida al 1819"
+  ]
+ ],
+ "F_uomo_vecchia.wav": [
+  [
+   0.0,
+   1.12,
+   "con una vecchia mappa in mano."
+  ]
+ ]
+}
