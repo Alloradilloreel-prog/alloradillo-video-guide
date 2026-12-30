@@ -1,0 +1,33 @@
+{
+ "nota": "Video lungo YouTube 30/12/2026 - La pietra che ha spostato il Belgio, parte 4",
+ "pronunce": {
+  "Jacob": "Iacob",
+  "Nederland": "Néderland"
+ },
+ "pezzi": [
+  {
+   "id": "n_D1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; ritmo da racconto giallo, naturale",
+   "testo": "Però i confini, ogni tanto, si spostano davvero. E uno l'ha spostato proprio il Belgio, pochi anni fa. Per capire come, bisogna salire in barca con la polizia.\nFra Belgio e Olanda, un tratto del confine seguiva un fiume, la Mosa, curva dopo curva. Poi, nel Novecento, il fiume viene raddrizzato per far passare le navi. Il fiume cambia strada. Il confine no.\nCosì un pezzetto di Belgio resta dall'altra parte dell'acqua, attaccato all'Olanda. Per arrivarci via terra, la polizia belga deve chiedere il permesso a un altro Stato.\nDiventa un posto che nessuno controlla. Finché un giorno qualcuno ci trova un cadavere. Senza testa.\nLa polizia olandese dice: lì è Belgio, tocca ai belgi. E i belgi arrivano. In barca. Poliziotti, magistrato, medico legale: tutti avanti e indietro sull'acqua. Chi fosse quel morto, nelle cronache che abbiamo letto non c'è."
+  },
+  {
+   "id": "n_D2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; calma e chiara, poi curiosa",
+   "testo": "Alla fine i due Paesi si siedono a un tavolo, e nel duemilasedici firmano. Il primo gennaio del duemiladiciotto il confine cambia, e il Belgio diventa più piccolo. Di circa quindici campi da calcio.\nE senza litigare. Tanto lì non ci abitava nessuno.\nEcco come si sposta il Belgio, se si fanno le cose per bene: un fiume, un morto e un trattato.\nE la nostra pietra? Quasi un anno dopo, i giornali scrivevano che era ancora nel posto sbagliato. Non siamo riusciti a scoprire se poi è tornata a casa. Qualcuno di voi abita da quelle parti? Raccontatecelo."
+  },
+  {
+   "id": "n_D3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una storia vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; calda, da storia raccontata la sera, ultima frase sorniona",
+   "testo": "Resta il fantasma. È una leggenda tedesca, scritta nell'Ottocento.\nUn contadino sposta le pietre dei vicini, un po' alla volta, e si allarga il campo. Poi muore. E di notte torna lì, senza fiato, con una pietra pesantissima sulle spalle.\nFinché esce di casa il predicatore del villaggio, e gli risponde la cosa più semplice del mondo.\nRimettila dove l'hai trovata.\nIl fantasma la posa. E da quella notte nessuno l'ha più visto.\nQuindi. Una pietra si è spostata, e il Belgio è diventato più grande: questo è vero. Il contadino, invece, era troppo bello per essere vero.\nE se per caso siete stati voi, non rimettetela a posto da soli. Ricordatevi del calzolaio."
+  },
+  {
+   "id": "m_voci",
+   "voce": "Charon",
+   "stile": "un vecchio contadino stanco, senza fiato, che porta un peso enorme sulle spalle; lamentoso ma un po' comico; lento",
+   "testo": "Dove la metto? Dove la metto?"
+  }
+ ]
+}
