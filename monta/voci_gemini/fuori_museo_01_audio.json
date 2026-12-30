@@ -1,8 +1,8 @@
 {
- "nota": "Fuori museo n. 1, puntata AUDIO con la voce del video (Andrea 29/12/2026 22:52: «non uso mia voce, usa questa del video»)",
+ "nota": "Fuori museo n. 1, puntata AUDIO con la voce del video (Andrea 29/12/2026 22:52: «non uso mia voce, usa questa del video») · Italiano riscritto con un correttore separato (Andrea 30/12/2026 01:05)",
  "modelli": [
-  "gemini-3.8-flash-tts",
-  "gemini-3.8-flash-lite-tts"
+  "gemini-3.8-flash-lite-tts",
+  "gemini-3.8-flash-tts"
  ],
  "battute": {
   "audio": [
@@ -32,7 +32,7 @@
    "id": "audio",
    "voce": "Zephyr",
    "stile": "regia sobria",
-   "testo": "Questo ratto è fermo. Le cifre intorno a lui, no.\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. Il quadro di oggi è del millenovecentosettantotto. Il pittore è Vladimir Veličković. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo dice ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. Di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda.\nSecondo voi, che cosa sono?\nIl numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo.\nUn anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo.\nDa giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto, e si legge in numeri.\nPoi scopre le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. A ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare.\nIl pittore dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito.\nQuei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre è lanciarsi nel tempo che ci divora.\nMa il ratto non corre. Ha la coda legata. E il tempo passa lo stesso.\nIn laboratorio, un giorno di vita di un ratto corrisponde a quasi un mese della nostra. In tre anni l'animale attraversa un'esistenza intera, dalla nascita alla vecchiaia, davanti a qualcuno che prende appunti.\nIl ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi.\nIl pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata. Un giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo. Il link è nella descrizione.",
+   "testo": "Questo ratto è fermo. Le cifre intorno a lui, no.\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. Il quadro di oggi lo ha dipinto Vladimir Veličković, nel millenovecentosettantotto. Se non potete guardarlo, ve lo racconto io.\nCominciamo dall'occhio. È nero, aperto, con un punto di luce dentro. La bocca è socchiusa, e si vedono i denti.\nIl corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo del quadro dice: ratto.\nDue linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E tutto intorno ci sono altre cifre. In alto uno, due, tre. In basso undici, dodici, tredici. Di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda.\nSecondo voi, che cosa sono?\nIl numero della cavia? Viene da pensarlo. Invece, nei quadri di Veličković, le cifre sono il tempo.\nUn anno prima di questo quadro aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo.\nDa giovane Veličković correva i cento metri in gara. Lì il tempo decide tutto.\nPoi ha scoperto le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. A ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare.\nVeličković dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito.\nQuei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre, per lui, era lanciarsi nel tempo che ci divora.\nMa il ratto non corre. Ha la coda legata. E il tempo passa lo stesso.\nIn laboratorio, un giorno di vita di un ratto corrisponde a quasi un mese della nostra. In tre anni l'animale vive una vita intera, dalla nascita alla vecchiaia, davanti a qualcuno che prende appunti.\nVeličković diceva che il ratto serve agli esperimenti per farci sopravvivere. E che poi sopravviverà anche a noi.\nVeličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata. Un giorno, mentre scappa con sua madre, vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, a Belgrado, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo. Il link è nella descrizione.",
    "regia": [
     {
      "stile": "semplice, diretta, senza enfasi",
@@ -40,7 +40,7 @@
     },
     {
      "stile": "naturale e vicina, curiosa, passo vivo",
-     "testo": "Questo è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. Il quadro di oggi è del millenovecentosettantotto. Il pittore è Vladimir Veličković. Se non potete guardarlo, ve lo racconto io. <short pause>"
+     "testo": "Questo è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. Il quadro di oggi lo ha dipinto Vladimir Veličković, nel millenovecentosettantotto. Se non potete guardarlo, ve lo racconto io. <short pause>"
     },
     {
      "stile": "osserva e indica, naturale",
@@ -48,11 +48,11 @@
     },
     {
      "stile": "naturale e vicina, curiosa, passo vivo",
-     "testo": "Il corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo dice ratto. <short pause>"
+     "testo": "Il corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo del quadro dice: ratto. <short pause>"
     },
     {
      "stile": "conta con calma, regolare",
-     "testo": "Due linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E intorno, delle cifre. In alto uno, due, tre. In basso undici, dodici, tredici. Di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda. <short pause>"
+     "testo": "Due linee chiare si incrociano sotto la pancia. Lì accanto c'è uno zero. E tutto intorno ci sono altre cifre. In alto uno, due, tre. In basso undici, dodici, tredici. Di lato un otto, mezzo coperto dalla coda, e un cinque vicino alla corda. <short pause>"
     },
     {
      "stile": "sveglia, complice, come un gioco tra amici",
@@ -60,27 +60,27 @@
     },
     {
      "stile": "leggera, poi più ferma sulla risposta",
-     "testo": "Il numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo. <short pause>"
+     "testo": "Il numero della cavia? Viene da pensarlo. Invece, nei quadri di Veličković, le cifre sono il tempo. <short pause>"
     },
     {
      "stile": "curiosa, racconta una scoperta",
-     "testo": "Un anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo. <short pause>"
+     "testo": "Un anno prima di questo quadro aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo. <short pause>"
     },
     {
      "stile": "racconto svelto, sorridente",
-     "testo": "Da giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto, e si legge in numeri. <short pause>"
+     "testo": "Da giovane Veličković correva i cento metri in gara. Lì il tempo decide tutto. <short pause>"
     },
     {
      "stile": "racconto svelto, curioso",
-     "testo": "Poi scopre le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. A ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare. <short pause>"
+     "testo": "Poi ha scoperto le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. A ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare. <short pause>"
     },
     {
      "stile": "racconto svelto",
-     "testo": "Il pittore dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito. <short pause>"
+     "testo": "Veličković dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito. <short pause>"
     },
     {
      "stile": "più calma, sincera",
-     "testo": "Quei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre è lanciarsi nel tempo che ci divora. <short pause>"
+     "testo": "Quei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre, per lui, era lanciarsi nel tempo che ci divora. <short pause>"
     },
     {
      "stile": "ferma, asciutta",
@@ -88,15 +88,15 @@
     },
     {
      "stile": "naturale, spiega una cosa che sorprende",
-     "testo": "In laboratorio, un giorno di vita di un ratto corrisponde a quasi un mese della nostra. In tre anni l'animale attraversa un'esistenza intera, dalla nascita alla vecchiaia, davanti a qualcuno che prende appunti. <short pause>"
+     "testo": "In laboratorio, un giorno di vita di un ratto corrisponde a quasi un mese della nostra. In tre anni l'animale vive una vita intera, dalla nascita alla vecchiaia, davanti a qualcuno che prende appunti. <short pause>"
     },
     {
      "stile": "semplice, con un filo di ironia amara",
-     "testo": "Il ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi. <short pause>"
+     "testo": "Veličković diceva che il ratto serve agli esperimenti per farci sopravvivere. E che poi sopravviverà anche a noi. <short pause>"
     },
     {
      "stile": "seria, sobria, senza drammatizzare",
-     "testo": "Il pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata. Un giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni. <short pause>"
+     "testo": "Veličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata. Un giorno, mentre scappa con sua madre, vede delle persone impiccate ai lampioni. <short pause>"
     },
     {
      "stile": "calma, riporta le parole di un altro",
@@ -104,7 +104,7 @@
     },
     {
      "stile": "piano, vicina, semplice",
-     "testo": "Quel giorno, sua madre gli diceva di non guardare. <short pause>"
+     "testo": "Quel giorno, a Belgrado, sua madre gli diceva di non guardare. <short pause>"
     },
     {
      "stile": "cordiale, di servizio",

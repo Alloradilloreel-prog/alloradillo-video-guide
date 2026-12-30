@@ -1,5 +1,5 @@
 {
- "nota": "Fuori museo n. 1, versione corta: regia sobria (Andrea 29/12/2026 21:55 «non fare teatro», 22:02 «risolvi»)",
+ "nota": "Fuori museo n. 1, versione corta: regia sobria (Andrea 29/12/2026 21:55 «non fare teatro», 22:02 «risolvi») · Italiano riscritto con un correttore separato (Andrea 30/12/2026 01:05)",
  "modelli": [
   "gemini-3.8-flash-tts",
   "gemini-3.8-flash-lite-tts"
@@ -34,7 +34,7 @@
    "id": "tutto",
    "voce": "Zephyr",
    "stile": "regia sobria",
-   "testo": "Questo ratto è fermo. Le cifre intorno a lui, no.\nSecondo voi, che cosa sono? Avete tre secondi.\nIl numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo.\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private.\nIl pittore è Vladimir Veličković. L'anno, il millenovecentosettantotto.\nUn anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo.\nGuardatelo bene. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti.\nIl corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo dice ratto.\nDa giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto.\nPoi scopre le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate.\nA ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare.\nIl pittore dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito.\nQuei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre è lanciarsi nel tempo che ci divora.\nMa il ratto non corre. Ha la coda legata.\nE il tempo passa lo stesso. Uno, due, tre. Cinque, otto. Undici, dodici. Il tredici è tagliato dal bordo, come se il conto continuasse fuori dal quadro.\nIl ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi.\nIl pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata.\nUn giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo.",
+   "testo": "Questo ratto è fermo. Le cifre intorno a lui, no.\nSecondo voi, che cosa sono? Avete tre secondi.\nIl numero della cavia? Viene da pensarlo. Invece, nei quadri di questo pittore, le cifre sono il tempo.\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private.\nQuesto quadro lo ha dipinto Vladimir Veličković, nel millenovecentosettantotto.\nUn anno prima aveva inciso nove tavole per il libro di un poeta. Il titolo, in italiano, è: la prigione cifrata del tempo.\nGuardate bene il ratto. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti.\nIl corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo del quadro dice: ratto.\nDa giovane Veličković correva i cento metri in gara. Lì il tempo decide tutto.\nPoi ha scoperto le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate.\nA ogni scatto la cavalla è un po' più avanti, ed è passato un istante. Cambiano le cifre, e il tempo si può contare.\nVeličković dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito.\nQuei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre, per lui, era lanciarsi nel tempo che ci divora.\nMa il ratto non corre. Ha la coda legata.\nE il tempo passa lo stesso. Uno, due, tre. Cinque, otto. Undici, dodici. Il tredici è tagliato dal bordo, come se il conto continuasse fuori dal quadro.\nDiceva che il ratto serve agli esperimenti per farci sopravvivere. E che poi sopravviverà anche a noi.\nVeličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata.\nUn giorno, mentre scappa con sua madre, vede delle persone impiccate ai lampioni.\nDa adulto ha riassunto così il suo lavoro: ho sempre dipinto quello che l'uomo è capace di fare all'uomo.\nQuel giorno, a Belgrado, sua madre gli diceva di non guardare.\nLa foto del quadro e le fonti sono su Alloradillo.",
    "regia": [
     {
      "stile": "semplice, diretta, senza enfasi",
@@ -54,7 +54,7 @@
     },
     {
      "stile": "naturale e vicina, curiosa, passo vivo",
-     "testo": "Il pittore è Vladimir Veličković. L'anno, il millenovecentosettantotto. <short pause>"
+     "testo": "Questo quadro lo ha dipinto Vladimir Veličković, nel millenovecentosettantotto. <short pause>"
     },
     {
      "stile": "curiosa, racconta una scoperta",
@@ -62,19 +62,19 @@
     },
     {
      "stile": "osserva e indica, a mezza voce ma naturale",
-     "testo": "Guardatelo bene. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti. <short pause>"
+     "testo": "Guardate bene il ratto. L'occhio è aperto. La bocca è socchiusa, e si vedono i denti. <short pause>"
     },
     {
      "stile": "naturale e vicina, curiosa, passo vivo",
-     "testo": "Il corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo dice ratto. <short pause>"
+     "testo": "Il corpo riempie la tela, ma le zampe non poggiano su niente. La coda è stretta da una corda. L'orecchio sembra quello di una lepre. Eppure il titolo del quadro dice: ratto. <short pause>"
     },
     {
      "stile": "racconto svelto, sorridente",
-     "testo": "Da giovane, il pittore correva i cento metri in gara. Lì il tempo decide tutto. <short pause>"
+     "testo": "Da giovane Veličković correva i cento metri in gara. Lì il tempo decide tutto. <short pause>"
     },
     {
      "stile": "racconto svelto, curioso",
-     "testo": "Poi scopre le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. <short pause>"
+     "testo": "Poi ha scoperto le fotografie di Eadweard Muybridge, che quasi un secolo prima aveva fatto correre una cavalla davanti a uno sfondo a strisce numerate. <short pause>"
     },
     {
      "stile": "chiara, spiega una cosa bella",
@@ -82,11 +82,11 @@
     },
     {
      "stile": "racconto svelto",
-     "testo": "Il pittore dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito. <short pause>"
+     "testo": "Veličković dipinge cani in corsa. Sotto un levriero, le cifre vanno da uno a nove, quattro volte di seguito. <short pause>"
     },
     {
      "stile": "più calma, sincera",
-     "testo": "Quei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre è lanciarsi nel tempo che ci divora. <short pause>"
+     "testo": "Quei cani, diceva, erano variazioni sul tema dell'autoritratto. Correre, per lui, era lanciarsi nel tempo che ci divora. <short pause>"
     },
     {
      "stile": "ferma, asciutta",
@@ -98,15 +98,15 @@
     },
     {
      "stile": "semplice, con un filo di ironia amara",
-     "testo": "Il ratto, ha detto il pittore, serve agli esperimenti perché noi possiamo sopravvivere. E poi sopravviverà anche a noi. <short pause>"
+     "testo": "Diceva che il ratto serve agli esperimenti per farci sopravvivere. E che poi sopravviverà anche a noi. <short pause>"
     },
     {
      "stile": "seria, sobria, senza drammatizzare",
-     "testo": "Il pittore nasce a Belgrado. Ha cinque anni quando la città viene bombardata. <short pause>"
+     "testo": "Veličković nasce a Belgrado. Ha cinque anni quando la città viene bombardata. <short pause>"
     },
     {
      "stile": "seria, sobria, senza drammatizzare",
-     "testo": "Un giorno, durante la fuga con un carretto, vede delle persone impiccate ai lampioni. <short pause>"
+     "testo": "Un giorno, mentre scappa con sua madre, vede delle persone impiccate ai lampioni. <short pause>"
     },
     {
      "stile": "calma, riporta le parole di un altro",
@@ -114,7 +114,7 @@
     },
     {
      "stile": "piano, vicina, semplice",
-     "testo": "Quel giorno, sua madre gli diceva di non guardare. <short pause>"
+     "testo": "Quel giorno, a Belgrado, sua madre gli diceva di non guardare. <short pause>"
     },
     {
      "stile": "cordiale, di servizio",
