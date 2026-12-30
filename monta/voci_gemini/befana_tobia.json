@@ -1,0 +1,129 @@
+{
+ "nota": "Corto Befana di Tobia, 30/12/2026; Andrea 21:55",
+ "pezzi": [
+  {
+   "id": "nar",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, ironica e divertita, racconta un piccolo mistero di notte",
+   "regia": [
+    {
+     "stile": "curiosa, complice, attacco deciso, passo normale",
+     "testo": "Tre Befane, alla stessa porta. Una è quella vera. Le altre due sono ladri. <long pause>"
+    },
+    {
+     "stile": "racconta divertita, passo svelto",
+     "testo": "A Portofumo stanno sparendo tutti i dolci. I ladri girano vestiti da Befana: così gli aprono tutti. <long pause>"
+    },
+    {
+     "stile": "sfida allegra, si rivolge a chi guarda",
+     "testo": "E tu, hai capito qual è? Cinque secondi."
+    }
+   ],
+   "testo": "Tre Befane, alla stessa porta. Una è quella vera. Le altre due sono ladri. A Portofumo stanno sparendo tutti i dolci. I ladri girano vestiti da Befana: così gli aprono tutti. E tu, hai capito qual è? Cinque secondi."
+  },
+  {
+   "id": "ada",
+   "voce": "Sulafat",
+   "stile": "signora italiana di settantotto anni, ironica e tenera, voce un po' roca",
+   "regia": [
+    {
+     "stile": "signora anziana, ironica, per niente spaventata, stupita con calma",
+     "testo": "Tre? Io ne aspettavo una. <long pause>"
+    },
+    {
+     "stile": "signora anziana, tenera, sorride, poi quasi canticchia la filastrocca e la lascia in sospeso",
+     "testo": "Te la ricordi, la filastrocca? <short pause> La Befana vien di notte... <long pause>"
+    },
+    {
+     "stile": "signora anziana, sorpresa e divertita, guarda in alto",
+     "testo": "Ma quelle sono le tue scarpe!"
+    }
+   ],
+   "testo": "Tre? Io ne aspettavo una. Te la ricordi, la filastrocca?  La Befana vien di notte... Ma quelle sono le tue scarpe!"
+  },
+  {
+   "id": "tobia",
+   "voce": "Umbriel",
+   "stile": "uomo di quarant'anni, mite, serio, dice le cose alla lettera",
+   "regia": [
+    {
+     "stile": "uomo mite, sovrappensiero, completa la frase piano, come se avesse appena capito",
+     "testo": "...con le scarpe tutte rotte. <long pause>"
+    },
+    {
+     "stile": "uomo mite, sicuro, semplice, gentile",
+     "testo": "È lei. <short pause> Le vostre sono nuove. <long pause>"
+    },
+    {
+     "stile": "uomo mite, serio, un po' imbarazzato",
+     "testo": "Ce le ho. <short pause> Non le metto mai."
+    }
+   ],
+   "testo": "...con le scarpe tutte rotte. È lei.  Le vostre sono nuove. Ce le ho.  Non le metto mai."
+  },
+  {
+   "id": "blanka",
+   "voce": "Leda",
+   "stile": "donna di quarant'anni, diretta, sveglia, un po' buffa",
+   "regia": [
+    {
+     "stile": "donna diretta, prende in mano la situazione",
+     "testo": "Allora, chi è quella vera? <long pause>"
+    },
+    {
+     "stile": "donna diretta, osserva e fa l'elenco, perplessa",
+     "testo": "Stesso vestito, stessa scopa, stesso naso. <long pause>"
+    },
+    {
+     "stile": "donna, si accorge del problema, dubbio vero e buffo",
+     "testo": "E l'anno prossimo, come la riconosciamo?"
+    }
+   ],
+   "testo": "Allora, chi è quella vera? Stesso vestito, stessa scopa, stesso naso. E l'anno prossimo, come la riconosciamo?"
+  },
+  {
+   "id": "befana",
+   "voce": "Gacrux",
+   "stile": "vecchietta, voce roca, burbera e affettuosa",
+   "regia": [
+    {
+     "stile": "vecchietta, voce stridula, decisa",
+     "testo": "Io! <long pause>"
+    },
+    {
+     "stile": "vecchietta burbera e affettuosa, curiosa",
+     "testo": "E le tue, di scarpe?"
+    }
+   ],
+   "testo": "Io! E le tue, di scarpe?"
+  },
+  {
+   "id": "ladro",
+   "voce": "Charon",
+   "stile": "uomo che imita una vecchietta in falsetto",
+   "regia": [
+    {
+     "stile": "uomo che fa la voce da vecchietta, in falsetto stridulo",
+     "testo": "Io! <long pause>"
+    },
+    {
+     "stile": "uomo colto sul fatto, imbarazzato, voce bassa sua",
+     "testo": "Erano in saldo..."
+    }
+   ],
+   "testo": "Io! Erano in saldo..."
+  },
+  {
+   "id": "ladro2",
+   "voce": "Puck",
+   "stile": "uomo che imita una vecchietta in falsetto",
+   "regia": [
+    {
+     "stile": "uomo che fa la voce da vecchietta, in falsetto stridulo, un attimo in ritardo",
+     "testo": "Io!"
+    }
+   ],
+   "testo": "Io!"
+  }
+ ]
+}
