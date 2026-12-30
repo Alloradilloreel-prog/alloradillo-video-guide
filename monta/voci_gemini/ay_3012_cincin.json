@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 30/12/2026 – Perché lo fai? n. 1: cin cin. Testo riletto da correttore separato opus",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; domanda diretta in apertura; sorpresa divertita su «stai parlando cinese»",
+   "testo": "Perché, quando brindi, dici cin cin?\nPer il rumore dei bicchieri? A quanto pare no: stai parlando cinese!\nSembra che venga da un'espressione che suona quasi uguale, e vuol dire: prego, prego.\nA Canton i marinai si salutavano così."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; naturale; scettica e divertita sul veleno; ultima domanda rivolta a chi guarda",
+   "testo": "Poi è arrivata nei porti europei, dove la ripetevano per scherzo.\nE siccome sembra proprio il suono dei bicchieri... è rimasta.\nE la storia del veleno? Quella dei bicchieri sbattuti forte, così il vino si mescolava?\nBella. Ma non c'è nessuna prova.\nQuindi, al prossimo brindisi, sai che cosa stai dicendo: prego, prego!\nE tu come brindi? Cin cin... o salute?"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 30/12/2026 – Chi è il ladro? n. 7: quattro gondole. Testo riletto da correttore separato opus",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; da gioco, incuriosita",
+   "testo": "Una statua rubata è nascosta in una di queste gondole. In quale?\nÈ di bronzo, e pesa tantissimo.\nGuarda bene. Hai sei secondi."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; contenta della soluzione; il ladro parla imbarazzato",
+   "testo": "È la numero tre!\nGuarda l'acqua: le altre stanno belle alte, questa quasi affonda.\nVia il telo... ed eccola!\nE il ladro: «È mia nonna. Soffre il mal di mare».\nDomani un altro furto: tre sospettati con le mani sporche, e un solo colpevole."
+  }
+ ]
+}
