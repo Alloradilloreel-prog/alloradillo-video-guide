@@ -1,0 +1,101 @@
+{
+ "nota": "Fuori museo n. 2, Chamekh (Andrea 30/12/2026 22:25). Testo riletto da un revisore separato opus prima della voce. Nomi secondo regole_comuni/pronunce.json",
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "battute": {
+  "tutto": [
+   "b01",
+   "b02",
+   "b03",
+   "b04",
+   "b05",
+   "b06",
+   "b07",
+   "b08",
+   "b09",
+   "b10",
+   "b11",
+   "b12",
+   "b13",
+   "b14",
+   "b15",
+   "b16"
+  ]
+ },
+ "pezzi": [
+  {
+   "id": "tutto",
+   "voce": "Zephyr",
+   "stile": "regia sobria",
+   "testo": "Quest'uomo si può smontare.\nSecondo voi, che cosa lo tiene fermo? La colla, i chiodi o le calamite? Avete tre secondi.\nLa colla? No. I chiodi? Nemmeno. Sono calamite.\nE allora viene un'altra domanda. Perché fare un disegno che si può smontare?\nQuesto è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private.\nIl disegno è di Nidàl Sciàmek, un artista tunisino. È del duemilaventuno: tre fogli di carta. Il titolo è: senza titolo, numero tre.\nGuardate le mani dell'uomo. Tengono teso un panno. E lì accanto c'è una piccola freccia curva.\nAdesso guardate la macchina, dietro di lui. Attorno al perno c'è un'altra freccia curva, quasi uguale.\nPiù in basso, una fila di gambe. Una freccia. Due suole. Sembra un foglio di istruzioni, e il pezzo da montare è un uomo.\nIl padre di Sciàmek insegnava disegno tecnico. Lui, da bambino, ha vissuto per un periodo in una zona di miniere, e quelle macchine non se le è più tolte dalla testa.\nE smontava i giocattoli. Dice che per lui scavare nella storia è un po' la stessa cosa.\nScavando ha trovato altri volti. Sono soldati arrivati dalle colonie, durante la Prima guerra mondiale. Una rivista francese pubblicava le loro foto. I nomi, spesso, no.\nSciàmek ha ridisegnato quei volti a metà, e ha accostato mezzi volti che non combaciano.\nTorniamo all'uomo col turbante. Nemmeno di lui sappiamo il nome. Non sappiamo chi l'ha fotografato, né perché.\nMa qui niente è incollato. Basta spostare una calamita, e quest'uomo cambia posto.\nLa foto dell'opera e le fonti sono su Alloradillo.",
+   "regia": [
+    {
+     "stile": "diretta, sicura, incuriosisce subito, senza enfasi",
+     "testo": "Quest'uomo si può smontare. <short pause>"
+    },
+    {
+     "stile": "sveglia, complice, come un gioco tra amici",
+     "testo": "Secondo voi, che cosa lo tiene fermo? La colla, i chiodi o le calamite? Avete tre secondi. <short pause>"
+    },
+    {
+     "stile": "leggera, poi più ferma sulla risposta",
+     "testo": "La colla? No. I chiodi? Nemmeno. Sono calamite. <short pause>"
+    },
+    {
+     "stile": "curiosa, rilancia",
+     "testo": "E allora viene un'altra domanda. Perché fare un disegno che si può smontare? <short pause>"
+    },
+    {
+     "stile": "naturale e vicina, curiosa, passo vivo",
+     "testo": "Questo è Fuori museo: opere che nei musei non si vedono, perché stanno in collezioni private. <short pause>"
+    },
+    {
+     "stile": "naturale e vicina, passo vivo",
+     "testo": "Il disegno è di Nidàl Sciàmek, un artista tunisino. È del duemilaventuno: tre fogli di carta. Il titolo è: senza titolo, numero tre. <short pause>"
+    },
+    {
+     "stile": "osserva e indica, naturale",
+     "testo": "Guardate le mani dell'uomo. Tengono teso un panno. E lì accanto c'è una piccola freccia curva. <short pause>"
+    },
+    {
+     "stile": "osserva e indica, si incuriosisce",
+     "testo": "Adesso guardate la macchina, dietro di lui. Attorno al perno c'è un'altra freccia curva, quasi uguale. <short pause>"
+    },
+    {
+     "stile": "svelta, elenca, poi sorpresa contenuta",
+     "testo": "Più in basso, una fila di gambe. Una freccia. Due suole. Sembra un foglio di istruzioni, e il pezzo da montare è un uomo. <short pause>"
+    },
+    {
+     "stile": "racconto svelto, sorridente",
+     "testo": "Il padre di Sciàmek insegnava disegno tecnico. Lui, da bambino, ha vissuto per un periodo in una zona di miniere, e quelle macchine non se le è più tolte dalla testa. <short pause>"
+    },
+    {
+     "stile": "sorridente, vicina",
+     "testo": "E smontava i giocattoli. Dice che per lui scavare nella storia è un po' la stessa cosa. <short pause>"
+    },
+    {
+     "stile": "seria, sobria, senza drammatizzare",
+     "testo": "Scavando ha trovato altri volti. Sono soldati arrivati dalle colonie, durante la Prima guerra mondiale. Una rivista francese pubblicava le loro foto. I nomi, spesso, no. <short pause>"
+    },
+    {
+     "stile": "calma, chiara",
+     "testo": "Sciàmek ha ridisegnato quei volti a metà, e ha accostato mezzi volti che non combaciano. <short pause>"
+    },
+    {
+     "stile": "calma, vicina",
+     "testo": "Torniamo all'uomo col turbante. Nemmeno di lui sappiamo il nome. Non sappiamo chi l'ha fotografato, né perché. <short pause>"
+    },
+    {
+     "stile": "semplice, un filo di sorriso sulla fine",
+     "testo": "Ma qui niente è incollato. Basta spostare una calamita, e quest'uomo cambia posto. <short pause>"
+    },
+    {
+     "stile": "cordiale, di servizio",
+     "testo": "La foto dell'opera e le fonti sono su Alloradillo. <short pause>"
+    }
+   ]
+  }
+ ]
+}
