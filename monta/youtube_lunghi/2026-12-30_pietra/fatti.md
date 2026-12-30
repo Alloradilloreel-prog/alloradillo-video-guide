@@ -1,0 +1,14 @@
+# Fatti e fonti (30/12/2026)
+- Pietra spostata di 2,29 m dentro la Francia, circa 10 are (1.000 m²); data 1819; oltre 150 kg: La DH 14/05/2021; RTBF 05/05/2021; Euronews; Télésambre 06/05/2021. (La DH del 5/5 scrive 2,19, La Libre 2,20: vale la cifra più citata.) Campo da tennis doppio 260,87 m²: 1.000/261 = 3,8.
+- Quanti erano gli scopritori: nessuna fonte letta dice «tre» (La DH: «des chasseurs de bornes», Euronews: «a group»): nel video «un gruppo».
+- Scoperta da appassionati di storia per i 200 anni dei cippi: RTBF, La DH 05/05, Brussels Times.
+- Lettere F e N (Nederland) sui cippi di questo confine: comune di Vresse-sur-Semois (cippi di Bohan); la N vale per i Paesi Bassi. Non diciamo che siano lette su QUESTA pietra.
+- Trattato di Courtrai, 28 marzo 1820, ancora in vigore: RTBF, Wikipedia fr, Vresse. Belgio nato nel 1830. Waterloo 1815.
+- Contadino e trattore: CBS/BBC, Brussels Times, Euronews. Battute: CBS («I was happy, my town was bigger»), Brussels Times («avoid a new border war»). Nessun nome, nessun ritratto.
+- Pista caduta: RTBF 05/05 (segno nell'albero), La DH 05/05 (terreno comprato da chi pianta alberi, il proprietario nega), Télésambre (peso). «Sûrement… déplacée il y a longtemps»: La DH 14/05.
+- Operai comunali, poi ministeri, vecchi piani del catasto e Commissione dei confini: La DH 14/05. Mai riunita dal 1930: Brunel University 19/05/2021, CBS/BBC.
+- Ancora fuori posto a marzo 2022: Sudinfo 16/03/2022 (citato da Wikipedia fr), L'Observateur (titolo). Dopo: non trovato.
+- Marquart e Motz, Heutingsheim 1735; testimoni muti; silenzio fino alla morte: Dieter Skruzny, Historische Blätter 4, 17/05/1990, Freiberg am Neckar. Seconda fonte sui testimoni: Stadtmuseum Wangen (Zeugensteine). Multa Motz: 2 fiorini e 9 Kreuzer. Marquart: destituito, 10 fiorini più spese.
+- Numa: Dionigi di Alicarnasso II 74,3 (penelope.uchicago.edu); buoi: Paolo-Festo 505 L., in Turelli, Terminus (Università di Brescia).
+- Belgio-Olanda: firma 28/11/2016, dal 1/1/2018; circa 15 campi da calcio (Christian Science Monitor); cadavere senza testa e barca: Euronews 31/12/2015, CSM, Yahoo. Disabitato: CSM, Yahoo.
+- Fantasma: Kuhn e Schwartz, Norddeutsche Sagen, 1848, n. 114 (Klein-Paaren), in Ashliman, Università di Pittsburgh; variante frisone in Roeder, The American Surveyor.

@@ -1,0 +1,90 @@
+#A1
+N Un contadino sposta una pietra, e il Belgio diventa più grande.
+N Ma è stato davvero lui?
+N Questa storia ha fatto il giro del mondo. L'abbiamo raccontata anche noi, in mezzo minuto.
+N Peccato che, dopo pochi giorni, da quelle parti al contadino ci credessero già in pochi.
+N Allora chi ha spostato il Belgio? E perché nessuno poteva rimettere a posto quella pietra, nemmeno sapendo benissimo dove andava?
+S Io c'ero. Ma a me non lo chiede nessuno.
+N Seguiamo la pietra. Ci porterà da un calzolaio punito per aver fatto la cosa giusta, su un fiume dove la polizia arrivava in barca, e davanti a un fantasma.
+#A2
+N Primavera del duemilaventuno. Un bosco, fra Belgio e Francia.
+N Un gruppo di appassionati di storia cerca le vecchie pietre di confine, una per una. Le pietre hanno appena compiuto duecento anni, e loro vogliono segnarle tutte sulla mappa.
+N In fondo al bosco, uno di loro guarda la mappa. Guarda la pietra. Riguarda la mappa.
+N La pietra non è al suo posto. È due metri e ventinove centimetri più in là. Dentro la Francia.
+N Sembra una sciocchezza. Ma un confine è come un elastico teso fra tanti chiodi: se sposti un chiodo, l'elastico si sposta per centinaia di metri.
+N E così il Belgio si è preso circa mille metri quadrati di Francia. Quasi quattro campi da tennis.
+N Da quanto tempo? Nessuno lo sa. Perché nessuno se n'era accorto.
+#A3
+N Guardiamola bene, questa pietra. Più di centocinquanta chili. E una data: milleottocentodiciannove.
+S Duecento anni. Ne dimostro meno.
+N Su queste vecchie pietre, lungo il confine, si trovano anche due lettere. Verso la Francia, una effe. Dall'altra parte vi aspettereste una bi, come Belgio. E invece c'è una enne.
+N Enne come Nederland, Paesi Bassi. Perché allora quella terra era loro, e il Belgio non esisteva ancora. La pietra è più vecchia del Paese che ha ingrandito.
+N Sono passati quattro anni da Waterloo. Napoleone ha perso, e l'Europa rimette in ordine i confini. Si misura, si piantano le pietre, e nel milleottocentoventi si firma un trattato.
+N Quel trattato vale ancora oggi. Quindi sul terreno il Belgio è cresciuto. Sulla carta, no. E due metri di bosco diventano una faccenda fra due Stati.
+N Mancava solo il colpevole.
+#B1
+N E il colpevole arriva subito. Un contadino: la pietra dava fastidio al trattore, e lui l'ha spostata.
+N I due sindaci, un belga e una francese, ci scherzano su.
+N Il belga dice: ero contento, il mio comune era più grande!
+N E la francese risponde: una nuova guerra di confine dovremmo riuscire a evitarla.
+N Giornali e televisioni di mezzo mondo ci si buttano. Un uomo, un trattore, un sasso, e una frontiera che si muove. È una storia perfetta.
+N Ed è proprio quando una storia è perfetta che conviene andare a guardare nel bosco.
+#B2
+N Primo indizio. La pietra spostata l'hanno trovata contro un albero, e sul tronco si vede il segno. Se devi passare col trattore, a che serve spostare la pietra e lasciare l'albero?
+N Secondo. Quel pezzo di bosco non è di un agricoltore. E il proprietario dice di non aver mai spostato la pietra.
+N Terzo. Il giornale della zona scrive che è stata spostata, quasi di sicuro, molto tempo prima.
+N Quindi, chi è stato? Non si sa, e forse non si saprà mai. C'è una sola testimone.
+S Sono una pietra. Non parlo.
+N Ma il contadino col trattore, ormai, era famoso. E una storia così bella non la fermi con una smentita.
+N Se vi piacciono le storie dove il colpevole non è quello che dicono tutti, iscrivetevi. Noi continuiamo a scavare.
+#B3
+N Va bene, direte voi. Non sappiamo chi è stato, ma sappiamo dove andava la pietra. La rimettiamo lì, e finisce tutto.
+N Lo pensavano anche i due sindaci: bastano gli operai del comune, e una mattina di lavoro.
+N E invece no.
+N Una frontiera non la spostano gli operai del comune. Nemmeno di due metri. Nemmeno per rimetterla dov'era.
+N Si muovono due ministeri degli Esteri, e serve una commissione che non si riuniva dal millenovecentotrenta.
+N Sembra la solita burocrazia. Invece è una regola molto più vecchia del Belgio: una pietra di confine la tocca solo chi ha il diritto di toccarla.
+N C'è un calzolaio che l'ha scoperto a sue spese.
+#C1
+N Millesettecentotrentacinque. Un villaggio vicino a Stoccarda, in Germania.
+N Jacob Marquart fa il calzolaio, ed è anche il borgomastro. In primavera trova nel suo campo una pietra di confine, tirata fuori dall'aratro.
+N Lui sa benissimo dove va. La prende, e la rimette al suo posto. Quello giusto.
+N Secondo voi, lo ringraziano?
+N Gli tolgono la carica. E gli danno dieci fiorini di multa, più le spese del processo.
+N Voi avreste fatto lo stesso? Allora mettete mi piace. Dopo quasi trecento anni, almeno qualcuno gli dà ragione.
+N Il fatto è che le pietre le potevano toccare solo pochi uomini, scelti dal villaggio e legati da un giuramento. E quegli uomini avevano un segreto.
+#C2
+N Quando piantavano una pietra, mandavano via tutti. Poi, sul fondo della buca, nascondevano qualcosa. Cocci di tegola. Pezzi di vetro. Carbone. Gusci d'uovo.
+N Li chiamavano i testimoni muti.
+N Se nasceva un dubbio, si scavava. Se sotto la pietra c'erano i testimoni, il posto era quello giusto. Se c'era solo terra, qualcuno l'aveva spostata.
+N Com'erano sistemati, lo sapevano soltanto quegli uomini. E dovevano tenere il segreto fino alla morte.
+N Nello stesso villaggio, lo stesso anno, un uomo si ferma a guardare mentre gli incaricati controllano una pietra. Gli dicono di andarsene. Lui si gira, e continua a sbirciare. Risultato: due fiorini di multa, e qualche spicciolo.
+N E sotto la nostra pietra, nel bosco, ci sarà qualcosa? Nelle cronache nessuno ne parla.
+S Io, a questa domanda, preferisco non rispondere.
+#C3
+N Eppure al calzolaio è andata bene. Pensate se fosse nato a Roma, duemila anni prima.
+N I Romani avevano un dio apposta per le pietre di confine. Si chiamava Termine.
+N E la legge, che facevano risalire al re Numa, diceva così: chi sposta una di quelle pietre è maledetto. Chiunque può ucciderlo, e non ha nessuna colpa.
+N E non soltanto lui. Erano maledetti anche i buoi che tiravano l'aratro.
+N I buoi. Che di confini, poveretti, non sapevano niente.
+#D1
+N Però i confini, ogni tanto, si spostano davvero. E uno l'ha spostato proprio il Belgio, pochi anni fa. Per capire come, bisogna salire in barca con la polizia.
+N Fra Belgio e Olanda, un tratto del confine seguiva un fiume, la Mosa, curva dopo curva. Poi, nel Novecento, il fiume viene raddrizzato per far passare le navi. Il fiume cambia strada. Il confine no.
+N Così un pezzetto di Belgio resta dall'altra parte dell'acqua, attaccato all'Olanda. Per arrivarci via terra, la polizia belga deve chiedere il permesso a un altro Stato.
+N Diventa un posto che nessuno controlla. Finché un giorno qualcuno ci trova un cadavere. Senza testa.
+N La polizia olandese dice: lì è Belgio, tocca ai belgi. E i belgi arrivano. In barca. Poliziotti, magistrato, medico legale: tutti avanti e indietro sull'acqua. Chi fosse quel morto, nelle cronache che abbiamo letto non c'è.
+#D2
+N Alla fine i due Paesi si siedono a un tavolo, e nel duemilasedici firmano. Il primo gennaio del duemiladiciotto il confine cambia, e il Belgio diventa più piccolo. Di circa quindici campi da calcio.
+N E senza litigare. Tanto lì non ci abitava nessuno.
+N Ecco come si sposta il Belgio, se si fanno le cose per bene: un fiume, un morto e un trattato.
+N E la nostra pietra? Quasi un anno dopo, i giornali scrivevano che era ancora nel posto sbagliato. Non siamo riusciti a scoprire se poi è tornata a casa. Qualcuno di voi abita da quelle parti? Raccontatecelo.
+#D3
+N Resta il fantasma. È una leggenda tedesca, scritta nell'Ottocento.
+N Un contadino sposta le pietre dei vicini, un po' alla volta, e si allarga il campo. Poi muore. E di notte torna lì, senza fiato, con una pietra pesantissima sulle spalle.
+M Dove la metto? Dove la metto?
+N Finché esce di casa il predicatore del villaggio, e gli risponde la cosa più semplice del mondo.
+N Rimettila dove l'hai trovata.
+N Il fantasma la posa. E da quella notte nessuno l'ha più visto.
+N Quindi. Una pietra si è spostata, e il Belgio è diventato più grande: questo è vero. Il contadino, invece, era troppo bello per essere vero.
+N E se per caso siete stati voi, non rimettetela a posto da soli. Ricordatevi del calzolaio.
+S Con calma. Io non scappo.

@@ -9,6 +9,13 @@ for s in {x['sez'] for x in S}:
     for i,x in enumerate([x for x in S if x['sez']==s]): x['id']=f'{s}.{i}'
 nz=lambda t:[w for w in re.findall(r"[a-z0-9]+",unicodedata.normalize('NFD',t.lower().replace("'",' ')).encode('ascii','ignore').decode())]
 src={}
+def cifre(W):   # il riascolto scrive 1819, F, N: li riporta alle parole del copione
+    from num2words import num2words
+    o=[]
+    for w,s,e in W:
+        w2=re.sub(r'(\d)[.,](\d{3})',r'\1\2',w); w2=re.sub(r'\d+',lambda m:' '+num2words(int(m[0]),lang='it')+' ',w2.replace(',',' e ') if re.search(r'\d,\d',w2) else w2)
+        w2={'F':'effe','B':'bi','N':'enne'}.get(w2.strip('.,;:!? '),w2); o.append([w2,s,e])
+    return o
 CFG=json.load(open('voci.json'))   # {"chi":{"U":"urlo"},"scarta":[]}: lettera del copione -> id del pezzo; N -> n_SEZIONE
 import glob
 for d in sorted(glob.glob('v[0-9]*')):
@@ -36,7 +43,7 @@ for key in dict.fromkeys(chiave(x) for x in S):
     if key not in src:
         for x in L: righe.setdefault(x['id'],None)
         continue
-    f,W=src[key];x0=leggi(f)
+    f,W=src[key];W=cifre(W);x0=leggi(f)
     if key in CFG.get('fine',{}): x0=x0[:int(CFG['fine'][key]*R)];W=[w for w in W if w[2]<=CFG['fine'][key]+.1]   # il pezzo contiene in coda righe rifatte altrove: si taglia;x0=x0/np.sqrt((x0[np.abs(x0)>.02]**2).mean())*.12
     sil=silenzi(x0);dur=len(x0)/R
     a=[];ia=[]   # parole del copione

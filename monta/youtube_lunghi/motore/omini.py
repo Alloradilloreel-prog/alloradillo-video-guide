@@ -57,6 +57,7 @@ def cappello(c,P,w,h):
     if s=='kepi': poly(c,[(-w+2,y+2),(-w-6,y-70),(w+6,y-70),(w-2,y+2)]); forma(c,k); ell(c,0,y-72,w+10,20); forma(c,k); c.rectangle(-w+2,y-20,2*w-4,20); fs(c,scuro(k,.4),6); poly(c,[(-w+10,y),(-w+20,y+30,w-20,y+30,w-10,y)]); fs(c,INK,6); ell(c,0,y-40,15,17); fs(c,f,5)
     if s=='paglia': poly(c,[(-w+10,y-6),(-w+10,y-90,w-10,y-90,w-10,y-6)]); forma(c,k); c.rectangle(-w+10,y-30,2*w-20,22); fs(c,f,6); ell(c,0,y-2,w+66,22); forma(c,k)
     if s=='coppola': poly(c,[(-w-6,y+2),(-w-30,y-66,w-10,y-84,w+8,y-6),(w+44,y+4,w+40,y+22,w+10,y+18),(0,y+6),(-w-6,y+2)]); forma(c,k)
+    if s=='tricorno': poly(c,[(-w-54,y+4),(-w-20,y-60,-60,y-96,0,y-100),(60,y-96,w+20,y-60,w+54,y+4),(w,y-22,40,y-34,0,y-36),(-40,y-34,-w,y-22,-w-54,y+4)]); forma(c,k); c.move_to(-w-40,y-6); c.curve_to(-w,y-40,-40,y-52,0,y-54); c.curve_to(40,y-52,w,y-40,w+40,y-6); st(c,8,f); ell(c,w*.5,y-52,13,13); fs(c,'#c8322e',5)
     if s=='cloche': poly(c,[(-w-14,y+36),(-w-10,y-112,w+10,y-112,w+14,y+36),(w-20,y+14,-w+20,y+14,-w-14,y+36)]); forma(c,k); poly(c,[(-w-10,y+8),(-w+30,y-10,w-30,y-10,w+10,y+8),(w+10,y-16),(w-30,y-34,-w+30,y-34,-w-10,y-16)]); fs(c,f,6); ell(c,w-26,y-16,20,20); fs(c,'#ffffff',6)
     if s=='cuoco':
         for x,r in((-44,40),(0,50),(44,40)): ell(c,x,y-86,r,r); fs(c,k,8)

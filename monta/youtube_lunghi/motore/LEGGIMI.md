@@ -14,3 +14,10 @@ Cartella di lavoro: copione.txt (righe `#A1`, `N testo`, `U testo`), poi in ordi
 - Si aggancia tutto alle parole con `a('C1.5','sua')`: cambiata la voce, le immagini si spostano da sole. Le pause per pensare stanno in pause.json.
 - `tempi.py` ora ha «fine» in voci.json (taglia la coda di un pezzo che contiene righe rifatte altrove) e avvisa «TROPPO LENTA» quando una battuta dura troppo: di solito sotto ci sono parole in più.
 - Tempo: circa 13 minuti di disegno e 8 di file finale per 10 minuti di video. Lanciare `setsid nohup bash via.sh &`: con un comando normale si ferma a 10 minuti.
+
+## Storie vere a cartoni (dal 30/12/2026, esempio: 2026-12-30_pietra/sorgenti)
+- `pezzi_storie.py` (usa banco_enigmi.py come `banco.py`, omini.py e base.py): la pietra che parla, bosco a strati in quattro stagioni o ore (0 primavera, 1 inverno, 2 notte, 3 autunno), campo con il confine che si sposta, carte vere d'Europa (europa.json, da Natural Earth con fai_mappa.py), trattore, bue, municipi con la faccia, giornali inventati, timbri, bandiere.
+- Ogni inquadratura e' una funzione con `@sc(istante)`; l'ordine lo fanno i tempi. `foglio.py uscita.jpg DA A 2` = due fotogrammi per ogni inquadratura, tutto il video in 3 minuti.
+- `suono.py` trova da solo gli istanti di scritte e timbri (elenco REG) e ci mette il suono: non si elencano piu' a mano.
+- `tempi.py` riconosce i numeri e le lettere scritti dal riascolto (1819, F, N). `ritocchi.py` corregge le parole che il primo riascolto ha perso, con i tempi del secondo.
+- Tempo di calcolo per 10 minuti di video con 2 processori: disegno 9-13 minuti, file finale 10-12.
