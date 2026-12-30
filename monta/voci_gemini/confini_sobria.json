@@ -1,0 +1,73 @@
+{
+ "nota": "PROVA per Andrea, 30/12 dopo le 9 (sì del 29/12 21:54): stesso testo dei confini, regia sobria. Da copiare in monta/voci_gemini/ SOLO se il video lungo della notte ha già le sue voci (MANCANTI.json vuoto).",
+ "modelli": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "pezzi": [
+  {
+   "id": "zephyr",
+   "voce": "Zephyr",
+   "stile": "regia sobria",
+   "testo": "Un bosco, sul confine tra la Francia e il Belgio.\nC'è una pietra. Pesa centocinquanta chili. È lì dal milleottocentodiciannove: quando la piantarono, il Belgio non esisteva ancora.\nPassano duecento anni. Nella primavera del duemilaventuno, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano.\nE capiscono che qualcosa non torna.\nLa pietra si è mossa. Due metri e ventinove centimetri. Dentro la Francia.\nE il Belgio, senza saperlo... è diventato più grande.",
+   "regia": [
+    {
+     "stile": "come chi racconta una cosa vera scoperta da poco, naturale",
+     "testo": "Un bosco, sul confine tra la Francia e il Belgio."
+    },
+    {
+     "stile": "concreta, curiosa, passo normale",
+     "testo": "C'è una pietra. Pesa centocinquanta chili. È lì dal milleottocentodiciannove: quando la piantarono, il Belgio non esisteva ancora."
+    },
+    {
+     "stile": "racconto scorrevole, un po' più svelto",
+     "testo": "Passano duecento anni. Nella primavera del duemilaventuno, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano."
+    },
+    {
+     "stile": "incuriosita, quasi divertita",
+     "testo": "E capiscono che qualcosa non torna. <short pause>"
+    },
+    {
+     "stile": "semplice e precisa, senza enfasi",
+     "testo": "La pietra si è mossa. Due metri e ventinove centimetri. Dentro la Francia."
+    },
+    {
+     "stile": "mezzo sorriso, leggera",
+     "testo": "E il Belgio, senza saperlo... è diventato più grande."
+    }
+   ]
+  },
+  {
+   "id": "uomo",
+   "voce": "Charon",
+   "stile": "regia sobria",
+   "testo": "Un bosco, sul confine tra la Francia e il Belgio.\nC'è una pietra. Pesa centocinquanta chili. È lì dal milleottocentodiciannove: quando la piantarono, il Belgio non esisteva ancora.\nPassano duecento anni. Nella primavera del duemilaventuno, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano.\nE capiscono che qualcosa non torna.\nLa pietra si è mossa. Due metri e ventinove centimetri. Dentro la Francia.\nE il Belgio, senza saperlo... è diventato più grande.",
+   "regia": [
+    {
+     "stile": "come chi racconta una cosa vera scoperta da poco, naturale",
+     "testo": "Un bosco, sul confine tra la Francia e il Belgio."
+    },
+    {
+     "stile": "concreta, curiosa, passo normale",
+     "testo": "C'è una pietra. Pesa centocinquanta chili. È lì dal milleottocentodiciannove: quando la piantarono, il Belgio non esisteva ancora."
+    },
+    {
+     "stile": "racconto scorrevole, un po' più svelto",
+     "testo": "Passano duecento anni. Nella primavera del duemilaventuno, tre appassionati di storia si fermano davanti a quella pietra, con una vecchia mappa in mano."
+    },
+    {
+     "stile": "incuriosita, quasi divertita",
+     "testo": "E capiscono che qualcosa non torna. <short pause>"
+    },
+    {
+     "stile": "semplice e precisa, senza enfasi",
+     "testo": "La pietra si è mossa. Due metri e ventinove centimetri. Dentro la Francia."
+    },
+    {
+     "stile": "mezzo sorriso, leggera",
+     "testo": "E il Belgio, senza saperlo... è diventato più grande."
+    }
+   ]
+  }
+ ]
+}
