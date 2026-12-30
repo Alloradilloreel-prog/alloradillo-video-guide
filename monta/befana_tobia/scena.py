@@ -235,7 +235,7 @@ def stato(tt):
     elif n==15:
         for i,v in((0,-1),(2,1)):
             b=BEF[i];q=max(0,t-t0-.15-.1*i);b.b.location.x=b.x+v*(2.9*q*q*.9);b.posa(t,2,occhi='sorpresa',ang=v*14*cl(q*3),salto=.15*abs(math.sin(q*11)))
-        q=max(0,t-t0-.65);z=max(0,1.0-4.9*q*q) if q<.45 else .07*max(0,math.sin(cl((q-.45)/.3)*math.pi));sacco.location=(.80 if not VR else .66,-.5,z);sacco.rotation_euler=(0,math.radians(78*es(cl((q-.45)/.3))),0)
+        q=max(0,t-t0-.65);z=max(0,.62-4.9*q*q) if q<.356 else .07*max(0,math.sin(cl((q-.356)/.3)*math.pi));sacco.location=(.80 if not VR else .66,-.5,z);sacco.hide_render=q<=0 and t-t0<.65;sacco.scale=(1,1,1);sacco.rotation_euler=(0,math.radians(78*es(cl((q-.356)/.3))),0)
         random.seed(2)
         for i,o in enumerate(DOL):
             a,r,g=random.uniform(-.5,2.6),random.uniform(.5,1.5),random.uniform(-40,40);w=max(0,q-.5-i*.03);h=max(0,1.7*w-3.4*w*w);k=cl(w/.62);o.hide_render=w<=0;o.location=((.95 if not VR else .72)+math.cos(a)*r*k*(.75 if not VR else .5)-.35*k,-.55-abs(math.sin(a))*r*.45*k,.035+h);o.rotation_euler=(math.radians(-70*k if h<=0 else 0),math.radians(g+300*k*(1-k)),0)

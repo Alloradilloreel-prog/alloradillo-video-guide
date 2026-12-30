@@ -37,8 +37,11 @@ CAR=cartello();cap=cv2.VideoCapture(SRC)
 ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','audio.wav','-t',str(FINE),'-c:v','libx264','-preset','slow','-crf','17','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32);vig=1-.20*np.clip((((xx-W/2)/(W*.72))**2+((yy-H/2)/(H*.72))**2)-.35,0,1)[...,None]
 ult=None;rg=np.random.default_rng(2)
-for n in range(int(FINE*FPS)):
+import os
+PROVA=[float(x) for x in os.environ.get('PROVA','').split()]
+for n in ([round(x*FPS) for x in PROVA] or range(int(FINE*FPS))):
     t=n/FPS
+    if PROVA:cap.set(cv2.CAP_PROP_POS_FRAMES,min(n*float(os.environ.get('PASSO','1')),cap.get(cv2.CAP_PROP_FRAME_COUNT)-1))
     if t<TAGLIO:
         ok,f=cap.read()
         if ok:ult=f
@@ -55,7 +58,10 @@ for n in range(int(FINE*FPS)):
             r=max(0,1-(t-74.62)/.5);R=r*r*W*(1.1 if F=='V' else .9);cx,cy=(W*.70,H*.47) if F=='V' else (W*.66,H*.44);m=np.clip((R-np.sqrt((xx-cx)**2+(yy-cy)**2))/3,0,1)[...,None];f=f*m
     else:
         u=min(1,(t-TAGLIO)/.35);v=min(1,max(0,(FINE-t)/.5));f=CAR*u*v
-    f=f+rg.normal(0,.006,(H,W,1)).astype(np.float32);ff.stdin.write((np.clip(f,0,1)*255+.5).astype(np.uint8).tobytes())
+    f=f+rg.normal(0,.006,(H,W,1)).astype(np.float32);X=(np.clip(f,0,1)*255+.5).astype(np.uint8)
+    if PROVA:cv2.imwrite(f'/tmp/m_{F}_{t:05.2f}.jpg',X)
+    else:ff.stdin.write(X.tobytes())
 ff.stdin.close();ff.wait()
+if PROVA:sys.exit()
 def ts(x):return f'{int(x//3600):02d}:{int(x%3600//60):02d}:{int(x%60):02d},{int(x%1*1000):03d}'
 open('befana.srt','w').write('\n'.join(f'{i}\n{ts(a)} --> {ts(b)}\n{t}\n' for i,(a,b,t) in enumerate(SUB,1)))

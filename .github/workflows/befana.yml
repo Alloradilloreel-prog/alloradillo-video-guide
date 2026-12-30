@@ -12,11 +12,18 @@ concurrency: befana
 jobs:
   formato:
     runs-on: ubuntu-latest
-    outputs: { m: '${{ steps.x.outputs.m }}' }
+    outputs: { m: '${{ steps.x.outputs.m }}', t: '${{ steps.x.outputs.t }}' }
     steps:
       - uses: actions/checkout@v4
       - id: x
-        run: echo "m=$(python3 -c "import json;f=open('monta/befana_tobia/gira.txt').read().split()[0];print(json.dumps([a+'-'+str(k) for a in f for k in range(24)]))")" >> $GITHUB_OUTPUT
+        run: |
+          python3 - >> $GITHUB_OUTPUT <<'P'
+          import json
+          # gira.txt: "VO 3" = tutto; "toppa V-16 V-17 O-16 O-17 4" = solo quei pezzi
+          f=open('monta/befana_tobia/gira.txt').read().split()
+          print('m='+json.dumps([x for x in f if '-' in x] if f[0]=='toppa' else [a+'-'+str(k) for a in f[0] for k in range(24)]))
+          print('t='+('-toppa' if f[0]=='toppa' else ''))
+          P
   rendi:
     needs: formato
     runs-on: ubuntu-latest
@@ -39,7 +46,7 @@ jobs:
         if: always()
         with: { name: 'b-${{ matrix.k }}', path: /tmp/f, retention-days: 4 }
   unisci:
-    needs: rendi
+    needs: [formato, rendi]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -51,4 +58,4 @@ jobs:
             mkdir -p /tmp/o$F; ls /tmp/f/$F > /tmp/o$F/elenco.txt
             ffmpeg -v error -framerate 24 -pattern_type glob -i "/tmp/f/$F/*.jpg" -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p -movflags +faststart /tmp/o$F/resa.mp4
             split -b 90M -d /tmp/o$F/resa.mp4 /tmp/o$F/resa.mp4.part; rm /tmp/o$F/resa.mp4; ls -la /tmp/o$F
-            (cd /tmp/o$F && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa Befana $F" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/resa-befana-$F); done
+            (cd /tmp/o$F && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa Befana $F" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/resa-befana-$F${{ needs.formato.outputs.t }}); done
