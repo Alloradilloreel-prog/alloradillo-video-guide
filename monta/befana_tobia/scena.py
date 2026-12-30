@@ -126,7 +126,7 @@ BEF=[Befana(-SX,-.14 if VR else 0,'piedi_nuovi_a'),Befana(0,-.05,'piedi_rotti'),
 ritaglio('cartellino',.125,pad=BEF[2].b,bordo=.008,sp=.012,loc=(.30,-.03,.05))
 dossoA=ritaglio('dosso3',.58,loc=(-.9,-.62,-.075));dossoB=ritaglio('dosso1',.5,loc=(.7,2.6,-.08))
 sacco=ritaglio('sacco',.62,loc=(1.7,-.35,0));DOL=[ritaglio(('car_0','car_1','car_2','car_3','bastoncino')[i%5],.13 if i%5<4 else .3,bordo=.008,sp=.018) for i in range(16)]
-spA=ritaglio('spacco_sed',.78,loc=(0,-.5,0));nevA=fiocchi(230,(-4.5,4.5,-2.6,6,0,5.2),5)
+STI=ritaglio('stipite_'+F,1.0,sp=.03,bordo=.0,loc=(0,-9,0));spA=ritaglio('spacco_sed',.78,loc=(0,-.5,0));nevA=fiocchi(230,(-4.5,4.5,-2.6,6,0,5.2),5)
 luce('AREA',(3.4,7.5,6.2),(0,0,.8),(.42,.58,1),520,size=3.2);luce('AREA',(-1.4,-4.6,2.7),(0,0,.8),(1,.70,.40),105,size=1.3);luce('AREA',(5,-4,4.5),(0,0,1),(.45,.58,1),70,size=4);luce('POINT',(-2.05,1.3,2.25),(0,0,0),(1,.72,.38),34,shadow_soft_size=.12)
 # =============== SET B: la porta di casa
 B=coll('B');cielo(6);FA=ritaglio('facciata',4.67,bordo=.01,sp=.09,loc=(0.1,1.2,0),emis='facciata_l',ef=1.3);ritaglio('neve_tetto',1.07,loc=(.1,.98,3.92),sp=.12)
@@ -181,11 +181,24 @@ def vedi(n):
     wb.inputs[1].default_value={'A':.34,'B':.40,'C':.34,'D':.34,'E':.42,'F':.42,'G':.45}[n]
 mostra='A'
 TAGLI=[0,6.8,10.5,17.0,18.95,21.5,23.0,24.3,26.1,32.75,34.9,43.9,46.7,48.0,50.3,52.4,56.2,58.8,61.2,63.7,72.7,75.2]
+def presa(tt):
+    """riprese nuove, chieste dal giudice: 80-83.4 apertura vista dalla porta; 84-86.2 Tobia guarda giù"""
+    t=math.floor(tt*12+1e-6)/12
+    if tt<83.5:
+        vedi('A');nevA(tt-80);s=tt-80;u=cl(s/3.4);nascondi([sacco,spA,*DOL],True);STI.hide_render=False;dossoA.hide_render=False;q=.56 if VR else 1.0
+        for i,b in enumerate(BEF):
+            b.b.location.x=(i-1)*q;b.b.location.y=(-.16,0,.14)[i];b.posa(t,salto=.03*max(0,math.sin((s*1.1+i*.9)*3.1))*(s>.9))
+        riprendi((-.05 if VR else -.08,0,mix(1.04,1.10,es(u)) if VR else mix(1.20,1.16,es(u))),mix(3.45,3.1,es(u)),mix(3.15,2.90,es(u)),az=0,el=0,fs=.62)
+        # lo stipite sta sempre ai bordi dell'inquadratura, a un metro e mezzo dalla macchina
+        p=cam.location;k=1.5;w,h=(k*36/cd.lens,k*36/cd.lens*9/16) if F=='O' else (k*36/cd.lens*9/16,k*36/cd.lens);H2=(1080 if F=='O' else 1920);z=h*(H2+120)/H2;STI.scale=(z,1,z);STI.location=(p.x,p.y+k,p.z-z/2)
+    else:
+        vedi('C');nevC(tt-84);nascondi(TUTTI,True);tob.o.hide_render=False;s=tt-84;u=cl(s/2.2);g=es(cl((s-.75)/.35));tob.posa(t,faccia='tobia_v1_giu' if s>.85 else 'tobia_v1_0',ang=3.5*g,dz=-.07*g);riprendi((0,0,.75 if not VR else mix(.82,.74,g)),mix(1.7,1.42,es(u)),mix(1.55,1.38,es(u)),az=2,el=0,fs=.5)
 def stato(tt):
+    if tt>=79:return presa(tt)
     n=max(i for i,q in enumerate(TAGLI) if tt>=q);t0,t1=TAGLI[n],TAGLI[min(n+1,len(TAGLI)-1)];u=cl((tt-t0)/(t1-t0));t=math.floor(tt*12+1e-6)/12;s=tt-t0
     if n in(0,3+1,5,6,7,10,12,13,14,15,16):
-        vedi('A');nevA(tt);nascondi([sacco,spA,*DOL],n!=15);dossoA.hide_render=n in(10,15);[b.posa(t) for b in BEF]
-        for b in BEF:b.b.location.x=b.x;b.b.rotation_euler=(0,0,0)
+        vedi('A');nevA(tt);nascondi([sacco,spA,*DOL],n!=15);dossoA.hide_render=n in(10,15);STI.hide_render=True;[b.posa(t) for b in BEF]
+        for b in BEF:b.b.location.x=b.x;b.b.location.y=b.y;b.b.rotation_euler=(0,0,0)
     if n==0:
         for i,b in enumerate(BEF):b.posa(t,testa=3*math.sin(t*1.3+i*2))
         riprendi((-.10,0,mix(1.12,1.08,es(u)) if not VR else mix(1.55,1.45,es(u))),mix(3.55,3.2,es(u)),mix(4.9,4.5,es(u)),az=mix(-5,3,u),el=1.5)
@@ -265,6 +278,9 @@ FINE=TAGLI[-1]
 if MODO=='foto':
     for t in map(float,sys.argv[3:]):fai(t,f'/tmp/bf_{F}_{t:05.2f}.jpg')
 elif MODO=='rendi':
-    k_,n_,dove=int(sys.argv[3]),int(sys.argv[4]),sys.argv[5];os.makedirs(dove,exist_ok=True);tot=int(FINE*FPS)
-    for q_ in range(tot*k_//n_,tot*(k_+1)//n_):
+    # pezzo: numero (su n_ pezzi del film) oppure x0..x2 = un terzo delle riprese nuove
+    q0,n_,dove=sys.argv[3],int(sys.argv[4]),sys.argv[5];os.makedirs(dove,exist_ok=True);tot=int(FINE*FPS)
+    nuove=[*range(80*24,80*24+82),*range(84*24,84*24+53)]
+    elenco=nuove[int(q0[1:])::3] if q0[0]=='x' else range(tot*int(q0)//n_,tot*(int(q0)+1)//n_)
+    for q_ in elenco:
         if not os.path.exists(f'{dove}/{q_:05d}.jpg'):fai(q_/FPS,f'{dove}/{q_:05d}.jpg')
