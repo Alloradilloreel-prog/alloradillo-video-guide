@@ -51,4 +51,6 @@ k=min(len(co),N-i0); y[i0:i0+k]+=co[:k].astype(np.float32); f=int(1.4*SR); y[-f:
 y=np.clip(y,-1,1); print('uguale fino a',i0/SR, bool((y[:i0]==np.clip(x[:i0],-1,1)).all()), 'picco',float(abs(y[i0:]).max()))
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','-','audio5.wav'],input=y.astype(np.float32).tobytes())
 if __name__=='__main__':
-    fai('prova.mp4',130.0,True,19)
+    # finti=True: quadro e labbra disegnati nel video, mai cornici vuote (Andrea 30/12/2026 20:26)
+    lastra0=lastra; lastra=lambda finti=False: lastra0(True)
+    fai('v6.mp4',0,True,16)
