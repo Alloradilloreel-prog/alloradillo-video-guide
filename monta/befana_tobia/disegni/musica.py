@@ -134,7 +134,7 @@ for i in range(14):metti(neve(),12.9+i*.17,.10,-.5+i*.07)
 for t0 in(19.0,19.75,20.6):metti(carta(),t0,.12);metti(neve(),t0+.36,.16)
 for t0 in(21.5,23.0,24.3):metti(soffio(.35,400,2500,.4),t0-.12,.05)
 metti(soffio(.8,250,1400),33.4,.045)
-for t0 in(35.3,36.0,36.8,37.5,38.3):metti(neve(),t0,.09)
+for t0 in(39.3,40.0,40.8,41.5,42.3):metti(neve(),t0,.07)
 for i in range(5):metti(tic(2100),38.9+i,.26);metti(tic(1500),39.4+i,.13)
 metti(soffio(.5,300,3000,.35),50.2,.06)
 for i in range(18):metti(neve(.12),52.55+i*.105,.17,(-1)**i*.6);
