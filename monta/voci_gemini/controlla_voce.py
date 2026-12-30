@@ -41,6 +41,7 @@ for p in cop["pezzi"]:
         if r and sum(x in dette for x in r) / len(r) < .6: manca.append(riga)
     troppo = intrusi(p["testo"], W)
     male = re.findall(r"\b[Ee]ra nat[oa] (?:a|ad|in|nel|il) [^.]{0,30}", p["testo"])  # Andrea 30/12/2026: «era nato a» non si dice
+    male += [f"{r} ripetuto {n} volte" for r in ("il pittore", "la pittrice", "lo scrittore", "la scrittrice", "il poeta", "la poetessa", "il regista", "il cantautore", "la cantante") for n in [len(re.findall(r"\b" + r + r"\b", p["testo"].lower()))] if n > 2]  # Andrea 30/12 01:05
     if male: print(p["id"], "ITALIANO DA RISCRIVERE:", male)
     esito[p["id"]] = {"ok": not manca and not troppo and not male, "italiano": male, "righe_da_riascoltare": manca, "parole_inventate": troppo, "parole": W}
     print(p["id"], "OK" if not manca and not troppo else "MANCA: " + " | ".join(manca) + ("  INVENTATE: " + str(troppo) if troppo else ""))
