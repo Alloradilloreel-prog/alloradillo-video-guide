@@ -156,7 +156,7 @@ luce('AREA',(-3.5,5.5,6.5),(0,1,1),(.42,.58,1),420,size=3);luce('AREA',(0,.4,1.5
 # =============== SET F: cielo, luna gigante, volo
 Fc=coll('F');cielo(9,colA=(.008,.014,.06),colB=(.06,.11,.30),z0=-4,z1=14);astri(8,30,5,zmin=.6,zmax=7.5,X=8);LU=ritaglio('luna',5.0,bordo=.03,loc=(.4,7,.55),ef=1.0)
 NU=[(ritaglio('nuv1',.95,loc=(-2.4,5.2,1.1)),-2.4,.10),(ritaglio('nuv2',.8,loc=(2.6,5.8,2.9)),2.6,-.07),(ritaglio('nuv1',.75,loc=(2.5,1.4,.55)),2.5,.16),(ritaglio('nuv2',.9,loc=(-2.5,1.8,2.6)),-2.5,.12)]
-ritaglio('paese',4.6,sp=.05,bordo=.03,loc=(.5,4.6,-3.75),ef=.62)
+ritaglio('paese',5.6,sp=.05,bordo=.02,loc=(-.2,4.6,-4.55),ef=.62)
 vo=vuoto((0,0,0));VB=ritaglio('bf_volo',1.5,pad=vo,loc=(0,0,-.80),bordo=.018)
 nevF=fiocchi(170,(-4,4,-1.5,6,-2,5),33)
 luce('AREA',(1.2,5.5,4.6),(0,0,.6),(.60,.72,1),260,size=3);luce('AREA',(-2.6,-4.4,2.6),(0,0,.6),(1,.80,.58),150,size=2.2);luce('AREA',(3,-3,-1.5),(0,0,.4),(1,.65,.36),30,size=2)
@@ -217,11 +217,11 @@ def stato(tt):
     elif n==9:
         vedi('C');nevC(tt);nascondi(TUTTI,True);tobs.o.hide_render=False;k=es(cl((s-.7)/.8));tobs.posa(t,ang=mix(0,9,k),dz=-.05*k);riprendi((mix(0,.02,k),0,mix(.74,.68,k) if not VR else mix(.84,.76,k)),mix(1.75,1.45,es(u)),mix(1.6,1.4,es(u)),az=-3,el=0,fs=.5)
     elif n==10:
-        k=es(cl(s/3.9));x=mix(-SX,SX,k);q=es(cl((s-3.95)/1.0))
+        k=es(cl((s-.45)/3.35));x=mix(-SX,SX+(.12 if VR else 0),k);FU=lambda:(x,mix(BEF[0].y,BEF[2].y,k)-.02,.15) if q<.5 else None;q=es(cl((s-3.95)/1.0))
         # i piedi pestano la neve, uno alla volta
         for i,b in enumerate(BEF):b.piedi.rotation_euler=(0,math.radians(2.5*math.sin(t*5+i*2)) if q<.5 else math.radians(1.2*math.sin(t*3+i)),0)
-        riprendi((mix(x,0,q),-.1,mix(.17,.20 if not VR else .62,q)),mix(1.15,3.05,q),mix(1.05 if VR else 1,5.35*.62,q),az=mix(mix(-7,5,k),0,q),el=mix(5,3,q),fs=mix(.5,1.1,q))
-        if VR and q>0:riprendi((mix(x,-.06,q),-.1,mix(.20,.80,q)),1,mix(1.12,4.3,q),az=mix(mix(-6,5,k),0,q),el=mix(5,3,q),fs=mix(.5,1.2,q))
+        riprendi((mix(x,0,q),-.1,mix(.17,.20 if not VR else .62,q)),mix(1.15,3.05,q),mix(1.05 if VR else 1,5.35*.62,q),az=mix(mix(-7,5,k),0,q),el=mix(5,3,q),fuoco=FU(),fs=mix(.6,1.1,q))
+        if VR and q>0:riprendi((mix(x,-.06,q),-.1,mix(.20,.80,q)),1,mix(1.12,4.3,q),az=mix(mix(-6,5,k),0,q),el=mix(5,3,q),fuoco=FU(),fs=mix(.6,1.2,q))
     elif n==11:
         vedi('C');nevC(tt);nascondi(TUTTI,True);tob.o.hide_render=False;tob.posa(t,parla(t,'tob1'),ang=1.2*math.sin(t*1.5));riprendi((0,0,.75 if not VR else .80),mix(1.65,1.5,u),mix(1.5,1.4,u),az=mix(3,0,u),el=0,fs=.5)
     elif n==12:
@@ -230,7 +230,7 @@ def stato(tt):
         for i in(0,2):BEF[i].posa(t,occhi='sorpresa' if s>.9 else None,testa=(8 if i==0 else -8)*es(cl((s-1.5)/.4)))
         riprendi((-.06,0,1.0 if not VR else 1.5),mix(3.1,2.95,u),mix(4.6,4.5,u),az=0,el=1.5)
     elif n==14:
-        if s<.62:BEF[2].piedi.rotation_euler=(0,math.radians(3*math.sin(t*16)),0);riprendi((SX+.08,0,.20),mix(.95,.88,u),mix(.95,.88,u),az=4,el=4,fs=.5);dossoA.hide_render=True
+        if s<.62:BEF[2].piedi.rotation_euler=(0,math.radians(3*math.sin(t*16)),0);riprendi((SX+(.17 if VR else .08),0,.20),mix(.95,.88,u),mix(1.15,1.08,u),az=4,el=4,fs=.5);dossoA.hide_render=True
         else:vedi('C');nevC(tt);nascondi(TUTTI,True);bfs.o.hide_render=False;bfs.posa(t,faccia='vi_3' if t<BT['lad1'][0] or t>BT['lad1'][1] else ('vi_1','vi_1','vi_3')[parla(t,'lad1')],ang=2.5*math.sin(t*3));riprendi((0,0,.62 if not VR else .72),mix(1.6,1.45,u),mix(1.55,1.45,u),az=4,el=0,fs=.5)
     elif n==15:
         for i,v in((0,-1),(2,1)):
