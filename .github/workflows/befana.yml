@@ -1,0 +1,54 @@
+name: Corto Befana (fotogrammi in parallelo, gratis)
+# 30/12/2026, Andrea 21:55: corto «Le tre Befane» di Tobia. Solo minuti gratuiti del repo pubblico, nessuna chiave.
+# Parte quando cambia monta/befana_tobia/gira.txt: "V" verticale, "O" orizzontale. Alla fine il video senza audio va sul ramo resa-befana-V / -O.
+on:
+  push:
+    branches: [main]
+    paths: ['monta/befana_tobia/gira.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency: befana
+jobs:
+  formato:
+    runs-on: ubuntu-latest
+    outputs: { m: '${{ steps.x.outputs.m }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: x
+        run: echo "m=$(python3 -c "import json;f=open('monta/befana_tobia/gira.txt').read().split()[0];print(json.dumps([a+'-'+str(k) for a in f for k in range(24)]))")" >> $GITHUB_OUTPUT
+  rendi:
+    needs: formato
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix: { k: '${{ fromJson(needs.formato.outputs.m) }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: monta/befana_tobia }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 >/dev/null
+          pip install -q bpy==5.3.1 opencv-python-headless numpy
+      - env: { CAMP: '28', K: '${{ matrix.k }}' }
+        run: python3 monta/befana_tobia/scena.py rendi ${K%-*} ${K#*-} 24 /tmp/f/${K%-*} 2>&1 | grep jpg
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'b-${{ matrix.k }}', path: /tmp/f, retention-days: 4 }
+  unisci:
+    needs: rendi
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/f, merge-multiple: true }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          for F in V O; do [ -d /tmp/f/$F ] || continue
+            mkdir -p /tmp/o$F; ls /tmp/f/$F > /tmp/o$F/elenco.txt
+            ffmpeg -v error -framerate 24 -pattern_type glob -i "/tmp/f/$F/*.jpg" -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p -movflags +faststart /tmp/o$F/resa.mp4
+            split -b 90M -d /tmp/o$F/resa.mp4 /tmp/o$F/resa.mp4.part; rm /tmp/o$F/resa.mp4; ls -la /tmp/o$F
+            (cd /tmp/o$F && git init -q && git add -A && git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa Befana $F" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/resa-befana-$F); done
