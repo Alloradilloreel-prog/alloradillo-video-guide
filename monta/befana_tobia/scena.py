@@ -265,6 +265,6 @@ FINE=TAGLI[-1]
 if MODO=='foto':
     for t in map(float,sys.argv[3:]):fai(t,f'/tmp/bf_{F}_{t:05.2f}.jpg')
 elif MODO=='rendi':
-    k,N,D=int(sys.argv[3]),int(sys.argv[4]),sys.argv[5];os.makedirs(D,exist_ok=True);tot=int(FINE*FPS);a,b=tot*k//N,tot*(k+1)//N
-    for n in range(a,b):
-        if not os.path.exists(f'{D}/{n:05d}.jpg'):fai(n/FPS,f'{D}/{n:05d}.jpg')
+    k_,n_,dove=int(sys.argv[3]),int(sys.argv[4]),sys.argv[5];os.makedirs(dove,exist_ok=True);tot=int(FINE*FPS)
+    for q_ in range(tot*k_//n_,tot*(k_+1)//n_):
+        if not os.path.exists(f'{dove}/{q_:05d}.jpg'):fai(q_/FPS,f'{dove}/{q_:05d}.jpg')
