@@ -1,0 +1,18 @@
+[
+ {
+  "id": "r1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "r1",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "r1",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "b0ca94832562f40f5d1f2f7151d452bed589410b"
+ }
+]
