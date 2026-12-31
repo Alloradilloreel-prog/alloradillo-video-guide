@@ -1,0 +1,53 @@
+{
+ "nota": "Reel-film «Ha chiesto all'IA di sistemare casa», 31/12/2026, uscita 1/1-2/1. Copione corretto da Q-01 opus 22:40.",
+ "pezzi": [
+  {
+   "id": "f1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; «duemilaventisei» detto chiaro; «ha chiuso» con un sorriso",
+   "testo": "Primo gennaio. La nonna ha chiuso il 2026."
+  },
+  {
+   "id": "f2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; «Marco no» secco; «però ha un'idea» in crescendo",
+   "testo": "Marco no. Però ha un'idea."
+  },
+  {
+   "id": "f3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; «all'I-A» dette come due lettere, i-a, chiare",
+   "testo": "Ha chiesto aiuto all'IA."
+  },
+  {
+   "id": "f4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; pausa prima di «In frigo», detto piatto",
+   "testo": "Ha messo in ordine i coriandoli. In frigo."
+  },
+  {
+   "id": "f5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; divertita, senza ridere",
+   "testo": "Poi ha fatto la messa in piega al gatto."
+  },
+  {
+   "id": "f6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; «più o meno» buttato lì",
+   "testo": "E ha messo a letto la nonna. Più o meno."
+  },
+  {
+   "id": "f7",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; «dicono» ironico; «oggi no» calmo, definitivo",
+   "testo": "Ci ruberà il lavoro, dicono. Oggi no."
+  },
+  {
+   "id": "f8",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; calda, rivolta a chi guarda",
+   "testo": "E tu, al posto suo, dove andresti?"
+  }
+ ]
+}
