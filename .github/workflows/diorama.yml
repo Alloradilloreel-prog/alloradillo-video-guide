@@ -1,0 +1,65 @@
+name: Diorama 3D (immagini in parallelo, gratis)
+# 31/12/2026, Fabbrica video lunghi. Solo minuti gratuiti del repo pubblico, nessuna chiave.
+# Parte quando cambia monta/youtube_lunghi/AAAA-MM-GG_nome/sorgenti/gira.txt. Una riga per lavoro:
+#   s_corso 0/4        = fermi del set s_corso.py, parte 0 di 4
+#   anim corso 3 6     = animazione «corso», fotogrammi 3, 9, 15...
+# Alla fine immagini, profondita' e fotogrammi vanno sul ramo resa-NOMECARTELLA (e -toppa se la prima riga e' «toppa»).
+on:
+  push:
+    branches: [main]
+    paths: ['monta/youtube_lunghi/*/sorgenti/gira.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency: diorama
+jobs:
+  elenco:
+    runs-on: ubuntu-latest
+    outputs: { m: '${{ steps.x.outputs.m }}', d: '${{ steps.x.outputs.d }}', t: '${{ steps.x.outputs.t }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2, filter: 'blob:none', sparse-checkout: monta/youtube_lunghi/motore }
+      - id: x
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD | grep 'sorgenti/gira.txt' | head -1); echo "d=$(dirname $F)" >> $GITHUB_OUTPUT
+          git show HEAD:$F | python3 -c "
+          import sys,json
+          L=[l.strip() for l in sys.stdin if l.strip()]; t='-toppa' if L[0]=='toppa' else ''; L=[l for l in L if l!='toppa']
+          print('m='+json.dumps([{'i':i,'c':l} for i,l in enumerate(L)])); print('t='+t)" >> $GITHUB_OUTPUT
+  rendi:
+    needs: elenco
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { k: '${{ fromJson(needs.elenco.outputs.m) }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { filter: 'blob:none', sparse-checkout: '${{ needs.elenco.outputs.d }}' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 >/dev/null
+          pip install -q bpy==5.2.6 opencv-python-headless numpy OpenEXR
+      - env: { USCITA: /tmp/f/, C: '${{ matrix.k.c }}' }
+        working-directory: ${{ needs.elenco.outputs.d }}
+        run: |
+          mkdir -p /tmp/f; set -- $C
+          if [ "$1" = anim ]; then python3 anim.py $2 $3 $4 2>&1 | grep -vE "^\s*$"; R=${PIPESTATUS[0]}; else [ -n "$3" ] && export SOLO=$3; PARTE=$2 python3 $1.py 2>&1 | grep -vE "^\s*$"; R=${PIPESTATUS[0]}; fi
+          cd /tmp/f; python3 -c "
+          import cv2,glob,os
+          for f in glob.glob('an_*.png'): cv2.imwrite(f[:-4]+'.jpg',cv2.imread(f),[1,95]); os.remove(f)"; ls -la; exit $R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'd-${{ matrix.k.i }}', path: /tmp/f, retention-days: 3 }
+  unisci:
+    needs: [elenco, rendi]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/f, merge-multiple: true }
+      - run: |
+          N=$(basename $(dirname ${{ needs.elenco.outputs.d }})); cd /tmp/f; ls | wc -l; git init -q; git config http.postBuffer 524288000; git add -A; git -c user.name=fabbrica-video -c user.email=actions@users.noreply.github.com commit -qm "resa $N"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/resa-$N${{ needs.elenco.outputs.t }}

@@ -1,0 +1,71 @@
+s_corso 0/4
+s_corso 1/4
+s_corso 2/4
+s_corso 3/4
+s_osp 0/2
+s_osp 1/2
+s_auto 0/3
+s_auto 1/3
+s_auto 2/3
+s_casa 0/5
+s_casa 1/5
+s_casa 2/5
+s_casa 3/5
+s_casa 4/5
+s_bar 0/4
+s_bar 1/4
+s_bar 2/4
+s_bar 3/4
+s_pranzo 0/4
+s_pranzo 1/4
+s_pranzo 2/4
+s_pranzo 3/4
+s_carla 0/4
+s_carla 1/4
+s_carla 2/4
+s_carla 3/4
+s_cine 0/3
+s_cine 1/3
+s_cine 2/3
+s_sera 0/6
+s_sera 1/6
+s_sera 2/6
+s_sera 3/6
+s_sera 4/6
+s_sera 5/6
+s_fine 0/3
+s_fine 1/3
+s_fine 2/3
+anim corso 0 5
+anim corso 1 5
+anim corso 2 5
+anim corso 3 5
+anim corso 4 5
+anim frenata 0 3
+anim frenata 1 3
+anim frenata 2 3
+anim moto 0 3
+anim moto 1 3
+anim moto 2 3
+anim vicina 0 2
+anim vicina 1 2
+anim case 0 2
+anim case 1 2
+anim sale 0 2
+anim sale 1 2
+anim carrozza 0 3
+anim carrozza 1 3
+anim carrozza 2 3
+anim traffico 0 4
+anim traffico 1 4
+anim traffico 2 4
+anim traffico 3 4
+anim tramonto 0 5
+anim tramonto 1 5
+anim tramonto 2 5
+anim tramonto 3 5
+anim tramonto 4 5
+anim saluto 0 2
+anim saluto 1 2
+anim manopola 0 2
+anim manopola 1 2
