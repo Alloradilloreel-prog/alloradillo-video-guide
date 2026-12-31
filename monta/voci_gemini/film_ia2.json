@@ -1,0 +1,53 @@
+{
+ "nota": "Reel-film «Ha chiesto all'IA di sistemare casa», copione v2 deadpan (Andrea 1/1/2027 00:35: «A», voce maschile piatta). Voce Charon.",
+ "pezzi": [
+  {
+   "id": "h1",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; «duemilaventisei» chiaro",
+   "testo": "Primo gennaio. La nonna ha chiuso il 2026... Con le sue mani."
+  },
+  {
+   "id": "h2",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta",
+   "testo": "Marco, invece... Marco è ancora nel 2026."
+  },
+  {
+   "id": "h3",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; l'ultima frase senza punto interrogativo, come una constatazione",
+   "testo": "Allora fa la cosa intelligente: chiede aiuto all'intelligenza artificiale... Cosa vuoi che vada storto."
+  },
+  {
+   "id": "h4",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta",
+   "testo": "I coriandoli? Sistemati. In frigo... Vicino al prosciutto."
+  },
+  {
+   "id": "h5",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta",
+   "testo": "Il gatto? Pettinato... Nessuno gliel'aveva chiesto."
+  },
+  {
+   "id": "h6",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; «perché sì» piattissimo",
+   "testo": "La nonna? Messa a letto. Col panettone... Perché sì."
+  },
+  {
+   "id": "h7",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; «l'I-A» dette come due lettere; «Eh» breve, quasi un sospiro",
+   "testo": "Dicono che l'IA ci ruberà il lavoro... Eh. Ma non certo oggi."
+  },
+  {
+   "id": "h8",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; l'ultima domanda un filo più calda, rivolta a chi guarda",
+   "testo": "Marco è andato al mare... Il robot pure. E tu, al posto suo, dove andresti?"
+  }
+ ]
+}
