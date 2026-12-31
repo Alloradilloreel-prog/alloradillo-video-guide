@@ -5,3 +5,7 @@
 4. Controlli: `controllo_audio.py` e `controllo_prima_immagine.py` (repo reel-alloradillo), poi giudice separato sul film finito CON l'audio.
 5. Testi, copertina e campo esca: `uscite.md`, `copertina_yt.jpg`.
 6. Si mostra ad Andrea il 31/12. Nessuna uscita senza il suo sì; poi fra il 4 e il 5 gennaio, comunque entro il 6. Su TikTok niente finché TIKTOK_PROFILO.md dice FERMO, e senza la copertina del libro.
+
+## 31/12 13:50 – montato (chat «punto regia 31/12»)
+V e O montati e consegnati ad Andrea in chat (befana_V.mp4, befana_O.mp4, 79 s). Controllo audio OK, prima immagine OK. Giudice separato alla cieca: V 7,5, O 6 → O rifatto con titolo e sottotitoli (monta.py ora li mette anche in O). Resa: 23 fotogrammi mancanti per lato (pezzi annullati da GitHub), coperti dal fotogramma più vicino (fermi ≤0,35 s a 40,5 / 52,9 / 62,3 s V; 43,7 / 49,8 / 65,4 s O). Note del giudice non applicate: vuoti audio nella seconda metà (52-56, 63-66, 72-77 s), Befana in volo di stile diverso, cartello senza chiamata all'azione, −50% visibile nel conto brucia la battuta «Erano in saldo».
+Andrea 31/12 13:48: «può andare», ma trova il livello basso; d'ora in poi il livello minimo della comunicazione di Tobia è quello del video lungo del 31/12 mattina. Si valuta un reel nuovo allo stesso livello il 1/1.
