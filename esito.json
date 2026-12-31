@@ -1,0 +1,44 @@
+[
+ {
+  "id": "g0",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "057f8f36480afca4d0633b2df92ca354d6a6eeb1"
+ },
+ {
+  "id": "g1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "3c22fc68a2cc95355b97d742ce7d9babaef5eb8b"
+ },
+ {
+  "id": "g2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "337919b3734d269c62ced3b7ccffb305a3bab076"
+ },
+ {
+  "id": "g3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "4290c18fc8271f85cefd6ad81242e3677b07fd9d"
+ },
+ {
+  "id": "g4",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "50350efb7463abdff2602cbbb89b726396d0c031"
+ },
+ {
+  "id": "g5",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "76a03622130ab6c0ff8d347e68dd1a439e73f206"
+ },
+ {
+  "id": "g6",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "ecbda9db56339939fbf08dbafb6c6353fdfa66c9"
+ }
+]
