@@ -1,0 +1,102 @@
+[
+ {
+  "id": "f1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "67a6cd3bf8356c6ba97ff817fa15d5c61b3a1278"
+ },
+ {
+  "id": "f2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "1e7683ed2d7280d58a497ae826faf251d0e8d339"
+ },
+ {
+  "id": "f3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "8c957ee8316f1ccbb9176d9b673389e159e2f78f"
+ },
+ {
+  "id": "f4",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "5e7982df2e970fa528a8a803de3d2fd91a133144"
+ },
+ {
+  "id": "f5",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "fe0b653a0d6a402024d93977e25c8074b5b879cc"
+ },
+ {
+  "id": "f6",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "c3676bd6d9f843bd2d5bc70c880c842a3af206f2"
+ },
+ {
+  "id": "f7",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "1b6d23cdd842bb38a8a0503a3d75e5192c7cc117"
+ },
+ {
+  "id": "f8",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "ok": true,
+  "firma": "63c88b14965f6075c710c0075abf9eb51c0af48b"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h41m53s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h41m28s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 8h41m3s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 8h40m37s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 8h40m12s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.8-flash-lite-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 8h39m47s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "f3b",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true,
+  "firma": "08a4aa32a746a2c28cb50c836f1e828153724b1b"
+ }
+]
