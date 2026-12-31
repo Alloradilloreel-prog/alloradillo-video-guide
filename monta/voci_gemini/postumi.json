@@ -1,0 +1,41 @@
+{
+ "nota": "Reel «I postumi nel mondo», 31/12/2026, uscita 1/1 10:30. Copione corretto da Q-01 opus 16:05. Pronunce: Kater→Kàter, tømmermænd→Tömmermen, gueule de bois→ghel de buà, resaca→resàca, futsukayoi→futsukayoi (senza accento forte). Scheda: agenti-gemini rubriche/fabbrica_video/reel_postumi/SCHEDA.md",
+ "pezzi": [
+  {
+   "id": "g1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; attacco deciso e divertito sulla domanda; «Kàter» detto chiaro, con la erre finale quasi muta; «Gatto.» secco, come una spiegazione ovvia",
+   "testo": "Hai un gatto in testa? In Germania sì: i postumi si chiamano Kàter. Gatto."
+  },
+  {
+   "id": "g2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «Tömmermen» con l'accento sulla prima sillaba, la o chiusa come nel tedesco ö; «i carpentieri» con un sorriso",
+   "testo": "In Danimarca sono i Tömmermen: i carpentieri."
+  },
+  {
+   "id": "g3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «ghel de buà» alla francese, scorrevole; «la bocca di legno» con una smorfia nella voce",
+   "testo": "In Francia hai la ghel de buà: la bocca di legno."
+  },
+  {
+   "id": "g4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «resàca» con la esse sorda e l'accento sulla a; «la risacca» come un'onda, un po' più lento",
+   "testo": "In Spagna, la resàca: la risacca."
+  },
+  {
+   "id": "g5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «futsukayoi» scandito piano, senza accento forte, come fu-tsu-ka-yo-i; «del secondo giorno» con compassione divertita",
+   "testo": "In Giappone, futsukayoi: la sbornia del secondo giorno."
+  },
+  {
+   "id": "g6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; domanda vera; «I postumi.» piatto e un po' deluso; «Come dopo una bronchite.» secco, da chiusura comica, senza ridere",
+   "testo": "E in Italia? I postumi. Come dopo una bronchite."
+  }
+ ]
+}
