@@ -2,6 +2,12 @@
  "nota": "Reel «I postumi nel mondo», 31/12/2026, uscita 1/1 10:30. Copione corretto da Q-01 opus 16:05. Pronunce: Kater→Kàter, tømmermænd→Tömmermen, gueule de bois→ghel de buà, resaca→resàca, futsukayoi→futsukayoi (senza accento forte). Scheda: agenti-gemini rubriche/fabbrica_video/reel_postumi/SCHEDA.md",
  "pezzi": [
   {
+   "id": "g0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino; attacco deciso e un po' complice, come chi sa già com'è andata; «Ti svegli, e...» sospeso, con i puntini lasciati in aria",
+   "testo": "È il primo gennaio. Ti svegli, e..."
+  },
+  {
    "id": "g1",
    "voce": "Zephyr",
    "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; attacco deciso e divertito sulla domanda; «Kàter» detto chiaro, con la erre finale quasi muta; «Gatto.» secco, come una spiegazione ovvia",
