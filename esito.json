@@ -1,0 +1,84 @@
+[
+ {
+  "id": "p0",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "88913ec412b9286ad0063bf389d3624963beb03b"
+ },
+ {
+  "id": "p0b",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "p0b",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "p0b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "5b8d5076e9674384cca6a996087515b7d566177f"
+ },
+ {
+  "id": "p1",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "ce19884b1c9ea763d4cc46a5201d3b18e5ad2c9c"
+ },
+ {
+  "id": "p1b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "52074d6a1866aeb4d288c3a2ab80e7282f12072f"
+ },
+ {
+  "id": "p2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "d4635260f754b5478bb264b6ec79add90a2abd3e"
+ },
+ {
+  "id": "p2b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "edd63dc1111885040830d1e233a7319620086aff"
+ },
+ {
+  "id": "p3",
+  "modello": "gemini-3.8-flash-tts",
+  "errore": 429,
+  "msg": "{\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 28s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ {
+  "id": "p3",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "ed97361b65370e41377e513d787d102caff29e91"
+ },
+ {
+  "id": "p3b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "b9a26ec04a44b204b465f80e6d55701e4c1f3ab9"
+ },
+ {
+  "id": "p4",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "f10e657b209ebe8ec21a212cd9960c4d2ff5b7bf"
+ },
+ {
+  "id": "p4b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "e33478ad1a067f4bf4e5a202d138edb2d6530684"
+ },
+ {
+  "id": "p5",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "9e38a1cfd77f34c3a39a57ef0f83271498f558ea"
+ }
+]
