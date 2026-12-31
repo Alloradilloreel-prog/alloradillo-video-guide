@@ -48,6 +48,18 @@
    "voce": "Charon",
    "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; l'ultima domanda un filo più calda, rivolta a chi guarda",
    "testo": "Marco è andato al mare... Il robot pure. E tu, al posto suo, dove andresti?"
+  },
+  {
+   "id": "n4",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta",
+   "testo": "Le bottiglie vuote? Rimesse in frigo... Non si sa mai."
+  },
+  {
+   "id": "n9",
+   "voce": "Charon",
+   "stile": "voce maschile profonda, piatta e impassibile, da documentario sulla natura che commenta un disastro come se fosse normale; frasi corte, nessuna enfasi, mai ridere; dopo ogni puntino di sospensione una pausa netta di mezzo secondo prima della stoccata, detta ancora più piatta; l'ultima domanda un filo più calda, rivolta a chi guarda",
+   "testo": "E tu, oggi, chi sei? La nonna, Marco, o il gatto?"
   }
  ]
 }
