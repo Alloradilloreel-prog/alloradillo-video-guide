@@ -1,0 +1,71 @@
+{
+ "nota": "Reel «Propositi 2027» 31/12/2026, uscita 1/1. Copione corretto da Q-01 opus 20:35. Nessun nome straniero.",
+ "pezzi": [
+  {
+   "id": "p0",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; entusiasta, convinta, come chi lo ha appena promesso",
+   "testo": "Ore zero e cinque. Dal primo gennaio, palestra."
+  },
+  {
+   "id": "p0b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; piatta, rassegnata, con un sorriso",
+   "testo": "Ore dieci. Dal due."
+  },
+  {
+   "id": "p1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; solenne, da monaco",
+   "testo": "Basta dolci."
+  },
+  {
+   "id": "p1b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; colpevole, a bocca piena",
+   "testo": "Era già aperto."
+  },
+  {
+   "id": "p2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; fiera, libera",
+   "testo": "Meno telefono."
+  },
+  {
+   "id": "p2b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; sussurrata, come una scusa",
+   "testo": "Guardavo solo l'ora."
+  },
+  {
+   "id": "p3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; seria, da giuramento",
+   "testo": "Quest'anno risparmio."
+  },
+  {
+   "id": "p3b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; felice, convinta di aver fatto un affare",
+   "testo": "Ho risparmiato il settanta per cento."
+  },
+  {
+   "id": "p4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; sveglia, energica",
+   "testo": "Sveglia alle sei e mezza."
+  },
+  {
+   "id": "p4b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; impastata, da cuscino",
+   "testo": "Non ho detto di quale giorno."
+  },
+  {
+   "id": "p5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; calda, complice; la domanda rivolta a chi guarda",
+   "testo": "Buon anno. Tu a che ora hai mollato?"
+  }
+ ]
+}

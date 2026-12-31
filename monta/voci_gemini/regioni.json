@@ -1,0 +1,59 @@
+{
+ "nota": "Reel «Il 1° gennaio regione per regione» 31/12/2026, uscita 1/1. Copione corretto da Q-01 opus 20:35. Nessun nome straniero.",
+ "pezzi": [
+  {
+   "id": "r1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; attacco deciso; «per digerire» con un sorriso",
+   "testo": "Primo gennaio. In Lombardia alle sette c'è già chi corre. Per digerire."
+  },
+  {
+   "id": "r2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «del panettone non si parla» a voce più bassa, da segreto",
+   "testo": "In Veneto a colazione c'è il pandoro. Del panettone non si parla."
+  },
+  {
+   "id": "r3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «anche a colazione» con stupore finto",
+   "testo": "In Emilia i tortellini si mangiano in brodo. Anche a colazione."
+  },
+  {
+   "id": "r4",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «giusto le lasagne» buttata lì",
+   "testo": "A Roma il primo dell'anno si sta leggeri. Giusto le lasagne."
+  },
+  {
+   "id": "r5",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «erano» secco, con una pausa prima",
+   "testo": "A Napoli erano avanzati gli struffoli. Erano."
+  },
+  {
+   "id": "r6",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; ritmo tranquillo, da chi lo sa",
+   "testo": "In Puglia il pranzo comincia alle undici. E finisce a cena."
+  },
+  {
+   "id": "r7",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «poi da un altro dolce» divertita",
+   "testo": "In Sicilia si riparte dal dolce. Poi da un altro dolce."
+  },
+  {
+   "id": "r8",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; «solo i parenti stretti» seria, senza ridere",
+   "testo": "In Sardegna a pranzo siamo in ventiquattro. Solo i parenti stretti."
+  },
+  {
+   "id": "r9",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; calda, complice; domanda rivolta a chi guarda",
+   "testo": "Ne mancano dodici. Dalle tue parti come si fa?"
+  }
+ ]
+}
