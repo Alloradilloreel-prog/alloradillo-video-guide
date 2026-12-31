@@ -48,6 +48,12 @@
    "voce": "Zephyr",
    "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; tono da documentario che aggancia, naturale e vicino, ritmo calmo da film, pause brevi alle virgole e normali ai punti; calda, rivolta a chi guarda",
    "testo": "E tu, al posto suo, dove andresti?"
+  },
+  {
+   "id": "f3b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; ritmo calmo da film; «intelligenza artificiale» detto chiaro, senza fretta",
+   "testo": "Ha chiesto aiuto all'intelligenza artificiale."
   }
  ]
 }
