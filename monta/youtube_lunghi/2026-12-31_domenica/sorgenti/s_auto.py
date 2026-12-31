@@ -6,8 +6,8 @@ def interno(gente=1,braccio=0,vuota=0,fr=None):
     for q in(-1,1): box(q*.34,.12,.55,.52,.5,.2,sk,.08); box(q*.34,.36,.7,.5,.14,.52,sk,.07,(-8,0,0))
     box(0,.82,.55,1.2,.4,.2,sk,.08); box(0,1.02,.7,1.2,.14,.5,sk,.07,(-8,0,0)); box(0,-.52,.82,1.3,.24,.14,mat('#2b2622',.5),.05); toro(.34,-.3,1.0,.17,.02,'#1a1816',(62,0,0)); tubo([(.34,-.32,.98),(.34,-.5,.86)],.02,'#1a1816')
     if gente:
-        P('aldo',.34,.1,.28,0,s=.72,braccia=((-.2,-.5,1.0),(.2,-.5,1.0)),cappello=None); P('rosa',-.34,.1,.28,6+34*b,s=.72,braccia=((-.25-.08*b,-.3+.25*b,.6-.05*b),(.25+.35*b,-.3,.6+.52*b)),bocca='o' if b>.3 else 's',grem=None)
-        P('carla',-.52,.86,.44,-4,s=.68); P('paolo',.03,.52-.12*b,.56,0,bocca='s' if b<.3 else 'o',s=.86,braccia=((-.42,-.18,.82),(.42,-.18,.82)))
+        P('aldo',.34,.1,.28,0,s=.72,braccia=((-.2,-.5,1.0),(.2,-.5,1.0)),cappello=None,bocca='o' if b>.3 else 's'); P('rosa',-.34,.1,.28,6+34*b,s=.72,braccia=((-.25,-.2,.5),(.25+.18*b,-.3+.12*b,.6+.4*b)),bocca='o' if b>.3 else 's',grem=None)
+        P('carla',-.58,.86,.42,-4,s=.68); area(0,-2.6,1.5,(0,.5,1.15),1.0,38,'#ffe8cc'); P('paolo',.03,.52-.12*b,.56,0,bocca='s' if b<.3 else 'o',s=.86,braccia=(None,None))
 def cortile():
     box(0,4,-.1,24,24,.1,mat('#a59a88',.9,tess=40),0); palazzo(-1,4.6,9,7,'#d8a868',0,seme=2); palazzo(-5.6,0,9,7,'#c8714a',90,seme=4); cielo('#cfe0ea',.95)
     for x,y in((3.1,3.6),(3.9,3.3),(3.4,2.7)): cil(x,y,0,.28,.45,mat('#b5653a',.9),.36,.03); [sfera(x+math.cos(a)*.18,y+math.sin(a)*.18,.72+.1*math.sin(a*3),.24,mat('#5d7a42',.9,rum=12)) for a in range(6)]

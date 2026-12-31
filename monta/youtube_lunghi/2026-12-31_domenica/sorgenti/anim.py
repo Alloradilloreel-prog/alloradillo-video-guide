@@ -23,7 +23,7 @@ def vicina(n,N=24):
 def due_case(n,N=24):
     s_casa.spaccato(bocca='o' if n%6 in(0,1,3) else 's',g=S(n*.55),r=.5*S(n*.26)); camera((0,-7.0,1.8),(0,.8,1.62),36,5)
 def sale(n,N=26):
-    u=n/12; k=ease_((u-.25)/.7); L=lambda a,b:tuple(x+(y-x)*k for x,y in zip(a,b)); nuovo(); s_pranzo.pranzo(dict(braccia=((-.36,-.42,.82),L((.36,-.42,.82),(1.05,-1.05,.98))),bocca='o' if n%5 in(0,1,3) and 3<n<22 else 'n')); camera((1.55,-2.5,1.6),(-1.1,.2,1.15),40,2.6)
+    u=n/12; k=ease_((u-.25)/.7); L=lambda a,b:tuple(x+(y-x)*k for x,y in zip(a,b)); nuovo(); s_pranzo.pranzo(dict(braccia=((-.36,-.42,.82),L((.36,-.42,.82),(.24,-.72,1.06))),bocca='o' if n%5 in(0,1,3) and 3<n<22 else 'n',testa=(4,0))); camera((1.55,-2.5,1.6),(-1.1,.2,1.15),40,2.6)
 def carrozza(n,N=36): s_corso.carrozza(n); camera((3.1,-5.6,1.6),(.05,.4,1.5),42,3.2)
 def traffico(n,N=48): s_fine.coda(n); camera((1.0,-7.8,1.7),(.95,0,.95),36,3.4)
 def tramonto(n,N=60): s_fine.tramonto(n); camera((.15,-6.4,1.3),(.1,2,1.3),38,4)

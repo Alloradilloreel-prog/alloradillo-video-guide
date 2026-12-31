@@ -108,8 +108,8 @@ def tavolo(x,y,lx,ly,h,k='#8a5a34',tov=None,par=None):
     for a in(-1,1):
         for b in(-1,1): cil(x+a*(lx/2-.1),y+b*(ly/2-.1),0,.035,h-.05,m,.05)
     if tov: box(x,y,h,lx+.12,ly+.12,.012,mat(tov,.9,rum=60),.005); 
-def sedia(x,y,rot=0,k='#7a4a2a',h=.5):
-    p=vuoto(x,y,0,rot); m=mat(k,.45,legno=1.2,coat=.3); box(0,0,h-.05,.52,.5,.05,mat('#c9a25a',.9,rum=50),.02,None,p)
+def sedia(x,y,rot=0,k='#7a4a2a',h=.5,seduta=1):
+    p=vuoto(x,y,0,rot); m=mat(k,.45,legno=1.2,coat=.3); seduta and box(0,0,h-.05,.52,.5,.05,mat('#c9a25a',.9,rum=50),.02,None,p)
     for a in(-1,1):
         cil(a*.21,-.2,0,.028,h-.04,m,par=p); cil(a*.21,.22,0,.028,1.15,m,par=p)
     for z in(.7,.86,1.02): box(0,.22,z,.42,.03,.07,m,.01,None,p)
