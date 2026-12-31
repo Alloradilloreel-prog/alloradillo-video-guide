@@ -1,0 +1,30 @@
+{
+ "nota": "Video lungo YouTube 31/12/2026 - Una domenica del 1973, parte 2",
+ "pronunce": {},
+ "pezzi": [
+  {
+   "id": "n_B1",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e complice; racconta una giornata vera a chi in parte l'ha vissuta, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; divertita, come chi racconta un piccolo dispetto della vicina",
+   "testo": "Sono le dieci. Rosa vuole chiamare sua sorella. Alza la cornetta. Niente.\nNon è rotto. È la vicina che sta parlando.\nNumero tre. Il telefono a metà. Si chiamava duplex: due famiglie, una linea sola. Si pagava meno, ma finché parlava una, l'altra aspettava.\nE in certe case, sul disco, c'era pure un lucchetto. Di solito lo metteva papà, per non far salire la bolletta.\nRicapitoliamo. Il telefono era in casa vostra. La linea era mezza della vicina. E la chiave ce l'aveva papà."
+  },
+  {
+   "id": "n_B2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e complice; racconta una giornata vera a chi in parte l'ha vissuta, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; giocosa",
+   "testo": "Allora Rosa decide di telefonare dal bar. Ma lì ci vuole il gettone, e manda avanti Paolo a comprarlo. E Paolo, al bar, scopre l'economia.\nNumero quattro. Il resto in caramelle. In quegli anni le monetine cominciano a sparire, e i negozianti si arrangiano. Ti davano una caramella, o un francobollo, o perfino un cerotto.\nE il peggio deve ancora arrivare. Due anni dopo saranno le banche a stampare dei foglietti al posto delle monete. I miniassegni. Ne avete ancora uno in un cassetto?\nPaolo torna con tre caramelle in tasca. E il gettone? Se l'è dimenticato."
+  },
+  {
+   "id": "n_B3",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e complice; racconta una giornata vera a chi in parte l'ha vissuta, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; ironica e asciutta; la parola «Obbligata» detta ferma",
+   "testo": "È l'una. Tutti a tavola. Aldo sta a capotavola, e non è soltanto un'abitudine.\nNumero cinque. Nel codice civile c'è scritto che il marito è il capo della famiglia. E che la moglie è obbligata ad accompagnarlo, dovunque lui decida di abitare.\nObbligata. Se domani Aldo dice «ci trasferiamo», Rosa prepara le valigie. Per legge.\nMarito e moglie diventano pari nel settantacinque. Da quel giorno Aldo il sale se lo prende da solo."
+  },
+  {
+   "id": "p_voci",
+   "voce": "Charon",
+   "stile": "un papa' italiano di quarant'anni a tavola, voce bassa, un po' imbarazzata, naturale, senza caricatura",
+   "testo": "Veramente volevo solo il sale."
+  }
+ ]
+}
