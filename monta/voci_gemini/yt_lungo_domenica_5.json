@@ -1,0 +1,24 @@
+{
+ "nota": "Video lungo YouTube 31/12/2026 - Una domenica del 1973, pezzi rifatti",
+ "pronunce": {},
+ "pezzi": [
+  {
+   "id": "n_C2",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e complice; racconta una giornata vera a chi in parte l'ha vissuta, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; complice, come chi risente un odore",
+   "testo": "Sono le quattro. Si va al cinema a piedi. Si fa buio, e nella luce del proiettore si vede la nebbia.\nNumero otto. Al cinema si fuma. In platea, di fianco a Paolo, che ha otto anni. Il film si guarda attraverso una nuvola.\nE non solo lì. In classe poteva fumare il maestro. E in ospedale, ve l'avevo detto, si poteva fumare in corsia.\nLa legge che lo vieta è del novembre del settantacinque, e non vale per tutti i cinema. Al bar, poi, si è fumato fino al gennaio del duemilacinque.\nSe adesso vi è tornato in mente l'odore di quel cinema, siete dei nostri. Iscrivetevi."
+  },
+  {
+   "id": "n_B2b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, calda e complice; racconta una giornata vera a chi in parte l'ha vissuta, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; giocosa",
+   "testo": "Numero quattro. Il resto in caramelle. In quegli anni le monetine cominciano a sparire, e i negozianti si arrangiano. Ti davano una caramella, o un francobollo, o perfino un cerotto.\nE il peggio deve ancora arrivare. Due anni dopo saranno le banche a stampare dei foglietti al posto delle monete. I miniassegni. Ne avete ancora uno in un cassetto?\nPaolo torna con tre caramelle in tasca. E il gettone? Se l'è dimenticato."
+  },
+  {
+   "id": "m_voci2",
+   "voce": "Sulafat",
+   "stile": "una mamma italiana di quarant'anni, seduta sul divano, voce calda e pratica, naturale; una sola frase breve, un ordine affettuoso al figlio",
+   "testo": "Paolo, metti sul secondo."
+  }
+ ]
+}
