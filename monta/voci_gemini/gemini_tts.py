@@ -65,8 +65,11 @@ GC = os.environ.get("GOOGLE_TTS_KEY", "").strip()
 def firma(p): return hashlib.sha1(json.dumps([p["testo"], p["voce"], p.get("stile", "")], ensure_ascii=False).encode() + (json.dumps(p["regia"], ensure_ascii=False).encode() if p.get("regia") else b"")).hexdigest()
 
 
+def LC(p): return {"en": "en-US", "cs": "cs-CZ"}.get(p.get("lingua", cop.get("lingua")), "it-IT")
+
+
 def riserva(p):
-    corpo = {"input": {"text": p["testo"]}, "voice": {"languageCode": "it-IT", "name": f"it-IT-Chirp3-HD-{p['voce']}"},
+    corpo = {"input": {"text": p["testo"]}, "voice": {"languageCode": LC(p), "name": f"{LC(p)}-Chirp3-HD-{p['voce']}"},
              "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000}}
     q = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize", data=json.dumps(corpo).encode(),
                                headers={"Content-Type": "application/json", "x-goog-api-key": GC})
@@ -81,6 +84,8 @@ for p in cop["pezzi"]:
     for e in ("flac", "wav"):
         if os.path.exists(f"{out}/{p['id']}.{e}"): os.remove(f"{out}/{p['id']}.{e}")
     prompt = f"Leggi in italiano, {p['stile']}. Rispetta le pause della punteggiatura (virgole brevi, puntini lunghi). Testo: {p['testo']}"
+    # 31/12/2026: Short tradotti. "lingua": "en" nel pezzo o nel copione = istruzioni in inglese (senza, resta italiano)
+    if p.get("lingua", cop.get("lingua")) == "en": prompt = f"Read aloud in natural American English, {p['stile']}. Respect the punctuation pauses (short at commas, longer at ellipses). Text: {p['testo']}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": p["voce"]}}}}}

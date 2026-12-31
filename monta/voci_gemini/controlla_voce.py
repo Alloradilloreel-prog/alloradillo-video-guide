@@ -5,10 +5,12 @@ import json, os, re, subprocess, sys
 import numpy as np
 from faster_whisper import WhisperModel
 
+LINGUA = json.load(open(sys.argv[1], encoding="utf-8")).get("lingua", "it")  # 31/12/2026: Short tradotti ("en", "cs")
+
 def parole(t):
-    try: from num2words import num2words; t = re.sub(r"\d+", lambda n: " " + num2words(int(n[0]), lang="it") + " ", t)  # «1978» detto e «millenovecento…» scritto
+    try: from num2words import num2words; t = re.sub(r"\d+", lambda n: " " + num2words(int(n[0]), lang=LINGUA) + " ", t)  # «1978» detto e «millenovecento…» scritto
     except Exception: pass
-    return re.findall(r"[a-zàèéìòù]+", t.lower())
+    return re.findall(r"[a-zàèéìòùáčďěíňóřšťúůýž]+", t.lower())
 
 
 def intrusi(testo, W):
@@ -33,7 +35,7 @@ for p in cop["pezzi"]:
         print(p["id"], "RUMORE RIFF"); continue
     # audio letto con ffmpeg: la lettura interna di faster-whisper si rompe con le versioni nuove di PyAV
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-    seg, _ = m.transcribe(x, language="it", word_timestamps=True)
+    seg, _ = m.transcribe(x, language=LINGUA, word_timestamps=True)
     W = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in seg for w in s.words]
     dette = set(parole(" ".join(w[0] for w in W))); manca = []
     for riga in p["testo"].split("\n"):
