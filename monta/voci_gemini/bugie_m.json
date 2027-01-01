@@ -1,0 +1,29 @@
+{
+ "nota": "Bugie del 1° gennaio: voci dei personaggi (Andrea 1/1/2027 01:48). Marco.",
+ "pezzi": [
+  {
+   "id": "c2",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa: impastata, stanca, finto innocente, parlata naturale italiana; niente teatro, ritmo normale; convinto",
+   "testo": "Ho bevuto solo due dita."
+  },
+  {
+   "id": "c3",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa: impastata, stanca, finto innocente, parlata naturale italiana; niente teatro, ritmo normale; tranquillizzante, troppo",
+   "testo": "Sì mamma, è tutto in ordine."
+  },
+  {
+   "id": "c7",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa: impastata, stanca, finto innocente, parlata naturale italiana; niente teatro, ritmo normale; buttata lì mentre esce",
+   "testo": "Butto la spazzatura e torno."
+  },
+  {
+   "id": "c8",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa: impastata, stanca, finto innocente, parlata naturale italiana; niente teatro, ritmo normale; calmissimo, al telefono",
+   "testo": "Sto arrivando."
+  }
+ ]
+}

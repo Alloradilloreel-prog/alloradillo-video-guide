@@ -1,0 +1,29 @@
+{
+ "nota": "Bugie del 1° gennaio: voci dei personaggi (Andrea 1/1/2027 01:48). Nonna e robot.",
+ "pezzi": [
+  {
+   "id": "c1",
+   "voce": "Gacrux",
+   "stile": "voce di donna molto anziana, ottant'anni, un po' roca, spavalda e sicura di sé, parlata naturale italiana da nonna; niente teatro, ritmo normale",
+   "testo": "Io alle dieci sono a letto."
+  },
+  {
+   "id": "c6",
+   "voce": "Gacrux",
+   "stile": "voce di donna molto anziana, ottant'anni, un po' roca, spavalda e sicura di sé, parlata naturale italiana da nonna; niente teatro, ritmo normale; assonnata e un po' offesa",
+   "testo": "Non dormo. Riposo gli occhi."
+  },
+  {
+   "id": "c4",
+   "voce": "Kore",
+   "stile": "voce piatta e monotona da assistente vocale, sillabe regolari, gentile e senza emozione, parlata chiara italiana; «siediti» scandito bene",
+   "testo": "Tu siediti. Faccio io."
+  },
+  {
+   "id": "c9",
+   "voce": "Kore",
+   "stile": "voce piatta e monotona da assistente vocale, sillabe regolari, gentile e senza emozione, parlata chiara italiana",
+   "testo": "E la tua bugia di oggi, qual è?"
+  }
+ ]
+}
