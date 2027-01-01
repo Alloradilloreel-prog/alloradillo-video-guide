@@ -79,7 +79,7 @@ tromba_(z('C1.1',.12),.085); rombo(z('C1.1',1.05),3.6,.5); [cigolio(z('C1.1',1.1
 rombo(a('C1.3',d=-.2),2.6,.35); rombo(a('C1.4',d=-.1),2.8,.4); [cigolio(a('C1.4',d=.25*i),.5,.055,rg.uniform(90,260)) for i in range(9)]
 campana_(a('C1.4','campana',d=.35),.15); x=T(.7); metti(a('C1.5','rotto',d=.1),(np.sin(2*np.pi*1870*x)+.7*np.sin(2*np.pi*2630*x)+.5*np.sin(2*np.pi*3410*x))*np.exp(-x*9)+colpo(120,.7)*.8,.13)
 tromba_(a('C1.6',d=.45),.035,((523,.12),(784,.3))); campana_(a('C1.6','campana',d=.35),.07,440,1); tromba_(a('C1.6','tromba',n=1,d=.45),.035,((523,.12),(784,.3))); campana_(a('C1.6','campana',n=1,d=.35),.07,440,1)
-for q in(-.05,.55,1.2): cannone(a('C1.8','cannoni',d=q+.1),.34)
+for q in(-.05,.2,.55,1.0): cannone(a('C1.8','cannoni',d=q+.1),.34)
 tromba_(z('D1.2',.02),.05); rombo(a('D2.0','stanno',d=-.1),1.6,.25)
 metti(z('D2.4',-.1),colpo(60,.7),.8); campana_(z('D2.4',.1),.13,392,2); tromba_(a('D2.5','trombe',d=-.1),.04,((392,.14),(523,.14),(659,.14),(784,.28),(659,.14),(784,.5)))
 for i in range(10): metti(a('D2.5','tamburi',d=-.1+.19*i),colpo(105 if i%4 else 75,.2),.22)
@@ -88,6 +88,6 @@ def misura(f):
     o=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[1];return float(o.split('I:')[1].split('LUFS')[0]),float(o.split('Peak:')[1].split('dBFS')[0])
 J,_=misura('mix.wav');g=-14-J
 for _ in range(3):
-    subprocess.run(['ffmpeg','-v','error','-y','-i','mix.wav','-af',f'volume={g}dB,aresample=192000,alimiter=limit=0.80:attack=4:release=80:level=false,aresample=48000','audio.wav'],check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-i','mix.wav','-af',f'volume={g}dB,aresample=192000,alimiter=limit=0.74:attack=4:release=80:level=false,aresample=48000','audio.wav'],check=True)
     J,p=misura('audio.wav');g+=-14-J
 print('LUFS',J,'picco',p)

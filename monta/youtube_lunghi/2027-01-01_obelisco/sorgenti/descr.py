@@ -9,7 +9,7 @@ Roma, 1586. Trecentotrenta tonnellate di pietra appese a delle corde, centinaia 
 
 👇 Se foste stati in quella piazza, voi avreste gridato?
 
-▶ Il quadro con qualcuno nel muro: https://youtu.be/ybBGQRu79Oo
+▶ Chi ha scritto sull'Urlo di Munch?: https://youtu.be/1ubew1AXU-M
 🔔 Storie vere che sembrano inventate, ogni giorno: https://www.youtube.com/@alloradilloarte?sub_confirmation=1
 
 I CAPITOLI
@@ -19,7 +19,7 @@ LE FONTI
 Il libro di Domenico Fontana, «Della trasportatione dell'obelisco vaticano», Roma 1590, letto attraverso gli studi che lo citano: Studi su Domenico Fontana, Mendrisio 2011 https://www.share.usi.ch/arc/fontana.pdf · Drawing Matter https://drawingmatter.org/the-anatomy-of-the-architectural-book-magical-moves/ · tesi della McGill University https://escholarship.mcgill.ca/downloads/wh246v78s
 Uomini, cavalli, argani: British Museum https://www.britishmuseum.org/collection/object/P_1947-0319-26-81 · Vaticano https://www.vatican.va/content/vatican/it/ra/obelisco.html
 Le tirate e il cerchio spezzato: Aramco World, 1979 https://archive.aramcoworld.com/issue/197902/a.forest.of.obelisks.htm
-Il marinaio e la prima traccia del 1744: La civiltà egizia https://laciviltaegizia.org/2021/10/22/acqua-alle-corde/
+Il marinaio: la traccia più antica trovata finora è del 1744, quando l'erudito Francesco Ficoroni racconta un affresco del Vaticano in cui due guardie svizzere trattengono un uomo con le calze verdi: La civiltà egizia https://laciviltaegizia.org/2021/10/22/acqua-alle-corde/
 La palla di bronzo: Turismo Roma https://turismoroma.it/it/luoghi/obelisco-vaticano
 La nave e le lenticchie, da Plinio: https://www.ostia-antica.org/portus/lighthouse-claudius.htm
 I numeri cambiano un po' da una fonte all'altra: gli argani, per esempio, sono 40 o 44.
