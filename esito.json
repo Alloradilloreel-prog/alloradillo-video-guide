@@ -1,0 +1,20 @@
+[
+ {
+  "id": "n_B2B3",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "f6853fcbd9e60c6a6009d963873145e44cbb28e4"
+ },
+ {
+  "id": "n_C1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "7fc1083821558caf7aef1e6e98cfda5d53036cbe"
+ },
+ {
+  "id": "u_voci",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "3ed4c1412ef31d4478ffa086b61eb68a5bd6b111"
+ }
+]
