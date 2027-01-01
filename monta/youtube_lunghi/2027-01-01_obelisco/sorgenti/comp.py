@@ -150,7 +150,7 @@ def fotogramma(i):
     t=i/25; T=[s['t'] for s in SH]; s=SH[max(0,bisect.bisect_right(T,t+1e-6)-1)]; u=cl((t-s['t'])/max(.1,s['t1']-s['t'])); da,a_=s['da'],s['a']; e=u*.75+ease(u)*.25; cx,cy=[da[j]+(a_[j]-da[j])*e for j in(0,1)]; zo=da[2]*(a_[2]/da[2])**e
     if s['n'].startswith('an:'):
         n=s['n'][3:]; N=NA[n]; k=int((t-s['t'])*s['vel'])+s['i0']
-        k=min(k,N-1) if s['mod']=='uno' else (k%(2*N-2) if k%(2*N-2)<N else 2*N-2-k%(2*N-2)); im,q=anf(n,k),None
+        k=max(0,min(k,N-1)) if s['mod']=='uno' else (k%(2*N-2) if k%(2*N-2)<N else 2*N-2-k%(2*N-2)); im,q=anf(n,k),None
     else: im,q=fermo(s['n'])
     for f in s['pre']: im=f(im,t)
     F=ripresa(im,q,cx,cy,zo,s['par']*(e-.5)*2)

@@ -175,7 +175,7 @@ _c=None
 def fine(F,q):
     global _c
     if _c is None:
-        v=cv2.imread('/home/claude/r/avg/monta/youtube_lunghi/2026-12-26_vermeer/copertina.jpg'); v=cv2.resize(v,(800,450),interpolation=cv2.INTER_AREA); l=cv2.imread('logo.png',cv2.IMREAD_UNCHANGED); _c=(v,l)
+        v=cv2.imread('vermeer.jpg'); v=cv2.resize(v,(800,450),interpolation=cv2.INTER_AREA); l=cv2.imread('logo.png',cv2.IMREAD_UNCHANGED); _c=(v,l)
     u=ease((q-TF-.2)/.6); G=cv2.GaussianBlur(F,(0,0),9); F[:]=cv2.addWeighted(F,1-u,(G*.52).astype(np.uint8),u,0)
     if u<.3: return
     e=ease((u-.3)/.7); v,l=_c; o=F.copy(); cv2.rectangle(o,(142,322),(958,788),(220,243,255),-1); o[330:780,150:950]=v; cv2.circle(o,(1480,555),196,(220,243,255),-1,cv2.LINE_AA)
