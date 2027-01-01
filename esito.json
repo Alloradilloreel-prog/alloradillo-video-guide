@@ -1,0 +1,14 @@
+[
+ {
+  "id": "a",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "a03ec66b50205e6af098022fba0b345c5e971e9c"
+ },
+ {
+  "id": "b",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "872321c30562f0c7b5e5d027bff36005e6bf7195"
+ }
+]
