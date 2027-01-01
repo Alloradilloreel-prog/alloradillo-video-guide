@@ -1,0 +1,71 @@
+#A1
+N Trecentotrenta tonnellate di pietra, appese a delle corde. Intorno, centinaia di uomini. E nessuno può dire una parola.
+N Siamo a Roma, nel millecinquecentottantasei. Questo è l'obelisco di piazza San Pietro. È alto venticinque metri, pesa come duecento automobili, e va spostato di duecentocinquanta metri. Senza motori. Solo legno, corde e cavalli.
+N Chi parla, dicono, rischia la forca. Ma quel silenzio serviva a una cosa precisa. E non era un capriccio del papa.
+N Poi c'è quel marinaio. Quello che, nel momento peggiore, avrebbe gridato «acqua alle corde». A Roma lo raccontano ancora. Ma c'era davvero?
+#A2
+N Prima, l'obelisco stava da un'altra parte: di fianco alla vecchia basilica, dietro la sacrestia. Era lì da millecinquecento anni. Gli altri obelischi della Roma antica erano caduti, uno dopo l'altro. Questo no.
+N Più di un papa lo voleva davanti alla chiesa. Paolo Terzo lo chiede a Michelangelo. E Michelangelo dice di no. Per una ragione molto semplice.
+M E se si rompesse?
+N Una quarantina d'anni dopo arriva Sisto Quinto, che ha fretta. Apre una gara, e si presentano in cinquecento. O almeno, così racconta quello che l'ha vinta.
+#A3
+N Si chiama Domenico Fontana. Viene da un paesino sul lago di Lugano, ha poco più di quarant'anni, e davanti alla commissione non porta solo dei disegni. Porta un giocattolo.
+N È un castello di legno in miniatura, con le sue corde, e dentro un piccolo obelisco di piombo. Fontana tira, e l'obelisco si alza. Molla piano, e l'obelisco si sdraia.
+N Vince lui. Il papa gli dà tutto: gli uomini, il legname, i cavalli. Ma se va male, la colpa è solo sua. Adesso mettetevi nei suoi panni.
+#B1
+N Prima domanda: quanto pesa? Su una bilancia non ci sta. Allora Fontana misura l'obelisco da cima a fondo, pesa un pezzetto della stessa pietra, e fa la moltiplicazione.
+N Seconda domanda: chi lo tira su? Gli argani. Un argano è come un grande rocchetto in piedi: uomini e cavalli ci girano intorno, la corda si avvolge, e il peso sale.
+N Ne mette quaranta. Rifà i conti. Tirando tutti insieme, arrivano più o meno a tre quarti del peso. E l'ultimo quarto?
+N Ci pensa la macchina più semplice del mondo. La leva. Cinque travi enormi: gli uomini tirano giù da una parte, e dall'altra la pietra viene su.
+#B2
+N Poi bisogna appenderlo a qualcosa. Fontana costruisce due torri di travi, una per lato, più alte dell'obelisco. L'obelisco sta in mezzo, coperto di legno e stretto da cerchi di ferro. Tutta quella impalcatura la chiamano il castello.
+N E intorno? Quaranta argani, i cavalli, chilometri di corda. Non c'è posto. Allora si buttano giù delle case. E lì accanto c'è una chiesetta: si apre un varco nel muro, e tre argani finiscono là dentro.
+N Sì, in chiesa.
+#B3
+N Resta la terza domanda, la più difficile. Quaranta argani devono partire nello stesso istante, e fermarsi nello stesso istante. Se uno tira prima degli altri, l'obelisco va di traverso. E viene giù.
+N Come si fa a dare un ordine a novecento persone insieme, senza un microfono?
+N Così. La tromba: si tira. La campana, in cima al castello: ci si ferma.
+N E perché tutti le sentano, non deve volare una mosca. Ecco l'ordine, come lo riporta Fontana nel suo libro.
+B Nessuno parli, sputi, o faccia strepito di sorte alcuna! Sotto gravi pene!
+N Nemmeno sputare. Ecco a che cosa serviva il silenzio. A sentire una tromba e una campana.
+#C1
+N Trenta aprile millecinquecentottantasei. È ancora buio. Novecentosette uomini vanno a messa, fanno la comunione, e prendono il loro posto. Con loro, settantacinque cavalli. E dietro le transenne, una folla.
+N Nessuno fiata. Fontana alza gli occhi. E parte la tromba.
+N Nel libro scriverà così.
+F Parve che tremasse la terra.
+N Tutto il castello scricchiola, con un rumore tremendo. Poi, la campana. Fermi.
+N Si è rotto qualcosa. Uno dei cerchi di ferro si è spezzato. Ma l'obelisco ha tenuto. Riparano il cerchio, e si ricomincia.
+N Tromba. Campana. Tromba. Campana. Si mangia lì, sul posto, uomini e cavalli.
+N Ci vogliono dodici tirate, e una giornata intera. E alla fine l'obelisco si alza di sessanta centimetri.
+N Sembra poco. Ma la parte che faceva più paura era questa: staccarlo da terra. E non si è rotto. Adesso lì sotto si può infilare un carro basso, con i rulli. E da Castel Sant'Angelo sparano i cannoni.
+#C2
+N Una settimana dopo bisogna sdraiare l'obelisco. Il piede scorre da una parte, la punta viene giù dall'altra. E gli argani, che prima tiravano, adesso devono frenare. Un palmo alla volta, perché la pietra vuole andare giù da sola.
+N Il sette maggio è a terra. Intero. Ma il giorno più difficile deve ancora arrivare.
+N Intanto, finalmente, si può guardare da vicino la palla di bronzo che aveva in cima. Da secoli girava una voce: lì dentro ci sono le ceneri di Giulio Cesare.
+N Fontana la fa controllare. Di Cesare, nessuna traccia. Solo un po' di polvere. E fuori, dei buchi: erano i colpi dei soldati che avevano saccheggiato Roma, sessant'anni prima.
+#C3
+N Ma se è così difficile spostarlo di duecentocinquanta metri, come avevano fatto i Romani a portarlo dall'Egitto? Per mare. Su una nave costruita apposta. E in fondo alla nave, per tenerla dritta, ci avevano messo le lenticchie. Centinaia di tonnellate di lenticchie.
+N Come hanno fatto a metterlo in piedi, però, non lo sappiamo di preciso. Fontana invece ha scritto tutto, in un libro. Tenete a mente quel libro, perché fra poco ci serve.
+#D1
+N L'ultima alzata si rimanda a settembre. E c'è un altro guaio: il posto nuovo, davanti alla chiesa, è più in basso di circa nove metri. Voi che cosa fareste? Fontana non fa scendere l'obelisco. Alza la strada.
+N Costruisce una rampa di terra e di travi, che arriva dritta in cima alla base nuova. E l'obelisco ci passa sopra, sdraiato, sui rulli. Intanto il castello lo smontano, e lo rimontano nel posto nuovo.
+N Dieci settembre. Stavolta non basta alzarlo un po': bisogna prendere una pietra sdraiata, e metterla in piedi. Ottocento uomini, e quasi il doppio dei cavalli. Di nuovo la messa. Di nuovo il silenzio. E la tromba.
+N Una tirata. Due. Dieci. La punta si alza, e il piede scivola piano verso la base. Venti. Trenta. Il sole comincia a scendere.
+N Ed è qui che, secondo la storia, arriva il marinaio.
+#D2
+N Le corde tirano da ore. Si scaldano, si allungano, stanno per cedere. Chi parla, dicono, rischia la forca. Ma dalla folla qualcuno grida lo stesso.
+S Acqua alle corde!
+N Le bagnano. Le corde bagnate si accorciano: tornano tese, e l'obelisco ricomincia a salire.
+N Quaranta tirate. Cinquanta. Cinquantuno.
+N Cinquantadue. Il sole tramonta. E l'obelisco è in piedi.
+N La folla prende Fontana e lo porta a casa in trionfo, con le trombe e i tamburi. Adesso sì, si può fare rumore.
+#E1
+N E il marinaio? Dicono che si chiamasse Bresca, e che venisse dalla Liguria. E che il papa, invece di farlo impiccare, l'abbia premiato: da quel giorno la sua famiglia avrebbe portato a Roma i rami di palma, per la domenica delle Palme.
+N Bellissima. C'è solo un problema. Vi ricordate il libro? Fontana ci ha messo tutto: il ferro che si rompe, i cavalli, perfino il divieto di sputare. Del marinaio, nemmeno una riga.
+N Chi ha cercato nei libri antichi ha trovato questa storia scritta per la prima volta nel millesettecentoquarantaquattro: centocinquantotto anni dopo. E lì il marinaio non ha nemmeno un nome. Ha soltanto le calze verdi.
+N E la forca? Nell'ordine che riporta Fontana, per chi parla, non c'è. Ci sono le «gravi pene», e basta.
+N Magari qualcuno ha gridato davvero. O magari un salvataggio all'ultimo secondo ci piace più di un conto fatto bene.
+#E2
+N Fontana diventa cavaliere, e riceve cinquemila scudi d'oro. Il suo nome è ancora lì, in basso, sulla base dell'obelisco, scritto in piccolo. Non lo legge quasi nessuno.
+N Quando passate in piazza San Pietro, guardate un momento l'obelisco. L'hanno tirato su con il legno, le corde e i cavalli. E con ottocento uomini che, per un giorno intero, dovevano stare zitti.
+N Voi, invece, adesso potete parlare. Ditemi: se foste stati in quella piazza, avreste gridato? E se vi piacciono le storie così, iscrivetevi.
