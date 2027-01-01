@@ -1,12 +1,19 @@
 toppa
-s_toppa 0/4
-s_toppa 1/4
-s_toppa 2/4
-s_toppa 3/4
-anim grida 0 2
-anim grida 1 2
-anim apre 0 5
-anim apre 1 5
-anim apre 2 5
-anim apre 3 5
-anim apre 4 5
+s_toppa2 0/4
+s_toppa2 1/4
+s_toppa2 2/4
+s_toppa2 3/4
+s_mecc 0/1 chiesa_arg
+anim rulli 0 6
+anim rulli 1 6
+anim rulli 2 6
+anim rulli 3 6
+anim rulli 4 6
+anim rulli 5 6
+anim rullib 0 5
+anim rullib 1 5
+anim rullib 2 5
+anim rullib 3 5
+anim rullib 4 5
+anim trionfo 0 2
+anim trionfo 1 2
