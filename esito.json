@@ -1,0 +1,20 @@
+[
+ {
+  "id": "n_A1",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true,
+  "firma": "e691ee5cd21fddc32306f3e1828e80fb52051a91"
+ },
+ {
+  "id": "n_A2A3",
+  "modello": "gemini-3.1-flash-tts-preview",
+  "ok": true,
+  "firma": "69a21a10044cc9427857cbd3570b4213f688562c"
+ },
+ {
+  "id": "n_B1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "45288550251a401fe9db612dcdbe6663d34a4777"
+ }
+]
