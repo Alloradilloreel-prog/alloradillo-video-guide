@@ -1,0 +1,17 @@
+{
+ "nota": "Agente YouTube 01/01/2027 – Kiruna, posti impossibili. Testo riletto da correttore separato opus",
+ "pezzi": [
+  {
+   "id": "a",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attacco deciso; divertita su «Con il telecomando»; Kiruna si dice CHÌRUNA, accento sulla i",
+   "testo": "Quest'uomo sta guidando una chiesa. Con il telecomando.\nLa chiesa pesa seicentosettantadue tonnellate: come un centinaio di elefanti.\nSiamo a Kiruna, in Svezia. Qui c'è una miniera di ferro e, a forza di scavare, sotto la città il terreno sta cedendo. E allora che si fa? Si sposta la città.\nLa chiesa non la smontano: la caricano tutta intera, con dentro anche l'organo e le sue duemila canne."
+  },
+  {
+   "id": "b",
+   "voce": "Zephyr",
+   "stile": "narratrice giovane, curiosa e complice, con un filo d'ironia; racconta una cosa vera a un amico, tono da documentario che aggancia, naturale e vicino, ritmo vivo, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; ironica sulla lentezza; secca su «La miniera»; le lettere A e B si leggono come lettere dell'alfabeto, ben staccate; ultima domanda curiosa",
+   "testo": "Prima allargano le strade. Poi si parte: mezzo chilometro all'ora. A piedi la superi senza fretta.\nCinque chilometri, due giorni. La tv trasmette tutto in diretta, dall'inizio alla fine. E il secondo giorno arriva anche il re.\nE chi paga? La miniera.\nMa non è finita: il trasloco della città va avanti ancora per anni.\nE se toccasse a casa tua? A: te la porti dietro. B: la lasci lì e ne prendi un'altra."
+  }
+ ]
+}
