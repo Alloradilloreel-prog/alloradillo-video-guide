@@ -1,0 +1,59 @@
+{
+ "nota": "Reel «Le bugie del 1° gennaio» (1/1/2027, Andrea 01:24 «idea ok, vai»): stesse 8 clip del reel-film, ogni clip una bugia smentita dall'immagine. Voce Zephyr.",
+ "pezzi": [
+  {
+   "id": "b1",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; da nonna sicura di sé",
+   "testo": "Io alle dieci sono a letto."
+  },
+  {
+   "id": "b2",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; impastata, convinta",
+   "testo": "Ho bevuto solo due dita."
+  },
+  {
+   "id": "b3",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; tranquillizzante, troppo",
+   "testo": "Sì mamma, è tutto in ordine."
+  },
+  {
+   "id": "b4",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; da cognato premuroso",
+   "testo": "Tu siediti, faccio io."
+  },
+  {
+   "id": "b5",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; leggera, da parrucchiere",
+   "testo": "Solo una spuntatina."
+  },
+  {
+   "id": "b6",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; assonnata, offesa",
+   "testo": "Non dormo. Riposo gli occhi."
+  },
+  {
+   "id": "b7",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; buttata lì, mentre esce",
+   "testo": "Butto la spazzatura e torno."
+  },
+  {
+   "id": "b8",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; calmissima",
+   "testo": "Sto arrivando."
+  },
+  {
+   "id": "b9",
+   "voce": "Zephyr",
+   "stile": "voce femminile giovane, veloce e ironica, una di famiglia che ripete la scusa sapendo benissimo che è una bugia; tono finto innocente, naturale, da parlato; nessuna pausa lunga, niente teatro; complice, rivolta a chi guarda",
+   "testo": "E la tua bugia di oggi, qual è?"
+  }
+ ]
+}
