@@ -1,0 +1,60 @@
+s_cantiere 0/4
+s_cantiere 1/4
+s_cantiere 2/4
+s_cantiere 3/4
+s_ordine 0/2
+s_ordine 1/2
+s_prima 0/1
+s_fontana 0/2
+s_fontana 1/2
+s_mecc 0/2
+s_mecc 1/2
+s_mare 0/1
+s_palla 0/2
+s_palla 1/2
+s_nuovo 0/3
+s_nuovo 1/3
+s_nuovo 2/3
+s_storia 0/3
+s_storia 1/3
+s_storia 2/3
+anim sdraia 0 6
+anim sdraia 1 6
+anim sdraia 2 6
+anim sdraia 3 6
+anim sdraia 4 6
+anim sdraia 5 6
+anim alza 0 6
+anim alza 1 6
+anim alza 2 6
+anim alza 3 6
+anim alza 4 6
+anim alza 5 6
+anim alzas 0 6
+anim alzas 1 6
+anim alzas 2 6
+anim alzas 3 6
+anim alzas 4 6
+anim alzas 5 6
+anim cgira 0 4
+anim cgira 1 4
+anim cgira 2 4
+anim cgira 3 4
+anim trionfo 0 3
+anim trionfo 1 3
+anim trionfo 2 3
+anim grida 0 2
+anim grida 1 2
+anim tromba 0 2
+anim tromba 1 2
+anim camp 0 2
+anim camp 1 2
+anim gira 0 2
+anim gira 1 2
+anim girav 0 2
+anim girav 1 2
+anim mod 0 2
+anim mod 1 2
+anim leva 0 1
+anim nave 0 2
+anim nave 1 2
