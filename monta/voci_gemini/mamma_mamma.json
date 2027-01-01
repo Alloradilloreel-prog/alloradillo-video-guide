@@ -1,0 +1,47 @@
+{
+ "nota": "Reel «Chiama mamma» (1/1/2027, strada dell'esperto reel): una telefonata, ogni risposta smentita dall'immagine.",
+ "pezzi": [
+  {
+   "id": "a1",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro",
+   "testo": "Ti ho svegliato?"
+  },
+  {
+   "id": "a2",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro",
+   "testo": "Hai bevuto?"
+  },
+  {
+   "id": "a3",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro",
+   "testo": "E il gatto, con i botti?"
+  },
+  {
+   "id": "a4",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro",
+   "testo": "E la nonna?"
+  },
+  {
+   "id": "a5",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro",
+   "testo": "A pranzo vieni?"
+  },
+  {
+   "id": "a6",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro; piattissima, senza nessuna enfasi, breve pausa dopo «Strano»",
+   "testo": "Strano. La nonna mi ha mandato il video."
+  },
+  {
+   "id": "a6b",
+   "voce": "Gacrux",
+   "stile": "voce di donna sui sessantacinque anni, una mamma italiana al telefono: asciutta, calma, pratica, per niente comica, domande brevi dette come di routine; parlata naturale, niente teatro; tono neutro, quasi distratto",
+   "testo": "Strano... La nonna mi ha mandato il video."
+  }
+ ]
+}
