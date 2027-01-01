@@ -1,0 +1,23 @@
+{
+ "nota": "Bugie del 1° gennaio, correzioni dopo il controllore (1/1/2027 02:15).",
+ "pezzi": [
+  {
+   "id": "d3",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: allegro, quasi ridendo, la butta sul leggero per non farsi scoprire; parlata naturale italiana, svelta, niente teatro",
+   "testo": "Ma no mamma, eravamo in quattro! Una cosina tranquilla."
+  },
+  {
+   "id": "d4",
+   "voce": "Kore",
+   "stile": "voce piatta e monotona da assistente vocale, sillabe regolari, gentile e senza emozione, parlata chiara italiana",
+   "testo": "Le bottiglie vuote? Buttate."
+  },
+  {
+   "id": "d9",
+   "voce": "Kore",
+   "stile": "voce piatta e monotona da assistente vocale, sillabe regolari, gentile e senza emozione, parlata chiara italiana",
+   "testo": "Quante ne hai già dette, oggi?"
+  }
+ ]
+}
