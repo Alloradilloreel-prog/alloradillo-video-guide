@@ -44,14 +44,19 @@ def sotto(t,n,s,wmax):
         for p in q:
             k+=1;d.text((x,22+i*lh+lh/2),p,font=f,fill=G if k==n else C if k<n else (190,186,178,255),anchor='lm');x+=mis.textlength(p+' ',font=f)
     return np.asarray(im)
+APRE=.8   # primo fotogramma = la stanza con la sfida (giudice cieco 1/1/2027: 8 contro 6 e 3), poi il libro si apre
+def fotogramma(D,n):
+    if n/30>=APRE:return cv2.cvtColor(cv2.imread(f'{D}/{n:05d}.jpg'),cv2.COLOR_BGR2RGB)
+    b=cv2.cvtColor(cv2.imread(f'{D}/{225+n:05d}.jpg'),cv2.COLOR_BGR2RGB);k=1.12+.03*n/24;h,w=b.shape[:2];M=np.float32([[k,0,-w*(k-1)/2],[0,k,-h*(k-1)*.55]]);return cv2.warpAffine(b,M,(w,h),flags=cv2.INTER_CUBIC)
 def scritte(b,t):
     for a,z,s,q in RIGHE:
-        if a<=t<z:metti(b,sotto(s,max(1,sum(t>=x-.05 for x in q)),52,760),W/2,mix_(mix_(1640,872,es((t-1.2)/.8)),1420,es((t-12.98)/.01)*(t<14.6)),min(1,(t-a)/.08))
+        if a<=t<z and t>=APRE:metti(b,sotto(s,max(1,sum(t>=x-.05 for x in q)),52,760),W/2,mix_(mix_(1640,872,es((t-1.2)/.8)),1420,es((t-12.98)/.01)*(t<14.6)),min(1,(t-a)/.08))
     r=VIA-t;a0=VIA-10
     if 1.75<=t<VIA:
         n=min(10,int(np.ceil(r)));fr=1-(r%1);R=92;d=np.zeros((240,240,4),np.uint8);cv2.circle(d,(120,120),R,(14,12,12,225),-1,cv2.LINE_AA);cv2.ellipse(d,(120,120),(R,R),-90,0,360*max(0,min(1,r/10)),(255,204,0,255),13,cv2.LINE_AA)
         k=min(1,(t-1.75)/.15);metti(b,d,W/2,335,k);metti(b,titolo((str(n),),104,C if n>3 else G),W/2,331,k,1+.22*(1-es(fr/.25)) if t>2 else 1)
-    if t<1.7:metti(b,titolo(("HAI 10 SECONDI","MEMORIZZA TUTTO"),118,G),W/2,250,min(1,(1.7-t)/.12))
+    if t<APRE:metti(b,titolo(("HAI 10 SECONDI",),138,G),W/2,872,1)
+    elif t<1.7:metti(b,titolo(("HAI 10 SECONDI","MEMORIZZA TUTTO"),118,G),W/2,250,min(1,(1.7-t)/.12))
     if QU<=t<TU-.1:entra(b,titolo(("4 COSE CAMBIATE",),104,G),335,t-QU+.02)
     if TU<=t<T_['chiudi']:entra(b,titolo(("LE TROVI TUTTE?",),104,G),335,t-TU+.02)
     q=t-T_['chiudi']-.75
@@ -112,5 +117,5 @@ if __name__=='__main__':
     if D=='solo':sys.exit()
     p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1080x1920","-r","30","-i","-","-i",OUT+".wav","-c:v","libx264","-preset","slow","-crf","18","-maxrate","12M","-bufsize","24M","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart","-shortest",OUT],stdin=subprocess.PIPE)
     for n in range(NF):
-        b=cv2.cvtColor(cv2.imread(f"{D}/{n:05d}.jpg"),cv2.COLOR_BGR2RGB);scritte(b,n/30);p.stdin.write(b.tobytes())
+        b=fotogramma(D,n).copy();scritte(b,n/30);p.stdin.write(b.tobytes())
     p.stdin.close();p.wait();os.remove(OUT+".wav");print("fatto",OUT,round(NF/30,2))
