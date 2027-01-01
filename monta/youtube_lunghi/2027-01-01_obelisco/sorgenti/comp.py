@@ -15,16 +15,17 @@ cl=lambda x,p=0,q=1:max(p,min(q,x)); ease=lambda x:cl(x)*cl(x)*(3-2*cl(x))
 def out(x,s=1.5): x=cl(x)-1; return x*x*((s+1)*x+s)+1
 # ---------- sorgenti
 SERA=('cants_a','cants_c','piedi_a','piedi_b','piedi_c','tram_a','corde','mar_a','mar_b','secchi','font_sera','trionfo_b','castel','base_v','zitti2')
-FUSI=('sdraia','alza','alzas','apre','rulli','rullib','leva')
+FUSI=()   # la sfumatura fra due pose fa vedere l'obelisco doppio (giudice, 1/1): si tengono i passi netti
 SERA_AN=('alzas','apre','grida','trionfo')
-def tramonta(im):
+def tramonta(im,giu=1.):
     """il cielo grigio dei fotogrammi di sera diventa un tramonto: solo i pixel chiari e senza colore"""
     f=im.astype(np.float32); mx,mn=f.max(2),f.min(2); m=np.clip((26-(mx-mn))/12,0,1)*np.clip((mn-112)/22,0,1); m=cv2.GaussianBlur(cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((7,7))),(0,0),1.3)[:,:,None]
+    m[int(im.shape[0]*giu):]=0
     y=np.linspace(0,1,im.shape[0],dtype=np.float32)[:,None,None]; c0,c1,c2=[np.array(c,np.float32) for c in((150,112,118),(96,140,236),(120,196,255))]   # BGR: viola, arancio, oro
     g=np.where(y<.42,c0+(c1-c0)*(y/.42),c1+(c2-c1)*np.clip((y-.42)/.38,0,1)); g=np.broadcast_to(g,f.shape); return np.clip(f*(1-m)+g*m,0,255).astype(np.uint8)
 @functools.lru_cache(8)
 def fermo(n):
-    f=('b3/' if os.path.exists(f'b3/{n}.png') else RES)+n; im=cv2.imread(f+'.png')[:,:,:3]; im=tramonta(im) if n in SERA else im; im=cv2.addWeighted(im,1.18,cv2.GaussianBlur(im,(0,0),1.6),-.18,0)
+    f=('b3/' if os.path.exists(f'b3/{n}.png') else RES)+n; im=cv2.imread(f+'.png')[:,:,:3]; im=tramonta(im,.38 if n=='secchi' else 1.) if n in SERA else im; im=cv2.addWeighted(im,1.18,cv2.GaussianBlur(im,(0,0),1.6),-.18,0)
     d=np.load(f+'.npy').astype(np.float32); q=1/np.clip(d,.3,60); lo,hi=np.percentile(q,2),np.percentile(q,98); q=np.clip((q-lo)/(hi-lo+1e-6),0,1); q=cv2.dilate(q,np.ones((9,9))); q=cv2.GaussianBlur(q,(0,0),7); return im,q
 @functools.lru_cache(40)
 def anf(n,i): im=cv2.imread(f'{RES}an_{n}_{i:02d}.jpg'); return tramonta(im) if n in SERA_AN else im
@@ -111,6 +112,8 @@ def filo(x,y,s=1.,al=.5,k=(225,230,235)):
         B=cv2.GaussianBlur(B,(0,0),1.6)*al*1.6; m=np.clip(cv2.resize(B,(W,H),interpolation=cv2.INTER_CUBIC),0,.8)[:,:,None]; return (F*(1-m)+np.array(k,np.float32)*m).astype(np.uint8)
     return g
 # ---------- aggiunte obelisco
+def sera_(F,t): return np.clip(tramonta(F,.5).astype(np.float32)*np.array((.74,.88,1.02),np.float32),0,255).astype(np.uint8)   # una scena di giorno dentro un pomeriggio che finisce
+def calda_(F,t): return np.clip(F.astype(np.float32)*np.array((.74,.88,1.02),np.float32),0,255).astype(np.uint8)
 def sbuffi(t0,P,d=2.2):
     """fumo dei cannoni: P=[(x,y,ritardo)] sulla foto"""
     def g(F,t):

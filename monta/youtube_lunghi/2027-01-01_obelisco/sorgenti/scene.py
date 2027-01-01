@@ -8,7 +8,7 @@ sc(A(k,'intorno',d=-.1),'an:cgira',(.55,.55,1.15),(.5,.5,1.0))
 sc(A(k,'nessuno',d=-.15),'zitti',(.5,.5,1.05),(.5,.48,1.3)); scritta(A(k,'nessuno',d=0),z(k,.35),'vietato parlare',960,955,104,GIALLO,'c')
 k='A1.1'
 sc(A(k,d=-.15),'cant_a',(.5,.55,1.25),(.5,.5,1.03)); cart(A(k,'millecinquecentottantasei',d=-.1),A(k,'questo',d=-.1),'Roma, 1586',s=66)
-sc(A(k,'questo',d=-.12),'oggi_a',(.5,.5,1.06),(.5,.45,1.25)); scritta(A(k,'obelisco',d=0),A(k,'alto',d=-.15),'oggi, piazza San Pietro',90,960,64); sc(A(k,'alto',d=-.2),'an:sdraia',(.5,.5,1.0),(.55,.5,1.1),i0=6,vel=10,mod='uno'); scritta(A(k,'venticinque',d=-.1),A(k,'pesa',d=-.12),'25 metri',90,930,104)
+sc(A(k,'questo',d=-.12),'oggi_a',(.5,.5,1.06),(.5,.45,1.25)); scritta(A(k,'obelisco',d=0),A(k,'alto',d=-.15),'oggi, piazza San Pietro',90,960,64); sc(A(k,'alto',d=-.2),'prima_a',(.52,.42,1.15),(.52,.55,1.0)); scritta(A(k,'venticinque',d=-.1),A(k,'pesa',d=-.12),'25 metri',90,930,104)
 sc(A(k,'pesa',d=-.15),'auto200',(.5,.5,1.05),(.6,.6,1.25)); scritta(A(k,'duecento',d=-.1),A(k,'va',d=.1),'= 200 automobili',90,930,92,GIALLO)
 sc(A(k,'va',d=-.05),'pianta',(.5,.45,1.08),(.5,.42,1.3)); scritta(A(k,'duecentocinquanta',d=-.1),A(k,'senza',d=-.05),'250 metri',90,930,104)
 sc(A(k,'senza',d=-.1),'an:girav',(.5,.5,1.05),(.5,.5,1.0),mod='uno'); scritta(A(k,'senza',d=0),z(k,.3),'niente motori',90,930,96)
@@ -102,10 +102,10 @@ sc(A(k,d=-.2),'an:tromba',(.58,.43,1.25),(.6,.42,1.3),vel=.01,i0=12); sc(A(k,'ca
 sc(A(k,'si',d=-.15),'pranzo',(.4,.55,1.2),(.6,.55,1.1))
 k='C1.7'
 L=A(k,d=-.1); E=A(k,'e',d=0); sc(L,'an:cgira',(.55,.55,1.15),(.5,.5,1.0)); conta([(L+i*(E-L)/8,n) for i,n in enumerate((1,2,4,6,8,10,11,12))],A(k,'alza',d=.3)); sc((L+E)/2,'cants_a',(.5,.5,1.05),(.5,.5,1.2))
-sc(A(k,'obelisco',d=-.3),'sollev',(.5,.5,1.3),(.5,.5,1.04)); scritta(A(k,'sessanta',d=-.1),z(k,.45),'60 centimetri',90,950,120,GIALLO)
+sc(A(k,'obelisco',d=-.3),'sollev',(.5,.5,1.3),(.5,.5,1.04),pre=sera_); scritta(A(k,'sessanta',d=-.1),z(k,.45),'60 centimetri',90,950,120,GIALLO)
 k='C1.8'
-sc(A(k,d=-.15),'sollev',(.5,.5,1.1),(.5,.55,1.25)); sc(A(k,'ma',d=-.12),'font_su',(.5,.45,1.05),(.5,.42,1.25)); sc(A(k,'staccarlo',d=-.2),'sollev_b',(.5,.45,1.2),(.5,.5,1.05))
-sc(A(k,'adesso',d=-.15),'sollev_b',(.5,.6,1.2),(.5,.62,1.4)); sc(A(k,'castel',d=-.35),'castel',(.5,.45,1.1),(.5,.42,1.25),pre=(sbuffi(A(k,'cannoni',d=.05),((640,360,0),(870,345,.25),(1080,345,.6),(1330,360,1.05))),),post=(trema(A(k,'cannoni',d=.05),1.6,7),)); etichetta(A(k,'castel',d=0),A(k,'cannoni',d=-.1),'Castel Sant’Angelo',960,985,64)
+sc(A(k,d=-.15),'sollev',(.5,.5,1.1),(.5,.55,1.25),pre=sera_); sc(A(k,'ma',d=-.12),'font_sera',(.5,.45,1.05),(.5,.42,1.25)); sc(A(k,'staccarlo',d=-.2),'sollev_b',(.5,.45,1.2),(.5,.5,1.05),pre=sera_)
+sc(A(k,'adesso',d=-.15),'sollev_b',(.5,.6,1.2),(.5,.62,1.4),pre=sera_); sc(A(k,'castel',d=-.35),'castel',(.5,.45,1.1),(.5,.42,1.25),pre=(sbuffi(A(k,'cannoni',d=.05),((640,360,0),(870,345,.25),(1080,345,.6),(1330,360,1.05))),),post=(trema(A(k,'cannoni',d=.05),1.6,7),)); etichetta(A(k,'castel',d=0),A(k,'cannoni',d=-.1),'Castel Sant’Angelo',960,985,64)
 # ===== C2
 k='C2.0'
 sc(z('C1.8',.6),'an:sdraia',(.5,.5,1.0),(.52,.5,1.05),mod='uno',vel=.01,i0=0); cart(A(k,d=0),A(k,'piede',d=-.3),'una settimana dopo',s=62); t=A(k,'piede',d=-.3); sc(t,'an:sdraia',(.5,.5,1.0),(.55,.55,1.1),mod='uno',vel=max(4,34/(A(k,'e',d=0)-t)))
@@ -115,7 +115,7 @@ sc(A(k,d=-.15),'an:sdraia',(.6,.6,1.2),(.5,.5,1.0),vel=.01,i0=43,mod='uno'); car
 k='C2.2'
 sc(A(k,d=-.15),'prima_c',(.5,.5,1.04),(.5,.42,1.4)); sc(A(k,'da',d=-.15),'cant_g',(.5,.45,1.3),(.5,.45,1.5)); sc(A(k,'dentro',d=-.25),'urna',(.5,.5,1.3),(.5,.5,1.05)); scritta(A(k,'giulio',d=-.15),z(k,.35),'le ceneri di Cesare?',960,970,88,GIALLO,'c')
 k='C2.3'
-sc(A(k,d=-.2),'palla_a',(.5,.5,1.04),(.5,.5,1.2)); scritta(A(k,'nessuna',d=-.1),A(k,'solo',d=-.1),'nessuna traccia',90,950,96); sc(A(k,'solo',d=-.12),'palla_a',(.28,.5,1.5),(.27,.48,1.7)); sc(A(k,'fuori',d=-.2),'palla_b',(.5,.5,1.04),(.4,.5,1.3)); scritta(A(k,'saccheggiato',d=-.3),z(k,.35),'1527, il sacco di Roma',90,960,78)
+sc(A(k,d=-.2),'palla_a',(.5,.5,1.04),(.5,.5,1.2)); scritta(A(k,'nessuna',d=-.1),A(k,'solo',d=-.1),'nessuna traccia',90,950,96); sc(A(k,'solo',d=-.12),'palla_a',(.28,.5,1.5),(.27,.48,1.7)); sc(A(k,'fuori',d=-.2),'palla_b',(.5,.5,1.0),(.5,.5,1.06)); scritta(A(k,'saccheggiato',d=-.3),z(k,.35),'1527, il sacco di Roma',90,960,78)
 # ===== C3
 k='C3.0'
 sc(z('C2.3',.6),'an:sdraia',(.55,.55,1.1),(.6,.55,1.25),vel=.01,i0=43,mod='uno'); sc(A(k,'romani',d=-.4),'nave_b',(.35,.4,1.5),(.4,.45,1.25)); sc(A(k,'egitto',d=-.3),'an:nave',(.5,.5,1.12),(.5,.5,1.0)); scritta(A(k,'mare',d=-.15),A(k,'su',d=.5),'per mare',90,170,110)
@@ -138,7 +138,7 @@ sc(A(k,d=-.2),'mar_a',(.5,.5,1.25),(.5,.48,1.05)); scritta(A(k,'secondo',d=-.05)
 # ===== D2
 k='D2.0'
 fu=[filo(x,y,1.2,.6,(200,210,220)) for x,y in((640,420),(900,300),(1120,330),(1330,300))]
-sc(z('D1.4',.45),'corde',(.5,.45,1.04),(.5,.4,1.3),pre=(fu[0],fu[1],fu[2],fu[3])); sc(A(k,'stanno',d=-.15),'corde',(.55,.55,1.5),(.5,.5,1.7),pre=(fu[1],fu[2]),post=(trema(A(k,'stanno'),1.5,5),)); sc(A(k,'chi',d=-.15),'sputo',(.68,.45,1.5),(.7,.42,1.7)); scritta(A(k,'dicono',d=-.1),A(k,'ma',d=-.1),'«dicono»',90,950,96,GIALLO); sc(A(k,'ma',d=-.12),'an:grida',(.5,.5,1.35),(.5,.5,1.1),vel=.01)
+sc(z('D1.4',.45),'corde',(.5,.45,1.04),(.5,.4,1.3),pre=(fu[0],fu[1],fu[2],fu[3])); sc(A(k,'stanno',d=-.15),'corde',(.55,.55,1.5),(.5,.5,1.7),pre=(fu[1],fu[2]),post=(trema(A(k,'stanno'),1.5,5),)); sc(A(k,'chi',d=-.15),'sputo',(.68,.45,1.5),(.7,.42,1.7),post=calda_); scritta(A(k,'dicono',d=-.1),A(k,'ma',d=-.1),'«dicono»',90,950,96,GIALLO); sc(A(k,'ma',d=-.12),'an:grida',(.5,.5,1.35),(.5,.5,1.1),vel=.01)
 k='D2.1'
 sc(A(k,d=-.2),'an:grida',(.5,.48,1.25),(.5,.46,1.5),post=(trema(A(k,d=0),1.2,6),)); scritta(A(k,d=0),z(k,.5),'«ACQUA ALLE CORDE!»',960,955,116,GIALLO,'c')
 k='D2.2'
@@ -156,7 +156,7 @@ k='E1.1'
 sc(A(k,d=-.2),'mar_a',(.5,.5,1.1),(.5,.5,1.25)); sc(A(k,'vi',d=-.25),'libro_o',(.3,.48,1.3),(.5,.5,1.04)); sc(A(k,'ferro',d=-.25),'cerchio',(.5,.5,1.1),(.5,.5,1.3)); sc(A(k,'cavalli',d=-.25),'cant_c',(.6,.45,1.2),(.62,.42,1.4)); sc(A(k,'perfino',d=-.15),'sputo',(.48,.45,1.2),(.48,.42,1.4))
 sc(A(k,'del',d=-.15) if any(w=='del' for w,_ in R[k]['parole']) else A(k,'marinaio',d=-.35),'libro_p2',(.45,.5,1.04),(.6,.45,1.35)); scritta(A(k,'nemmeno',d=-.1),z(k,.5),'del marinaio, niente',960,970,96,GIALLO,'c')
 k='E1.2'
-sc(A(k,d=-.2),'libro_p',(.5,.5,1.2),(.5,.5,1.05)); sc(A(k,'prima',d=-.3),'affresco',(.5,.5,1.04),(.5,.45,1.2)); cart(A(k,'millesettecentoquarantaquattro',d=-.1),A(k,'e',d=-.1),'1744: 158 anni dopo',s=70); sc(A(k,'e',d=-.1),'affresco',(.5,.42,1.5),(.5,.4,1.85)); scritta(A(k,'e',d=.05),A(k,'calze',d=-.65),'un affresco in Vaticano',90,140,66); scritta(A(k,'e',d=.35),A(k,'calze',d=-.65),'e un erudito che lo racconta',90,235,52,GIALLO); sc(A(k,'calze',d=-.6),'calze',(.5,.5,1.05),(.5,.55,1.4)); scritta(A(k,'calze',d=-.2),z(k,.5),'le calze verdi',960,970,96,GIALLO,'c')
+sc(A(k,d=-.2),'libro_p',(.5,.5,1.2),(.5,.5,1.05)); sc(A(k,'prima',d=-.3),'affresco',(.5,.5,1.04),(.5,.45,1.2)); cart(A(k,'millesettecentoquarantaquattro',d=-.1),A(k,'e',d=-.1),'1744: 158 anni dopo',s=70); sc(A(k,'e',d=-.1),'affresco',(.5,.42,1.5),(.5,.4,1.85)); scritta(A(k,'e',d=-.25),A(k,'calze',d=-.62),'un affresco in Vaticano',960,900,68,CREMA,'c'); scritta(A(k,'e',d=.0),A(k,'calze',d=-.62),'e un erudito che lo racconta',960,990,56,GIALLO,'c'); sc(A(k,'calze',d=-.6),'calze',(.5,.5,1.05),(.5,.55,1.4)); scritta(A(k,'calze',d=-.2),A('E1.3',d=-.22),'le calze verdi',960,970,96,GIALLO,'c')
 k='E1.3'
 sc(A(k,d=-.2),'ordine',(.5,.45,1.1),(.5,.42,1.3)); sc(A(k,'ci',d=-.15),'libro_o2',(.58,.4,1.3),(.6,.38,1.5)); 
 k='E1.4'
