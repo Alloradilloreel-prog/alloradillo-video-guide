@@ -16,7 +16,7 @@ permissions:
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60   # 01/01/2027: con 15 un copione lungo moriva a meta e le voci gia fatte andavano perse
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }

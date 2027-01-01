@@ -3,22 +3,16 @@
  "pronunce": {},
  "pezzi": [
   {
-   "id": "n_D2",
+   "id": "n_D2E2",
    "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; un solo momento forte: «l'obelisco è in piedi»; il resto naturale",
-   "testo": "Le corde tirano da ore. Si scaldano, si allungano, stanno per cedere. Chi parla, dicono, rischia la forca. Ma dalla folla qualcuno grida lo stesso.\nLe bagnano. Le corde bagnate si accorciano: tornano tese, e l'obelisco ricomincia a salire.\nQuaranta tirate. Cinquanta. Cinquantuno.\nCinquantadue. Il sole tramonta. E l'obelisco è in piedi.\nLa folla prende Fontana e lo porta a casa in trionfo, con le trombe e i tamburi. Adesso sì, si può fare rumore."
+   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; un solo momento forte: «l'obelisco è in piedi»; il resto naturale; poi calda, più lenta di poco, senza enfasi",
+   "testo": "Le corde tirano da ore. Si scaldano, si allungano, stanno per cedere. Chi parla, dicono, rischia la forca. Ma dalla folla qualcuno grida lo stesso.\nLe bagnano. Le corde bagnate si accorciano: tornano tese, e l'obelisco ricomincia a salire.\nQuaranta tirate. Cinquanta. Cinquantuno.\nCinquantadue. Il sole tramonta. E l'obelisco è in piedi.\nLa folla prende Fontana e lo porta a casa in trionfo, con le trombe e i tamburi. Adesso sì, si può fare rumore.\nFontana diventa cavaliere, e riceve cinquemila scudi d'oro. Il suo nome è ancora lì, in basso, sulla base dell'obelisco, scritto in piccolo. Non lo legge quasi nessuno.\nQuando passate in piazza San Pietro, guardate un momento l'obelisco. L'hanno tirato su con il legno, le corde e i cavalli. E con ottocento uomini che, per un giorno intero, dovevano stare zitti.\nVoi, invece, adesso potete parlare. Ditemi: se foste stati in quella piazza, avreste gridato? E se vi piacciono le storie così, iscrivetevi."
   },
   {
    "id": "n_E1",
    "voce": "Zephyr",
    "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; complice, da chi scopre una cosa; onesta sul dubbio",
    "testo": "E il marinaio? Dicono che si chiamasse Bresca, e che venisse dalla Liguria. E che il papa, invece di farlo impiccare, l'abbia premiato: da quel giorno la sua famiglia avrebbe portato a Roma i rami di palma, per la domenica delle Palme.\nBellissima. C'è solo un problema. Vi ricordate il libro? Fontana ci ha messo tutto: il ferro che si rompe, i cavalli, perfino il divieto di sputare. Del marinaio, nemmeno una riga.\nChi ha cercato nei libri antichi ha trovato questa storia scritta per la prima volta nel millesettecentoquarantaquattro: centocinquantotto anni dopo. E lì il marinaio non ha nemmeno un nome. Ha soltanto le calze verdi.\nE la forca? Nell'ordine che riporta Fontana, per chi parla, non c'è. Ci sono le gravi pene, e basta.\nMagari qualcuno ha gridato davvero. O magari un salvataggio all'ultimo secondo ci piace più di un conto fatto bene."
-  },
-  {
-   "id": "n_E2",
-   "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; calda, più lenta di poco, senza enfasi",
-   "testo": "Fontana diventa cavaliere, e riceve cinquemila scudi d'oro. Il suo nome è ancora lì, in basso, sulla base dell'obelisco, scritto in piccolo. Non lo legge quasi nessuno.\nQuando passate in piazza San Pietro, guardate un momento l'obelisco. L'hanno tirato su con il legno, le corde e i cavalli. E con ottocento uomini che, per un giorno intero, dovevano stare zitti.\nVoi, invece, adesso potete parlare. Ditemi: se foste stati in quella piazza, avreste gridato? E se vi piacciono le storie così, iscrivetevi."
   }
  ]
 }

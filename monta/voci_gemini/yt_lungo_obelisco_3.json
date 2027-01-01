@@ -3,16 +3,10 @@
  "pronunce": {},
  "pezzi": [
   {
-   "id": "n_C2",
+   "id": "n_C2C3",
    "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attenta nella discesa, poi complice sulla voce delle ceneri",
-   "testo": "Una settimana dopo bisogna sdraiare l'obelisco. Il piede scorre da una parte, la punta viene giù dall'altra. E gli argani, che prima tiravano, adesso devono frenare. Un palmo alla volta, perché la pietra vuole andare giù da sola.\nIl sette maggio è a terra. Intero. Ma il giorno più difficile deve ancora arrivare.\nIntanto, finalmente, si può guardare da vicino la palla di bronzo che aveva in cima. Da secoli girava una voce: lì dentro ci sono le ceneri di Giulio Cesare.\nFontana la fa controllare. Di Cesare, nessuna traccia. Solo un po' di polvere. E fuori, dei buchi: erano i colpi dei soldati che avevano saccheggiato Roma, sessant'anni prima."
-  },
-  {
-   "id": "n_C3",
-   "voce": "Zephyr",
-   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; leggera e divertita sulle lenticchie, seria sull'ultima frase",
-   "testo": "Ma se è così difficile spostarlo di duecentocinquanta metri, come avevano fatto i Romani a portarlo dall'Egitto? Per mare. Su una nave costruita apposta. E in fondo alla nave, per tenerla dritta, ci avevano messo le lenticchie. Centinaia di tonnellate di lenticchie.\nCome hanno fatto a metterlo in piedi, però, non lo sappiamo di preciso. Fontana invece ha scritto tutto, in un libro. Tenete a mente quel libro, perché fra poco ci serve."
+   "stile": "narratrice giovane, calda e curiosa; racconta un'impresa vera a chi non ne sa niente, tono da documentario che incuriosisce, voce naturale e vicina, passo vivo, sorriso leggero, senza fare teatro; pause brevi alle virgole e normali ai punti; una pausa netta di circa un secondo, in silenzio, a ogni a capo; attenta nella discesa, poi complice sulla voce delle ceneri; poi leggera e divertita sulle lenticchie, seria sull'ultima frase",
+   "testo": "Una settimana dopo bisogna sdraiare l'obelisco. Il piede scorre da una parte, la punta viene giù dall'altra. E gli argani, che prima tiravano, adesso devono frenare. Un palmo alla volta, perché la pietra vuole andare giù da sola.\nIl sette maggio è a terra. Intero. Ma il giorno più difficile deve ancora arrivare.\nIntanto, finalmente, si può guardare da vicino la palla di bronzo che aveva in cima. Da secoli girava una voce: lì dentro ci sono le ceneri di Giulio Cesare.\nFontana la fa controllare. Di Cesare, nessuna traccia. Solo un po' di polvere. E fuori, dei buchi: erano i colpi dei soldati che avevano saccheggiato Roma, sessant'anni prima.\nMa se è così difficile spostarlo di duecentocinquanta metri, come avevano fatto i Romani a portarlo dall'Egitto? Per mare. Su una nave costruita apposta. E in fondo alla nave, per tenerla dritta, ci avevano messo le lenticchie. Centinaia di tonnellate di lenticchie.\nCome hanno fatto a metterlo in piedi, però, non lo sappiamo di preciso. Fontana invece ha scritto tutto, in un libro. Tenete a mente quel libro, perché fra poco ci serve."
   },
   {
    "id": "n_D1",
