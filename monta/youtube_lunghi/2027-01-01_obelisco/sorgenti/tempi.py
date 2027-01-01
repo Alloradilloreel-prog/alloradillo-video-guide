@@ -22,8 +22,8 @@ for d in sorted(glob.glob('v[0-9]*')):
     if os.path.exists(d+'/controllo.json'):
         for key,v in json.load(open(d+'/controllo.json')).items():
             if 'parole' in v and d+'/'+key not in CFG.get('scarta',[]): src[key]=(f'{d}/{key}.flac',v['parole'])
-def leggi(f):
-    b=subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70','-ar',str(R),'-ac','1','-f','f32le','-'],capture_output=True).stdout
+def leggi(f,v=1.):
+    b=subprocess.run(['ffmpeg','-v','error','-i',f,'-af','highpass=f=70'+(f',atempo={v}' if v!=1 else ''),'-ar',str(R),'-ac','1','-f','f32le','-'],capture_output=True).stdout
     return np.frombuffer(b,np.float32).copy()
 def silenzi(x,soglia=-42,minimo=.22):
     h=R//100;n=len(x)//h;e=20*np.log10(np.sqrt((x[:n*h].reshape(n,h)**2).mean(1))+1e-9)
@@ -43,7 +43,7 @@ for key in dict.fromkeys(chiave(x) for x in S):
     if key not in src:
         for x in L: righe.setdefault(x['id'],None)
         continue
-    f,W=src[key];W=cifre(W);x0=leggi(f)
+    f,W=src[key];W=cifre(W);_v=CFG.get('vel',{}).get(key,1.);x0=leggi(f,_v);W=[[w,s/_v,e/_v] for w,s,e in W]   # «vel»: pezzo letto troppo piano, accelerato senza cambiare timbro
     if key in CFG.get('fine',{}): x0=x0[:int(CFG['fine'][key]*R)];W=[w for w in W if w[2]<=CFG['fine'][key]+.1]   # il pezzo contiene in coda righe rifatte altrove: si taglia;x0=x0/np.sqrt((x0[np.abs(x0)>.02]**2).mean())*.12
     sil=silenzi(x0);dur=len(x0)/R
     a=[];ia=[]   # parole del copione
@@ -75,7 +75,8 @@ for key in dict.fromkeys(chiave(x) for x in S):
             if s<e0-.02<=e+.06: e0=min(e0,s+.16)
         seg=x0[int(s0*R):int(e0*R)].copy()
         # pause interne troppo lunghe
-        tagli=[(s-s0+.45,e-s0-.45) for s,e in sil if s>s0+.1 and e<e0-.1 and e-s>.95]
+        ST=x['sez'] in CFG.get('stretto',[]);_m,_q=(.17,.42) if ST else (.45,.95)
+        tagli=[(s-s0+_m,e-s0-_m) for s,e in sil if s>s0+.1 and e<e0-.1 and e-s>_q]   # «stretto»: pause corte nelle sezioni indicate (apertura)
         par=[];pezzi=[];p=0;tolto=[]
         for s,e in tagli: pezzi.append(seg[int(p*R):int(s*R)]);p=e;tolto.append((e,e-s))
         pezzi.append(seg[int(p*R):]);seg=np.concatenate(pezzi)

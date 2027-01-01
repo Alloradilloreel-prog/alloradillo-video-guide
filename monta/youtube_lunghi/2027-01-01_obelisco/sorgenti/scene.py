@@ -2,8 +2,8 @@ from comp import *
 A=a
 # ===== A1
 k='A1.0'
-sc(0,'an:alzas',(.55,.5,1.18),(.5,.5,1.02),i0=2,vel=9); scritta(.15,A(k,'intorno',d=-.05),'330 tonnellate',90,190,128); scritta(.55,A(k,'intorno',d=-.05),'appese a delle corde',90,330,78,GIALLO)
-sc(A(k,'appese',d=-.05),'piedi_b',(.5,.3,1.5),(.5,.45,1.15))
+sc(0,'an:apre',(.45,.45,1.25),(.5,.5,1.02),i0=0,vel=11,mod='uno'); scritta(.1,A(k,'intorno',d=-.05),'330 tonnellate',90,800,128); scritta(.5,A(k,'intorno',d=-.05),'appese a delle corde',90,945,78,GIALLO)
+sc(A(k,'appese',d=-.05),'corde_g',(.5,.5,1.05),(.5,.42,1.3))
 sc(A(k,'intorno',d=-.1),'an:cgira',(.55,.55,1.15),(.5,.5,1.0))
 sc(A(k,'nessuno',d=-.15),'zitti',(.5,.5,1.05),(.5,.48,1.3)); scritta(A(k,'nessuno',d=0),z(k,.35),'vietato parlare',960,955,104,GIALLO,'c')
 k='A1.1'
@@ -41,7 +41,7 @@ sc(A(k,d=-.15),'mod_b',(.5,.45,1.04),(.5,.5,1.3)); sc(A(k,'dentro',d=-.15),'an:m
 sc(A(k,'fontana',d=-.1),'an:mod',(.5,.5,1.1),(.5,.48,1.2),vel=-14,i0=35,mod='uno'); sc(A(k,'molla',d=-.1),'an:mod',(.5,.5,1.1),(.5,.52,1.25),vel=12,i0=0,mod='uno')
 k='A3.2'
 sc(A(k,d=-.2),'affida',(.45,.5,1.05),(.45,.5,1.2)); cart(A(k,'lui',d=-.1),A(k,'papa',d=-.1),'vince lui',s=66)
-t=A(k,'uomini',d=-.2); sc(t,'cant_g',(.5,.45,1.1),(.5,.45,1.3)); sc(A(k,'legname',d=-.15),'smonta',(.5,.5,1.05),(.55,.5,1.2)); sc(A(k,'cavalli',d=-.15),'argano_v',(.5,.45,1.05),(.5,.42,1.25))
+t=A(k,'uomini',d=-.2); sc(t,'cant_g',(.5,.45,1.1),(.5,.45,1.3)); sc(A(k,'legname',d=-.15),'smonta',(.5,.5,1.05),(.55,.5,1.2)); sc(A(k,'cavalli',d=-.15),'cavallo_v',(.5,.45,1.05),(.5,.42,1.25))
 sc(A(k,'ma',d=-.12),'fontana_solo',(.5,.5,1.35),(.5,.5,1.6)); sc(A(k,'adesso',d=-.15),'cant_b',(.5,.5,1.05),(.5,.4,1.3)); scritta(A(k,'mettetevi',d=-.1),z(k,.5),'tocca a voi',90,930,120,GIALLO)
 # ===== B1
 k='B1.0'
@@ -59,11 +59,11 @@ sc(A(k,d=-.15),'font_v',(.52,.5,1.2),(.52,.5,1.3)); sc(A(k,'leva',d=-.2),'leva_a
 sc(A(k,'cinque',d=-.05),'leva_a',(.55,.5,1.1),(.5,.5,1.02)); sc(A(k,'gli',d=-.15),'an:leva',(.4,.55,1.1),(.52,.52,1.02),mod='uno',vel=6.5)
 # ===== B2
 k='B2.0'
-sc(z('B1.3',.55),'smonta',(.5,.5,1.05),(.5,.45,1.2)); sc(A(k,'fontana',d=-.15),'cant_a',(.5,.5,1.25),(.5,.5,1.04)); sc(A(k,'obelisco',d=-.15),'cant_b',(.5,.6,1.3),(.5,.4,1.05))
+sc(z('B1.3',.55),'cant_d',(.5,.5,1.05),(.5,.45,1.2)); sc(A(k,'fontana',d=-.15),'cant_a',(.5,.5,1.25),(.5,.5,1.04)); sc(A(k,'obelisco',d=-.15),'cant_b',(.5,.6,1.3),(.5,.4,1.05))
 sc(A(k,'coperto',d=-.25),'cerchio',(.5,.55,1.25),(.5,.5,1.5),par=12) if 0 else sc(A(k,'coperto',d=-.25),'cant_b',(.5,.5,1.9),(.52,.65,1.9)); sc(A(k,'tutta',d=-.15),'cant_d',(.5,.5,1.25),(.5,.45,1.04)); scritta(A(k,'castello',d=-.15),z(k,.3),'il «castello»',90,170,110,GIALLO)
 k='B2.1'
 sc(A(k,d=-.15),'pianta',(.5,.5,1.04),(.5,.45,1.25)); sc(A(k,'non',d=-.1),'pianta_b',(.45,.5,1.2),(.5,.5,1.05)); cart(A(k,'posto',d=-.2),A(k,'allora',d=-.1),'non c’è posto',s=66)
-sc(A(k,'allora',d=-.1),'case_giu',(.5,.5,1.04),(.5,.52,1.25)); sc(A(k,'chiesetta',d=-.5),'cant_d',(.86,.25,1.9),(.87,.27,2.3)); sc(A(k,'tre',d=-.2),'chiesa_arg',(.5,.5,1.25),(.5,.5,1.04))
+sc(A(k,'allora',d=-.1),'case_giu',(.5,.5,1.04),(.5,.52,1.25)); sc(A(k,'chiesetta',d=-.5),'varco',(.5,.5,1.05),(.5,.55,1.35)); sc(A(k,'tre',d=-.2),'chiesa_arg',(.5,.5,1.25),(.5,.5,1.04))
 k='B2.2'
 sc(A(k,d=-.3),'prete',(.45,.5,1.04),(.42,.48,1.3)); scritta(A(k,d=0),z(k,.5),'sì, in chiesa',960,960,104,GIALLO,'c')
 # ===== B3
@@ -84,19 +84,19 @@ sc(A(k,d=-.3),'sputo',(.48,.45,1.2),(.48,.42,1.5)); sc(A(k,'ecco',d=-.15),'an:tr
 # ===== C1
 k='C1.0'
 sc(z('B3.5',.5),'messa',(.5,.5,1.05),(.5,.55,1.2)); cart(A(k,d=0),A(k,'e',d=-.1),'30 aprile 1586',s=70); sc(A(k,'novecentosette',d=-.1),'messa',(.5,.72,1.5),(.5,.66,1.3)); scritta(A(k,'novecentosette',d=0),A(k,'fanno',d=-.1),'907 uomini',90,170,110)
-sc(A(k,'fanno',d=-.12),'messa_b',(.5,.5,1.04),(.55,.5,1.2)); sc(A(k,'con',d=-.15),'cant_c',(.55,.5,1.04),(.6,.42,1.3)); scritta(A(k,'settantacinque',d=-.1),A(k,'dietro',d=-.15),'75 cavalli',90,950,104)
+sc(A(k,'fanno',d=-.12),'messa_b',(.5,.5,1.04),(.55,.5,1.2)); sc(A(k,'con',d=-.15),'cavallo_v',(.5,.5,1.04),(.6,.42,1.25)); scritta(A(k,'settantacinque',d=-.1),A(k,'dietro',d=-.15),'75 cavalli',90,950,104)
 sc(A(k,'dietro',d=-.25),'cant_g',(.35,.45,1.2),(.65,.45,1.2))
 k='C1.1'
-sc(A(k,d=-.2),'zitti',(.5,.5,1.35),(.5,.48,1.55)); sc(A(k,'fontana',d=-.2),'cant_f',(.45,.5,1.3),(.45,.35,1.15)); sc(A(k,'parte',d=-.35),'an:tromba',(.5,.5,1.0),(.6,.42,1.2),mod='uno',vel=14)
+sc(A(k,d=-.2),'zitti',(.5,.5,1.35),(.5,.48,1.55)); sc(A(k,'fontana',d=-.2),'font_su',(.5,.5,1.04),(.5,.42,1.25)); sc(A(k,'parte',d=-.35),'an:tromba',(.5,.5,1.0),(.6,.42,1.2),mod='uno',vel=14)
 k='C1.2'
 T=z('C1.1',.65); sc(T,'an:cgira',(.55,.55,1.1),(.5,.5,1.0),post=(trema(T+.3,1.6,7),)); sc(A(k,d=-.2),'libro_o',(.35,.5,1.25),(.32,.42,1.4))
 k='C1.3'
 sc(A(k,d=-.3),'cant_b',(.5,.5,1.05),(.5,.4,1.3),post=(trema(A(k,d=-.25),3.,12),)); scritta(A(k,d=-.05),z(k,.35),'«Parve che tremasse la terra»',960,955,86,GIALLO,'c')
 k='C1.4'
-sc(A(k,d=-.15),'cerchio',(.5,.2,1.5),(.5,.3,1.5),post=(trema(A(k,d=0),3.,8),)) if 0 else sc(A(k,d=-.15),'corde',(.5,.5,1.05),(.5,.45,1.2),post=(trema(A(k,d=0),3.2,8),)); sc(A(k,'campana',d=-.45),'an:camp',(.5,.45,1.0),(.45,.4,1.2)); sc(A(k,'fermi',d=-.15),'zitti',(.5,.48,1.2),(.5,.48,1.25)); scritta(A(k,'fermi',d=-.05),z(k,.7),'FERMI',960,955,150,ROSSO,'c')
+sc(A(k,d=-.15),'cerchio',(.5,.2,1.5),(.5,.3,1.5),post=(trema(A(k,d=0),3.,8),)) if 0 else sc(A(k,d=-.15),'corde_g',(.5,.5,1.05),(.5,.45,1.2),post=(trema(A(k,d=0),3.2,8),)); sc(A(k,'campana',d=-.45),'an:camp',(.5,.45,1.0),(.45,.4,1.2)); sc(A(k,'fermi',d=-.15),'zitti',(.5,.48,1.2),(.5,.48,1.25)); scritta(A(k,'fermi',d=-.05),z(k,.7),'FERMI',960,955,150,ROSSO,'c')
 k='C1.5'
 sc(z('C1.4',.85),'cant_b',(.5,.6,1.4),(.5,.55,1.6)); sc(A(k,'cerchi',d=-.35),'cerchio',(.5,.5,1.04),(.5,.5,1.3)); scritta(A(k,'spezzato',d=-.15),A(k,'ma',d=-.1),'spezzato',90,950,104,GIALLO)
-sc(A(k,'ma',d=-.12),'cant_a',(.5,.45,1.5),(.5,.48,1.2)); sc(A(k,'riparano',d=-.15),'cerchio',(.5,.5,1.3),(.5,.5,1.1)); sc(A(k,'ricomincia',d=-.3),'an:girav',(.5,.5,1.1),(.5,.5,1.0),mod='uno')
+sc(A(k,'ma',d=-.12),'cant_a',(.5,.45,1.5),(.5,.48,1.2)); sc(A(k,'riparano',d=-.15),'ripara',(.5,.5,1.04),(.5,.45,1.25)); sc(A(k,'ricomincia',d=-.3),'an:girav',(.5,.5,1.1),(.5,.5,1.0),mod='uno')
 k='C1.6'
 sc(A(k,d=-.2),'an:tromba',(.58,.43,1.25),(.6,.42,1.3),vel=.01,i0=12); sc(A(k,'campana',d=-.15),'an:camp',(.45,.42,1.2),(.45,.42,1.15),i0=2); sc(A(k,'tromba',n=1,d=-.15),'an:tromba',(.58,.43,1.45),(.6,.42,1.5),vel=.01,i0=13); sc(A(k,'campana',n=1,d=-.15),'an:camp',(.45,.42,1.4),(.45,.42,1.35),i0=5)
 sc(A(k,'si',d=-.15),'pranzo',(.4,.55,1.2),(.6,.55,1.1))
@@ -125,14 +125,14 @@ sc(A(k,d=-.15),'prima_b',(.5,.45,1.2),(.5,.4,1.35)); scritta(A(k,'non',d=-.15),A
 # ===== D1
 k='D1.0'
 sc(z('C3.1',.6),'cant_a',(.5,.5,1.05),(.45,.5,1.2)); sc(A(k,'posto',d=-.3),'rampa_b',(.5,.45,1.04),(.5,.5,1.1)); scritta(A(k,'nove',d=-.1),A(k,'voi',d=-.1),'9 metri più in basso',90,170,92)
-sc(A(k,'voi',d=-.15),'fontana_solo',(.5,.5,1.15),(.5,.48,1.35)); scritta(A(k,'che',d=-.05),A(k,'fontana',d=-.15),'voi che cosa fareste?',960,960,88,GIALLO,'c'); sc(A(k,'fontana',d=-.15),'rampa_a',(.5,.5,1.3),(.5,.5,1.1)); scritta(A(k,'alza',d=-.15),z(k,.4),'alza la strada',90,170,110)
+sc(A(k,'voi',d=-.15),'fontana_solo',(.5,.5,1.15),(.5,.48,1.35)); scritta(A(k,'che',d=-.05),A(k,'fontana',d=-.15),'voi che cosa fareste?',960,960,88,GIALLO,'c'); sc(A(k,'fontana',d=-.15),'rampa_a',(.5,.5,1.3),(.5,.5,1.1)); scritta(A(k,'alza',n=1,d=-.15),z(k,.4),'alza la strada',90,170,110)
 k='D1.1'
 sc(A(k,d=-.15),'rampa_a',(.4,.55,1.1),(.55,.5,1.04)); sc(A(k,'obelisco',d=-.2),'rampa_b',(.55,.42,1.45),(.5,.5,1.15)); sc(A(k,'rulli',d=-.35),'sdr_n2',(.6,.6,1.2),(.5,.55,1.04)); sc(A(k,'intanto',d=-.15),'smonta',(.45,.5,1.15),(.55,.5,1.1))
 k='D1.2'
 sc(A(k,d=-.3),'an:alza',(.5,.5,1.05),(.5,.5,1.0),vel=.01,i0=0); cart(A(k,d=-.1),A(k,'stavolta',d=.3),'10 settembre 1586',s=72); sc(A(k,'pietra',d=-.25),'sdr_n2',(.5,.5,1.04),(.6,.5,1.25)); sc(A(k,'piedi',d=-.4),'an:alza',(.55,.55,1.1),(.5,.5,1.0),vel=.01,i0=3)
-sc(A(k,'ottocento',d=-.15),'cants_c',(.5,.55,1.04),(.55,.55,1.25)); scritta(A(k,'ottocento',d=0),A(k,'di',d=-.1),'800 uomini, 140 cavalli',90,170,84); sc(A(k,'messa',d=-.45),'messa_b',(.5,.5,1.2),(.5,.5,1.1)); sc(A(k,'silenzio',d=-.45),'zitti',(.5,.48,1.4),(.5,.48,1.5)); sc(A(k,'tromba',d=-.45),'an:tromba',(.55,.45,1.1),(.6,.42,1.25),mod='uno',vel=15)
+sc(A(k,'ottocento',d=-.15),'sdr_n',(.5,.55,1.25),(.5,.5,1.04)); scritta(A(k,'ottocento',d=0),A(k,'di',d=-.1),'800 uomini, 140 cavalli',90,170,84); sc(A(k,'messa',d=-.45),'messa_b',(.5,.5,1.2),(.5,.5,1.1)); sc(A(k,'silenzio',d=-.45),'zitti',(.5,.48,1.4),(.5,.48,1.5)); sc(A(k,'tromba',d=-.45),'an:tromba',(.55,.45,1.1),(.6,.42,1.25),mod='uno',vel=15)
 k='D1.3'
-t=z('D1.2',.75); e=A(k,'sole',d=-.25); sc(t,'an:alza',(.5,.5,1.0),(.52,.48,1.08),mod='uno',vel=min(12,38/(e-t))); conta([(A(k,'una',d=-.05),1),(A(k,'due',d=-.05),2),(A(k,'dieci',d=-.05),10),(A(k,'venti',d=-.05),20),(A(k,'trenta',d=-.05),30)],A('D1.4',d=-.2)); sc(e,'cants_a',(.5,.5,1.2),(.5,.48,1.04))
+t=z('D1.2',.75); e=A(k,'sole',d=-.25); sc(t,'an:alza',(.5,.5,1.0),(.52,.48,1.08),mod='uno',vel=min(12,38/(e-t))); conta([(A(k,'una',d=-.05),1),(A(k,'due',d=-.05),2),(A(k,'dieci',d=-.05),10),(A(k,'venti',d=-.05),20),(A(k,'trenta',d=-.05),30)],A('D1.4',d=-.2)); sc(e,'tram_a',(.5,.5,1.04),(.45,.45,1.25))
 k='D1.4'
 sc(A(k,d=-.2),'mar_a',(.5,.5,1.25),(.5,.48,1.05)); scritta(A(k,'secondo',d=-.05),z(k,.3),'secondo la storia…',90,170,84,GIALLO)
 # ===== D2
@@ -144,7 +144,7 @@ sc(A(k,d=-.2),'an:grida',(.5,.48,1.25),(.5,.46,1.5),post=(trema(A(k,d=0),1.2,6),
 k='D2.2'
 sc(A(k,d=-.4),'secchi',(.5,.5,1.04),(.5,.45,1.25)); sc(A(k,'corde',d=-.15),'corde',(.5,.5,1.3),(.5,.45,1.1)); scritta(A(k,'accorciano',d=-.2),A(k,'tornano',d=.5),'bagnate = più corte',90,950,88); sc(A(k,'obelisco',d=-.25),'an:alzas',(.5,.5,1.1),(.5,.5,1.04),mod='uno',vel=8,i0=0)
 k='D2.3'
-t=A(k,d=-.3); e=A('D2.4','sole',d=-.15); sc(t,'an:alzas',(.5,.5,1.04),(.5,.48,1.1),mod='uno',vel=min(10,26/(e-t)),i0=13); conta([(A(k,d=-.05),40),(A(k,'cinquanta',d=-.05),50),(A(k,'cinquantuno',d=-.05),51),(A('D2.4',d=-.05),52)],A('D2.4','sole',d=.3))
+t=A(k,d=-.3); e=A('D2.4','sole',d=-.15); sc(t,'font_sera',(.5,.5,1.04),(.5,.42,1.3)); t=A(k,'cinquanta',d=-.1); sc(t,'an:alzas',(.5,.5,1.04),(.5,.48,1.1),mod='uno',vel=min(10,22/(e-t)),i0=17); conta([(A(k,d=-.05),40),(A(k,'cinquanta',d=-.05),50),(A(k,'cinquantuno',d=-.05),51),(A('D2.4',d=-.05),52)],A('D2.4','sole',d=.3))
 k='D2.4'
 sc(e,'piedi_a',(.5,.5,1.25),(.5,.5,1.04)); sc(A(k,'obelisco',d=-.45),'piedi_b',(.5,.62,1.35),(.5,.45,1.04)); scritta(A(k,'piedi',d=-.1),z(k,.95),'IN PIEDI',90,950,150,GIALLO)
 k='D2.5'

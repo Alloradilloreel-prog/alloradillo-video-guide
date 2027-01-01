@@ -20,7 +20,7 @@ def fermo(n):
     d=np.load(f+'.npy').astype(np.float32); q=1/np.clip(d,.3,60); lo,hi=np.percentile(q,2),np.percentile(q,98); q=np.clip((q-lo)/(hi-lo+1e-6),0,1); q=cv2.dilate(q,np.ones((9,9))); q=cv2.GaussianBlur(q,(0,0),7); return im,q
 @functools.lru_cache(40)
 def anf(n,i): return cv2.imread(f'{RES}an_{n}_{i:02d}.jpg')
-NA={n:len(glob.glob(f'{RES}an_{n}_*.jpg')) for n in('gira','girav','cgira','camp','tromba','mod','leva','sdraia','alza','alzas','nave','grida','trionfo')}
+NA={n:len(glob.glob(f'{RES}an_{n}_*.jpg')) for n in('gira','girav','cgira','camp','tromba','mod','leva','sdraia','alza','alzas','apre','nave','grida','trionfo')}
 NA={k:v or 20 for k,v in NA.items()}
 XX,YY=np.meshgrid(np.linspace(0,W-1,480,dtype=np.float32),np.linspace(0,H-1,270,dtype=np.float32))
 def ripresa(im,q,cx,cy,zo,par,py=0):

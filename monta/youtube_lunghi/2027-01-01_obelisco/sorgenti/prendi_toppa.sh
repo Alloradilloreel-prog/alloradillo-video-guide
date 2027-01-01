@@ -1,0 +1,1 @@
+cd /home/claude/lavoro; rm -rf toppa; git clone -q --depth 1 -b resa-2027-01-01_obelisco-toppa https://github.com/Alloradilloreel-prog/alloradillo-video-guide toppa; cp toppa/*.png toppa/*.npy b3/; cp toppa/an_*.jpg resa/; ls toppa | wc -l
