@@ -1,0 +1,35 @@
+{
+ "nota": "Reel «Chiama mamma» (1/1/2027, strada dell'esperto reel): una telefonata, ogni risposta smentita dall'immagine.",
+ "pezzi": [
+  {
+   "id": "m1",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: bassa, impastata, risponde troppo in fretta per sembrare sveglio e innocente; nessuna risata, parlata naturale italiana, niente teatro",
+   "testo": "No, no. Ero già in piedi."
+  },
+  {
+   "id": "m2",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: bassa, impastata, risponde troppo in fretta per sembrare sveglio e innocente; nessuna risata, parlata naturale italiana, niente teatro",
+   "testo": "Due dita."
+  },
+  {
+   "id": "m3",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: bassa, impastata, risponde troppo in fretta per sembrare sveglio e innocente; nessuna risata, parlata naturale italiana, niente teatro",
+   "testo": "Non ha mosso un pelo."
+  },
+  {
+   "id": "m4",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: bassa, impastata, risponde troppo in fretta per sembrare sveglio e innocente; nessuna risata, parlata naturale italiana, niente teatro",
+   "testo": "Alle dieci era a letto."
+  },
+  {
+   "id": "m5",
+   "voce": "Algenib",
+   "stile": "voce d'uomo sui trentacinque anni il mattino dopo la festa, al telefono con la mamma: bassa, impastata, risponde troppo in fretta per sembrare sveglio e innocente; nessuna risata, parlata naturale italiana, niente teatro; calmissimo",
+   "testo": "Sto arrivando."
+  }
+ ]
+}
