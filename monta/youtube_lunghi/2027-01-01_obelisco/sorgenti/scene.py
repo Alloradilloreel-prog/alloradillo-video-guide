@@ -91,7 +91,7 @@ sc(A(k,d=-.2),'zitti',(.5,.5,1.35),(.5,.48,1.55)); sc(A(k,'fontana',d=-.2),'font
 k='C1.2'
 T=z('C1.1',.65); sc(T,'an:cgira',(.55,.55,1.1),(.5,.5,1.0),post=(trema(T+.3,1.6,7),)); sc(A(k,d=-.2),'libro_o',(.35,.5,1.25),(.32,.42,1.4))
 k='C1.3'
-sc(A(k,d=-.3),'cant_b',(.5,.5,1.05),(.5,.4,1.3),post=(trema(A(k,d=-.25),3.,12),)); scritta(A(k,d=-.05),z(k,.35),'«Parve che tremasse la terra»',960,955,86,GIALLO,'c')
+sc(A(k,d=-.3),'cant_b',(.5,.5,1.05),(.5,.4,1.3),post=(trema(A(k,d=-.25),3.,12),)); scritta(A(k,d=-.1),z(k,1.1),'«Parve che tremasse la terra»',960,955,86,GIALLO,'c')
 k='C1.4'
 sc(A(k,d=-.15),'cerchio',(.5,.2,1.5),(.5,.3,1.5),post=(trema(A(k,d=0),3.,8),)) if 0 else sc(A(k,d=-.15),'corde_g',(.5,.5,1.05),(.5,.45,1.2),post=(trema(A(k,d=0),3.2,8),)); sc(A(k,'campana',d=-.45),'an:camp',(.5,.45,1.0),(.45,.4,1.2)); sc(A(k,'fermi',d=-.15),'zitti',(.5,.48,1.2),(.5,.48,1.25)); scritta(A(k,'fermi',d=-.05),z(k,.7),'FERMI',960,955,150,ROSSO,'c')
 k='C1.5'
