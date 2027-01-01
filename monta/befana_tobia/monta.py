@@ -31,9 +31,9 @@ def cartello():
         d.ellipse([x-r,y-r,x+r,y+r],fill=(150,164,205))
     c=Image.open('copertina_libro.png').convert('RGB');h=int(H*(.40 if F=='V' else .62));c=c.resize((int(c.width*h/c.height),h),Image.LANCZOS)
     if F=='V':
-        im.paste(c,((W-c.width)//2,int(H*.33)));d.text((W/2,H*.17),'Buona Befana',font=lora(128),anchor='mm',fill=(255,226,150));d.text((W/2,H*.245),'da Tobia, Ada, Blanka e Spacco',font=lora(50,500),anchor='mm',fill=(240,236,224));d.text((W/2,H*.79),'Il libro: I casi di Tobia',font=lora(72),anchor='mm',fill=(255,250,238));d.text((W/2,H*.835),'Il quadro della situazione',font=lora(50,500),anchor='mm',fill=(240,236,224))
+        im.paste(c,((W-c.width)//2,int(H*.33)));d.text((W/2,H*.17),'Buona Befana',font=lora(128),anchor='mm',fill=(255,226,150));d.text((W/2,H*.245),'da Tobia, Ada, Blanka e Spacco',font=lora(50,500),anchor='mm',fill=(240,236,224));d.text((W/2,H*.79),'Il quadro della situazione',font=lora(72),anchor='mm',fill=(255,250,238));d.text((W/2,H*.835),'il libro dei Casi di Tobia',font=lora(50,500),anchor='mm',fill=(240,236,224))
     else:
-        im.paste(c,(int(W*.62),int(H*.19)));x=W*.33;d.text((x,H*.36),'Buona Befana',font=lora(132),anchor='mm',fill=(255,226,150));d.text((x,H*.48),'da Tobia, Ada, Blanka e Spacco',font=lora(50,500),anchor='mm',fill=(240,236,224));d.text((x,H*.66),'Il libro: I casi di Tobia',font=lora(66),anchor='mm',fill=(255,250,238));d.text((x,H*.74),'Il quadro della situazione',font=lora(48,500),anchor='mm',fill=(240,236,224))
+        im.paste(c,(int(W*.62),int(H*.19)));x=W*.33;d.text((x,H*.36),'Buona Befana',font=lora(132),anchor='mm',fill=(255,226,150));d.text((x,H*.48),'da Tobia, Ada, Blanka e Spacco',font=lora(50,500),anchor='mm',fill=(240,236,224));d.text((x,H*.66),'Il quadro della situazione',font=lora(66),anchor='mm',fill=(255,250,238));d.text((x,H*.74),'il libro dei Casi di Tobia',font=lora(48,500),anchor='mm',fill=(240,236,224))
     return np.asarray(im)[...,::-1].astype(np.float32)/255
 CAR=cartello()
 # ordine del montaggio (giudice separato, 30/12): (inizio, fine) nel film -> (inizio, fine) nella resa
