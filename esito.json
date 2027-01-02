@@ -1,0 +1,24 @@
+[
+ {
+  "id": "n_E1b",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n_E1b",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n_E1b",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "9ece25d1a75d8feff7cbe59181b9dbeb5c324df4"
+ },
+ {
+  "id": "n_E2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "9e4012964a6b71b3a822d2aef66ced94590cc9de"
+ }
+]
