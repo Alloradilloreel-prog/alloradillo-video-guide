@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head><body><div id="stage"></div>
+<script src="gsap.min.js"></script><script src="tempi.js"></script><script src="base.js"></script><script src="pezzi.js"></script><script src="scene.js"></script>
+<script>{const g=document.createElement('div');g.className='grana';g.style.backgroundImage='url(im/grana.png)';document.getElementById('stage').appendChild(g);
+const S=new Set();document.querySelectorAll('.im').forEach(e=>{const m=e.style.backgroundImage.match(/url\("?(.*?)"?\)/);if(m)S.add(m[1])});
+Promise.all([...['80px Anton','40px Frau','italic 40px Frau'].map(f=>document.fonts.load(f,'abcàÈ')),...[...S].map(u=>new Promise((r,j)=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=()=>{console.error('manca '+u);r()};i.src=u}))]).then(()=>{vai(0);window.PRONTO=true})}</script></body></html>

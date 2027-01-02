@@ -9,7 +9,8 @@ with sync_playwright() as p:
     err=[];pg.on('pageerror',lambda e:err.append(str(e)));pg.on('console',lambda m:err.append(m.text) if m.type=='error' else None)
     pg.goto(f'http://127.0.0.1:{srv.server_port}/index.html');pg.wait_for_function('window.PRONTO',timeout=60000) if not err else None
     if err: print('ERRORI',err[:30])
-    if sys.argv[1]=='foto':
+    if sys.argv[1]=='margini': print('\n'.join(pg.evaluate('margini()')))
+    elif sys.argv[1]=='foto':
         open('/home/claude/gio/suoni.json','w').write(pg.evaluate('JSON.stringify({s:SUONI,scene:SCENE.map(s=>[s.t0,s.t1])})'))
         for t in map(float,sys.argv[3:]): pg.evaluate(f'vai({t})');pg.screenshot(path=f'{sys.argv[2]}/f_{t:06.2f}.jpg',type='jpeg',quality=85)
     else:

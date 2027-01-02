@@ -20,9 +20,9 @@ function kb(src,x,y,w,h,da=[1,0,0],aa=[1.08,0,0],css={},cls='',t0=CUR.t0,t1=CUR.
 const fam={an:'an',fr:'fr'};
 // testo: *parola* = evidenziata in giallo; _parola_ = corsivo
 function txt(s,x,y,size,css={},f='an'){const ev=(f==='an'?'an':'fr');
-  const h=(s.match(/\*[^*]+\*[.,:;?!»]*|\n| |[^ \n*]+/g)||[]).map(w=>w===' '?'<span class="s"> </span>':w==='\n'?'<br>':w[0]==='*'?w.replace(/^\*(.*)\*(.*)$/,'<span class="w"><span class="hl">$1</span>$2</span>'):`<span class="w">${w}</span>`).join('').replace(/_([^_]*?)_/g,'<i>$1</i>');
+  const h=(s.match(/\*[^*]+\*[.,:;?!»]*|\n| |[^ \n*]+/g)||[]).map(w=>w===' '?'<span class="s"> </span>':w==='\n'?'<br>':w[0]==='*'?w.replace(/^\*(.*)\*(.*)$/,`<span class="w"><span class="hl${/[ÀÈÉÌÒÙ]/.test(w)?' ac':''}">$1</span>$2</span>`):`<span class="w">${w}</span>`).join('').replace(/_([^_]*?)_/g,'<i>$1</i>');
   return el({left:x,top:y,fontSize:size,...css},f,h)}
-const nota=(s,x=40,y=1006,t=CUR.t0+.15)=>{const n=el({left:x,top:y,zIndex:50},'nota',s);TL.fromTo(n,{opacity:0,x:-20},{opacity:1,x:0,duration:.3},t);return n};
+const nota=(s,x=40,y=995,t=CUR.t0+.15)=>{const n=el({left:x,top:y,zIndex:50},'nota',s);TL.fromTo(n,{opacity:0,x:-20},{opacity:1,x:0,duration:.3},t);return n};
 const E={pop:'back.out(1.7)',o:'power3.out',io:'power2.inOut'};
 function entra(e,t,come='pop',d=.38,s=1){const F={pop:[{opacity:0,scale:.6},{opacity:1,scale:1}],su:[{opacity:0,y:90},{opacity:1,y:0}],giu:[{opacity:0,y:-90},{opacity:1,y:0}],sx:[{opacity:0,x:-140},{opacity:1,x:0}],dx:[{opacity:0,x:140},{opacity:1,x:0}],timbro:[{opacity:0,scale:2.2},{opacity:1,scale:1}],sfuma:[{opacity:0},{opacity:1}]}[come];
   TL.fromTo(e,F[0],{...F[1],duration:come==='timbro'?.2:d,ease:come==='pop'?E.pop:come==='timbro'?'power4.in':E.o},t); if(s) su({timbro:'colpo',sfuma:'niente'}[come]||'pop',t+(come==='timbro'?.16:0)); return e}
@@ -34,5 +34,8 @@ function conta(e,t,da,aa,d,fmt=n=>Math.round(n).toLocaleString('it-IT'),ease='po
 // numero fisso agli istanti dati
 function tappe(e,L){L.forEach(([t,s],i)=>TL.set(e,{textContent:s},t))}
 function svg(x,y,w,h,vb,body,p){return el({left:x,top:y,width:w,height:h},'',`<svg width="${w}" height="${h}" viewBox="${vb}">${body}</svg>`,p||CUR.el)}
-function traccia(path,t,d){const L=path.getTotalLength();path.style.strokeDasharray=L;TL.fromTo(path,{strokeDashoffset:L},{strokeDashoffset:0,duration:d,ease:'power2.inOut'},t);su('matita',t,.7)}
+function traccia(path,t,d){const L=path.getTotalLength();path.style.strokeDasharray=L;TL.fromTo(path,{opacity:0},{opacity:1,duration:.01},t);TL.fromTo(path,{strokeDashoffset:L},{strokeDashoffset:0,duration:d,ease:'power2.inOut'},t);su('matita',t,.7)}
 window.vai=t=>{for(let i=0;i<SCENE.length;i++){const s=SCENE[i],n=SCENE[i+1];const on=t>=s.t0-.0005&&t<(n&&n.entra!=='taglio'?Math.max(s.t1,n.t0)+.36:s.t1)-.0005;if(on!==s.on){s.el.style.display=on?'block':'none';s.on=on}}TL.seek(t,false)};
+
+// controllo dei margini: scritte fuori da 60 px (destra/sinistra) o 20 px (sopra/sotto)
+window.margini=()=>{const o=[];for(const s of SCENE){vai(s.t1-.06);for(const e of s.el.querySelectorAll('.an .w,.fr .w,.nota,.fr')){if(e.matches('.fr')&&e.querySelector('.w'))continue;let v=e,op=1;while(v&&v!==s.el){op*=+getComputedStyle(v).opacity;v=v.parentElement}if(op<.5)continue;const r=e.getBoundingClientRect();if(r.width&&(r.right>1845||r.left<30||r.bottom>1078||r.top<-12))o.push(s.t1.toFixed(1)+' '+e.textContent+' '+[r.left,r.top,r.right,r.bottom].map(Math.round))}}return o};
