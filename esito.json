@@ -1,0 +1,30 @@
+[
+ {
+  "id": "n_A1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "e3c8754b2c54ff8265510521d3df019706e738df"
+ },
+ {
+  "id": "n_A2",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "errore": "The read operation timed out"
+ },
+ {
+  "id": "n_A2",
+  "modello": "gemini-2.5-pro-preview-tts",
+  "errore": "limite del giorno"
+ },
+ {
+  "id": "n_A2",
+  "modello": "gemini-3.8-flash-tts",
+  "ok": true,
+  "firma": "17fc9aa7dc6bc1b871600d5a5a29fef94fdb4fe5"
+ },
+ {
+  "id": "n_B1",
+  "modello": "gemini-2.5-flash-preview-tts",
+  "ok": true,
+  "firma": "5a4b968e65b8bf58efa4313ba6bb26145866c89d"
+ }
+]
